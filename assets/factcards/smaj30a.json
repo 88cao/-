@@ -1,0 +1,30 @@
+{
+  "id": "smaj30a",
+  "mpn": "SMAJ30A",
+  "aliases": ["SMAJ30A", "SMAJ30", "SMAJ30A-E3"],
+  "manufacturer": "Vishay / Littelfuse (generic)",
+  "category": "tvs",
+  "package": "SMA (DO-214AC)",
+  "confidence": "reference",
+  "source": [
+    {
+      "doc": "SMAJ Series Transient Voltage Suppressor Datasheet",
+      "rev": "generic",
+      "locator": "Electrical Characteristics; Absolute Maximum Ratings",
+      "quote": "Stand-off Voltage 30 V; Breakdown Voltage 33.3–36.8 V; Clamping Voltage 48.4 V @ 8.3 A"
+    }
+  ],
+  "abs_max": { "pppm_w": 400, "tj": 150 },
+  "electrical": {
+    "standoff_v": 30,
+    "breakdown_min_v": 33.3,
+    "breakdown_max_v": 36.8,
+    "clamp_v": 48.4,
+    "clamp_current_a": 8.3,
+    "capacitance_pf": 300
+  },
+  "notes": [
+    "钳位电压是浪涌下的残压，必须低于被保护器件引脚的绝对最大电压。",
+    "30 V standoff 只适合 24 V 额定、纹波/容差不超过 30 V 的轨。"
+  ]
+}

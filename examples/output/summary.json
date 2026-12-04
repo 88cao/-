@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "toolName": "老法师 · master-hw-review",
+    "toolVersion": "0.9.0",
+    "timestamp": "2026-12-04 15:12:31",
+    "gate": "all",
+    "live": false,
+    "liveError": null,
+    "cliVersion": null,
+    "drc": null,
+    "drcError": null,
+    "project": "D:\\Maxwell\\file\\glm\\master-hw-review\\examples\\demo-board",
+    "constraints": "D:\\Maxwell\\file\\glm\\master-hw-review\\examples\\demo-board\\constraints.json",
+    "format": "eprj3",
+    "boards": [],
+    "facts": [
+      "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards"
+    ],
+    "llm": {
+      "provider": "none"
+    },
+    "semanticError": null
+  },
+  "score": 0,
+  "verdict": "禁止投产：存在安全/失效底线问题",
+  "counts": {
+    "veto": 2,
+    "critical": 5,
+    "major": 10,
+    "minor": 1
+  },
+  "top": [
+    {
+      "id": "DER-001:U1",
+      "title": "U1 输入电压 超过绝对最大额定值",
+      "severity": "veto"
+    },
+    {
+      "id": "DER-003:C1",
+      "title": "C1 电容耐压超限",
+      "severity": "veto"
+    },
+    {
+      "id": "ANA-005:C6,J5",
+      "title": "NRST 复位网络没有上拉/驱动",
+      "severity": "critical"
+    },
+    {
+      "id": "DER-003:C4",
+      "title": "C4 电容耐压超限",
+      "severity": "critical"
+    },
+    {
+      "id": "DER-004:C4",
+      "title": "C4 电解电容寿命 21259 h < 目标 87600 h",
+      "severity": "critical"
+    }
+  ]
+}

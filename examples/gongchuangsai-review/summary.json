@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "toolName": "老法师 · master-hw-review",
+    "toolVersion": "0.9.0",
+    "timestamp": "2026-12-04 15:13:45",
+    "gate": "all",
+    "live": false,
+    "liveError": null,
+    "cliVersion": null,
+    "drc": null,
+    "drcError": null,
+    "project": "D:\\Maxwell\\file\\glm\\.research\\eprj2\\project.eprj2",
+    "constraints": "D:\\Maxwell\\file\\glm\\.research\\eprj2\\constraints.json",
+    "format": "eprj2",
+    "boards": [
+      "Board1",
+      "Board2"
+    ],
+    "facts": [
+      "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards"
+    ],
+    "llm": {
+      "provider": "none"
+    },
+    "semanticError": null
+  },
+  "score": 0,
+  "verdict": "推翻重来：风险不可接受",
+  "counts": {
+    "minor": 24,
+    "major": 18,
+    "critical": 4,
+    "needs_data": 33
+  },
+  "top": [
+    {
+      "id": "Board1:BOM-001:R32",
+      "title": "R32 原理图写 50k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ",
+      "severity": "critical"
+    },
+    {
+      "id": "Board1:BOM-001:C65",
+      "title": "C65 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF",
+      "severity": "critical"
+    },
+    {
+      "id": "Board1:BOM-001:C66",
+      "title": "C66 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF",
+      "severity": "critical"
+    },
+    {
+      "id": "Board1:BOM-001:C67",
+      "title": "C67 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF",
+      "severity": "critical"
+    },
+    {
+      "id": "Board1:ANA-001:U13,R32,R31",
+      "title": "U13 输出电压最坏情况 1.568~1.633 V（±2.0%）",
+      "severity": "major"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ams1117-5.0",
+  "mpn": "AMS1117-5.0",
+  "aliases": ["AMS1117-5.0", "AMS1117-5", "AMS1117-5V", "AMS1117-5.0V"],
+  "manufacturer": "AMS",
+  "category": "ldo",
+  "package": "SOT-223",
+  "confidence": "reference",
+  "source": [
+    {
+      "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+      "rev": "1.3",
+      "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+      "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+      "quote": "Input Voltage 18 V; Junction Temperature 125 °C; Dropout Voltage 1.3 V max @ 1 A"
+    }
+  ],
+  "abs_max": { "vin": 18, "vout": 18, "tj": 125, "pd_w": 1.0 },
+  "recommended": {
+    "vin_min": 4.75, "vin_max": 15, "vout": 5.0, "iout_max": 1.0,
+    "dropout_v": 1.3, "iq_a": 0.005
+  },
+  "thermal": { "rth_ja_cw": 60, "rth_jc_cw": 10, "tj_max_c": 125 },
+  "electrical": {
+    "cout_min_uf": 22, "cout_esr_min_ohm": 0.1, "cout_esr_max_ohm": 10,
+    "psrr_db": 60
+  },
+  "derating": { "vin_ratio": 0.8, "iout_ratio": 0.8, "tj_margin_c": 15 },
+  "notes": [
+    "SOT-223 的 RθJA 高度依赖铜皮面积；60 °C/W 是中等铜皮的经验值，最终以实测壳温为准。",
+    "固定输出版本无 FB 引脚；可调版本见 AMS1117-ADJ 卡。"
+  ]
+}

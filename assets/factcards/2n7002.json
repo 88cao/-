@@ -1,0 +1,17 @@
+{
+  "id": "2n7002",
+  "mpn": "2N7002",
+  "aliases": ["2N7002", "2N7002_C7420321"],
+  "manufacturer": "generic",
+  "category": "mosfet",
+  "package": "SOT-23",
+  "confidence": "reference",
+  "source": [{
+    "doc": "2N7002 N-Channel MOSFET Datasheet",
+    "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+    "quote": "VDS 60 V; ID 115 mA; RDS(on) 0.9 Ω @ 10 V; PD 225 mW"
+  }],
+  "abs_max": { "vds": 60, "vgs": 20, "id": 0.115, "pd_w": 0.225, "tj": 150 },
+  "thermal": { "rth_ja_cw": 250, "tj_max_c": 150 },
+  "electrical": { "rds_on_ohm": 0.9, "rds_on_temp_coeff": 0.006, "vgs_th": 1.6 }
+}

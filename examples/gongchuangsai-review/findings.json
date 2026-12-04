@@ -1,0 +1,6872 @@
+{
+  "meta": {
+    "toolName": "老法师 · master-hw-review",
+    "toolVersion": "0.9.0",
+    "timestamp": "2026-12-04 15:13:45",
+    "gate": "all",
+    "live": false,
+    "liveError": null,
+    "cliVersion": null,
+    "drc": null,
+    "drcError": null,
+    "project": "D:\\Maxwell\\file\\glm\\.research\\eprj2\\project.eprj2",
+    "constraints": "D:\\Maxwell\\file\\glm\\.research\\eprj2\\constraints.json",
+    "format": "eprj2",
+    "boards": [
+      "Board1",
+      "Board2"
+    ],
+    "facts": [
+      "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards"
+    ],
+    "llm": {
+      "provider": "none"
+    },
+    "semanticError": null
+  },
+  "design": {
+    "name": "工创赛",
+    "format": "eprj2",
+    "stats": {
+      "parts": 114,
+      "nets": 92,
+      "rails": 8,
+      "board": "60.0 × 50.0 mm",
+      "layers": 2
+    },
+    "boards": [
+      {
+        "name": "Board1",
+        "stats": {
+          "parts": 94,
+          "nets": 87,
+          "rails": 4,
+          "board": "60.0 × 50.0 mm",
+          "layers": 2
+        }
+      },
+      {
+        "name": "Board2",
+        "stats": {
+          "parts": 20,
+          "nets": 5,
+          "rails": 4,
+          "board": "65.0 × 45.0 mm",
+          "layers": 2
+        }
+      }
+    ],
+    "rails": [
+      {
+        "net": "+12V",
+        "nominal": 12,
+        "min": 10.8,
+        "max": 13.2,
+        "maxCurrent": 5,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "SW12V",
+        "nominal": 12,
+        "min": 10.8,
+        "max": 13.2,
+        "maxCurrent": 5,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "+5V",
+        "nominal": 5,
+        "min": 4.75,
+        "max": 5.25,
+        "maxCurrent": 3,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "3V3",
+        "nominal": 3.3,
+        "min": 3.2,
+        "max": 3.4,
+        "maxCurrent": 1,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "GND",
+        "nominal": 0,
+        "min": 0,
+        "max": 0,
+        "ground": true,
+        "specified": true
+      },
+      {
+        "net": "+12V",
+        "nominal": 12,
+        "min": 10.8,
+        "max": 13.2,
+        "maxCurrent": 5,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "SW12V",
+        "nominal": 12,
+        "min": 10.8,
+        "max": 13.2,
+        "maxCurrent": 5,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "+5V",
+        "nominal": 5,
+        "min": 4.75,
+        "max": 5.25,
+        "maxCurrent": 3,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "3V3",
+        "nominal": 3.3,
+        "min": 3.2,
+        "max": 3.4,
+        "maxCurrent": 1,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "GND",
+        "nominal": 0,
+        "min": 0,
+        "max": 0,
+        "ground": true,
+        "specified": true
+      }
+    ],
+    "interfaces": [],
+    "parts": [
+      {
+        "ref": "U13",
+        "value": "",
+        "mpn": "TPS54560DDAR",
+        "category": "buck",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_0",
+          "2": "+12V",
+          "3": "N$3961_1",
+          "4": "N$3961_2",
+          "5": "FB",
+          "6": "N$3961_3",
+          "7": "GND",
+          "8": "N$3961_4",
+          "9": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C58",
+        "value": "",
+        "mpn": "CC0603KRX7R9BB104",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_0",
+          "2": "N$3961_4"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C59",
+        "value": "",
+        "mpn": "CL10A225KO8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C60",
+        "value": "",
+        "mpn": "CL10A225KO8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C61",
+        "value": "",
+        "mpn": "CL10A225KO8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C62",
+        "value": "",
+        "mpn": "CL10A225KO8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R27",
+        "value": "250k",
+        "mpn": "0603WAF3301T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "N$3961_2"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R28",
+        "value": "100k",
+        "mpn": "0603WAF3301T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "N$3961_1"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R29",
+        "value": "500k",
+        "mpn": "0603WAF3301T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_1",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R31",
+        "value": "10k",
+        "mpn": "0603WAF3301T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "FB"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R32",
+        "value": "50k",
+        "mpn": "0603WAF3301T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "FB",
+          "2": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R33",
+        "value": "15k",
+        "mpn": "0603WAF3301T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_5",
+          "2": "N$3961_3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C63",
+        "value": "",
+        "mpn": "CL10C470JB8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "N$3961_3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C64",
+        "value": "",
+        "mpn": "CL10A475KO8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "N$3961_5"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C65",
+        "value": "47uF",
+        "mpn": "CL10C101JB8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C66",
+        "value": "47uF",
+        "mpn": "CL10C101JB8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C67",
+        "value": "47uF",
+        "mpn": "CL10C101JB8NNNC",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "D1",
+        "value": "",
+        "mpn": "B560C",
+        "category": "schottky",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_4",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "L1",
+        "value": "",
+        "mpn": "PCR0650-100-M",
+        "category": "inductor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_4",
+          "2": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R40",
+        "value": "",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_6",
+          "2": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "LED3",
+        "value": "",
+        "mpn": "LED_0603-R",
+        "category": "led",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "N$3961_6"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U15",
+        "value": "",
+        "mpn": "AMS1117-3.3_C6186",
+        "category": "ldo",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3",
+          "3": "+5V",
+          "4": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R12",
+        "value": "1k",
+        "mpn": "0603WAF4700T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_7",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C28",
+        "value": "10uF",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C29",
+        "value": "10uF",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C30",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "LED4",
+        "value": "",
+        "mpn": "LED_0603-R",
+        "category": "led",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "N$3961_7"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "D4",
+        "value": "",
+        "mpn": "SMF24CA_C19077515",
+        "category": "tvs",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "SW3",
+        "value": "",
+        "mpn": "SS-12D10L5",
+        "category": "switch",
+        "footprint": "",
+        "pins": {
+          "1": "SW12V",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "CN15",
+        "value": "",
+        "mpn": "XT60UPB-M",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R41",
+        "value": "",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_8",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C68",
+        "value": "22UF",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "$1N4933",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C69",
+        "value": "22UF",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "$1N4937",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U16",
+        "value": "",
+        "mpn": "STM32F407VET6",
+        "category": "mcu",
+        "footprint": "",
+        "pins": {
+          "1": "RST",
+          "6": "3V3",
+          "7": "3V3",
+          "10": "GND",
+          "11": "3V3",
+          "12": "OSC_IN",
+          "13": "OSC_OUT",
+          "14": "RESET",
+          "15": "PC0",
+          "17": "RGB-B",
+          "18": "RGB-G",
+          "19": "3V3",
+          "20": "GND",
+          "21": "3V3",
+          "22": "3V3",
+          "23": "KEY0",
+          "24": "PA1",
+          "25": "UART2_TX",
+          "26": "UART2_RX",
+          "27": "GND",
+          "28": "3V3",
+          "30": "SPI1_SCK",
+          "31": "SPI1_MISO",
+          "32": "SPI1_MOSI",
+          "33": "RGB-R",
+          "35": "SPI_CS",
+          "36": "SPI_DC",
+          "37": "$1N8191",
+          "47": "PB10",
+          "49": "$1N4933",
+          "50": "3V3",
+          "53": "PB14",
+          "54": "PB15",
+          "55": "UART3_TX",
+          "56": "UART3_RX",
+          "59": "PD12",
+          "60": "PD13",
+          "61": "PD14",
+          "62": "PD15",
+          "63": "UART6_TX",
+          "64": "UART6_RX",
+          "65": "PC8",
+          "66": "PC9",
+          "67": "PA8",
+          "68": "UART1_TX",
+          "69": "UART1_RX",
+          "70": "CAN1_RX",
+          "71": "CAN1_TX",
+          "72": "SWDIO",
+          "73": "$1N4937",
+          "74": "GND",
+          "75": "3V3",
+          "76": "SWCLK",
+          "77": "LED1",
+          "78": "UART4_TX",
+          "79": "UART4_RX",
+          "80": "UART5_TX",
+          "83": "UART5_RX",
+          "92": "SCL",
+          "93": "SDA",
+          "94": "N$3961_8",
+          "96": "PB9",
+          "97": "KEY1",
+          "98": "KEY2",
+          "99": "GND",
+          "100": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C70",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C71",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C72",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C73",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C74",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C75",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C76",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C77",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C78",
+        "value": "10UF",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "X1",
+        "value": "",
+        "mpn": "X32258MOB4SI",
+        "category": "crystal",
+        "footprint": "",
+        "pins": {
+          "1": "OSC_OUT",
+          "2": "GND",
+          "3": "OSC_IN",
+          "4": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C12",
+        "value": "",
+        "mpn": "CGA3E2C0G1H150J080AD",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "OSC_IN",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C13",
+        "value": "",
+        "mpn": "CGA3E2C0G1H150J080AD",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "OSC_OUT"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U5",
+        "value": "",
+        "mpn": "ZX-QC36-4.3TPWD",
+        "category": "ic",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "RESET"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R25",
+        "value": "",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "RESET",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C57",
+        "value": "100nF",
+        "mpn": "0603F105M250NT",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "RESET",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U22",
+        "value": "",
+        "mpn": "XT-5050-R",
+        "category": "ic",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "GND",
+          "3": "GND",
+          "4": "N$3961_11",
+          "5": "N$3961_10",
+          "6": "N$3961_9"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R38",
+        "value": "1kΩ",
+        "mpn": "0603WAF4700T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_9",
+          "2": "RGB-B"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R30",
+        "value": "1kΩ",
+        "mpn": "0603WAF4700T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_10",
+          "2": "RGB-G"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R39",
+        "value": "1kΩ",
+        "mpn": "0603WAF4700T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "N$3961_11",
+          "2": "RGB-R"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R42",
+        "value": "",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "$1N8191",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R53",
+        "value": "",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "LED1",
+          "2": "$1N10538"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "LED5",
+        "value": "",
+        "mpn": "LED_0603-R",
+        "category": "led",
+        "footprint": "",
+        "pins": {
+          "1": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "CN2",
+        "value": "",
+        "mpn": "ZX-XH2.54-4PWZ",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "3V3",
+          "2": "SWDIO",
+          "3": "SWCLK",
+          "4": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H13",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x4P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "SDA",
+          "2": "SCL",
+          "3": "SPI_DC",
+          "4": "SPI_CS"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H16",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x2P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "PC9",
+          "2": "PC8"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H17",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x2P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "RST",
+          "2": "SPI1_MOSI"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R49",
+        "value": "22",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "CAN1_TX",
+          "2": "$2N395"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R50",
+        "value": "22",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "CAN1_RX",
+          "2": "$2N396"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U26",
+        "value": "",
+        "mpn": "CA-IF1044VD-Q1",
+        "category": "can",
+        "footprint": "",
+        "pins": {
+          "1": "$2N395",
+          "2": "GND",
+          "3": "+5V",
+          "4": "$2N396",
+          "5": "+5V",
+          "6": "CAN_L",
+          "7": "CAN_H",
+          "8": "GND",
+          "9": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C80",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R51",
+        "value": "120",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "CAN_L",
+          "2": "CAN_H"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U27",
+        "value": "",
+        "mpn": "ZX-SH1.0-3PWT",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "CAN_H",
+          "2": "GND",
+          "3": "CAN_L",
+          "4": "GND",
+          "5": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "SW7",
+        "value": "",
+        "mpn": "TS-1101-C-W",
+        "category": "switch",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "KEY1"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R22",
+        "value": "10k",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "KEY1",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C1",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "KEY1"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "SW8",
+        "value": "",
+        "mpn": "TS-1101-C-W",
+        "category": "switch",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "KEY2"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R44",
+        "value": "10k",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "KEY2",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C2",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "KEY2"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "SW9",
+        "value": "",
+        "mpn": "TS-1101-C-W",
+        "category": "switch",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "KEY0"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R52",
+        "value": "10k",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "KEY0",
+          "2": "3V3"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C81",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "KEY0"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H5",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x3P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "+5V",
+          "3": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H6",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x3P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "GND",
+          "3": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H7",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x3P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "PD12",
+          "2": "PD13",
+          "3": "PD14"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H3",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x4P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "GND",
+          "3": "UART1_TX",
+          "4": "UART1_RX"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H4",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x4P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "UART2_TX",
+          "3": "UART2_RX",
+          "4": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "CN17",
+        "value": "",
+        "mpn": "MX1.25mm-4P-WT",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "UART4_TX",
+          "3": "UART4_RX",
+          "4": "GND",
+          "5": "GND",
+          "6": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H8",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x4P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "UART6_TX",
+          "3": "UART6_RX",
+          "4": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "Q2",
+        "value": "",
+        "mpn": "2N7002_C7420321",
+        "category": "mosfet",
+        "footprint": "",
+        "pins": {
+          "1": "PB15",
+          "2": "GND",
+          "3": "N$55c0_0"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R45",
+        "value": "10kΩ",
+        "mpn": "0603WAF4700T5E",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "PB15",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H9",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x2P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "N$55c0_0"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "SCREW1",
+        "value": "",
+        "mpn": "M3螺丝",
+        "category": "other",
+        "footprint": "",
+        "pins": {},
+        "dnp": false
+      },
+      {
+        "ref": "SCREW2",
+        "value": "",
+        "mpn": "M3螺丝",
+        "category": "other",
+        "footprint": "",
+        "pins": {},
+        "dnp": false
+      },
+      {
+        "ref": "SCREW3",
+        "value": "",
+        "mpn": "M3螺丝",
+        "category": "other",
+        "footprint": "",
+        "pins": {},
+        "dnp": false
+      },
+      {
+        "ref": "SCREW4",
+        "value": "",
+        "mpn": "M3螺丝",
+        "category": "other",
+        "footprint": "",
+        "pins": {},
+        "dnp": false
+      },
+      {
+        "ref": "H11",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x3P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "+5V",
+          "3": "+5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H12",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x3P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "GND",
+          "3": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U28",
+        "value": "",
+        "mpn": "ZX-ZH1.5-4PWT",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "GND",
+          "3": "UART5_TX",
+          "4": "UART5_RX",
+          "5": "GND",
+          "6": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H15",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x2P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "3V3",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "H1",
+        "value": "",
+        "mpn": "HDR-F_2.54_1x4P",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+5V",
+          "2": "UART3_TX",
+          "3": "UART3_RX",
+          "4": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "CN4",
+        "value": "",
+        "mpn": "HX 2.54mm-9P WZ-MS",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "2": "CAN1_L",
+          "3": "CAN1_H",
+          "8": "GND",
+          "9": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "CN5",
+        "value": "",
+        "mpn": "HX 2.54mm-9P WZ-MS",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "2": "CAN1_L",
+          "3": "CAN1_H",
+          "8": "GND",
+          "9": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "CN6",
+        "value": "",
+        "mpn": "HX 2.54mm-9P WZ-MS",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "2": "CAN1_L",
+          "3": "CAN1_H",
+          "8": "GND",
+          "9": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "CN7",
+        "value": "",
+        "mpn": "HX 2.54mm-9P WZ-MS",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "2": "CAN1_L",
+          "3": "CAN1_H",
+          "8": "GND",
+          "9": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U3",
+        "value": "",
+        "mpn": "ZX-XH2.54-9PZZ",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+12V",
+          "2": "GND",
+          "7": "CAN1_H",
+          "8": "CAN1_L"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U4",
+        "value": "",
+        "mpn": "ZX-XH2.54-9PZZ",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+12V",
+          "2": "GND",
+          "7": "CAN1_H",
+          "8": "CAN1_L"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U5",
+        "value": "",
+        "mpn": "ZX-XH2.54-9PZZ",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+12V",
+          "2": "GND",
+          "7": "CAN1_H",
+          "8": "CAN1_L"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U27",
+        "value": "",
+        "mpn": "ZX-SH1.0-3PWT",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "CAN1_H",
+          "2": "GND",
+          "3": "CAN1_L",
+          "4": "GND",
+          "5": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "CN14",
+        "value": "",
+        "mpn": "XT60UPB-M",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C1",
+        "value": "",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "+12V",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C2",
+        "value": "10UF",
+        "mpn": "CAP_0603",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "+12V",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C23",
+        "value": "",
+        "mpn": "JVJ50V470M12x13",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "+12V",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "D4",
+        "value": "",
+        "mpn": "SMF24CA_C19077515",
+        "category": "tvs",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "SW3",
+        "value": "",
+        "mpn": "SS-12D10L5",
+        "category": "switch",
+        "footprint": "",
+        "pins": {
+          "1": "SW12V",
+          "2": "+12V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R51",
+        "value": "120",
+        "mpn": "Res_0603",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "CAN1_L",
+          "2": "CAN1_H"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "SCREW1",
+        "value": "",
+        "mpn": "M3螺丝",
+        "category": "other",
+        "footprint": "",
+        "pins": {},
+        "dnp": false
+      },
+      {
+        "ref": "SCREW2",
+        "value": "",
+        "mpn": "M3螺丝",
+        "category": "other",
+        "footprint": "",
+        "pins": {},
+        "dnp": false
+      },
+      {
+        "ref": "SCREW3",
+        "value": "",
+        "mpn": "M3螺丝",
+        "category": "other",
+        "footprint": "",
+        "pins": {},
+        "dnp": false
+      },
+      {
+        "ref": "SCREW4",
+        "value": "",
+        "mpn": "M3螺丝",
+        "category": "other",
+        "footprint": "",
+        "pins": {},
+        "dnp": false
+      },
+      {
+        "ref": "U28",
+        "value": "",
+        "mpn": "ZX-XH2.54-9PZZ",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "+12V",
+          "2": "GND",
+          "7": "CAN1_H",
+          "8": "CAN1_L"
+        },
+        "dnp": false
+      }
+    ],
+    "nets": [
+      {
+        "name": "N$3961_0",
+        "pins": [
+          {
+            "ref": "U13",
+            "pin": "1"
+          },
+          {
+            "ref": "C58",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "+12V",
+        "pins": [
+          {
+            "ref": "U13",
+            "pin": "2"
+          },
+          {
+            "ref": "C59",
+            "pin": "2"
+          },
+          {
+            "ref": "C60",
+            "pin": "2"
+          },
+          {
+            "ref": "C61",
+            "pin": "2"
+          },
+          {
+            "ref": "C62",
+            "pin": "2"
+          },
+          {
+            "ref": "R29",
+            "pin": "2"
+          },
+          {
+            "ref": "D4",
+            "pin": "2"
+          },
+          {
+            "ref": "SW3",
+            "pin": "2"
+          },
+          {
+            "ref": "CN15",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_1",
+        "pins": [
+          {
+            "ref": "U13",
+            "pin": "3"
+          },
+          {
+            "ref": "R28",
+            "pin": "2"
+          },
+          {
+            "ref": "R29",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_2",
+        "pins": [
+          {
+            "ref": "U13",
+            "pin": "4"
+          },
+          {
+            "ref": "R27",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "FB",
+        "pins": [
+          {
+            "ref": "U13",
+            "pin": "5"
+          },
+          {
+            "ref": "R31",
+            "pin": "2"
+          },
+          {
+            "ref": "R32",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_3",
+        "pins": [
+          {
+            "ref": "U13",
+            "pin": "6"
+          },
+          {
+            "ref": "R33",
+            "pin": "2"
+          },
+          {
+            "ref": "C63",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "GND",
+        "pins": [
+          {
+            "ref": "U13",
+            "pin": "7"
+          },
+          {
+            "ref": "U13",
+            "pin": "9"
+          },
+          {
+            "ref": "C59",
+            "pin": "1"
+          },
+          {
+            "ref": "C60",
+            "pin": "1"
+          },
+          {
+            "ref": "C61",
+            "pin": "1"
+          },
+          {
+            "ref": "C62",
+            "pin": "1"
+          },
+          {
+            "ref": "R27",
+            "pin": "1"
+          },
+          {
+            "ref": "R28",
+            "pin": "1"
+          },
+          {
+            "ref": "R31",
+            "pin": "1"
+          },
+          {
+            "ref": "C63",
+            "pin": "1"
+          },
+          {
+            "ref": "C64",
+            "pin": "1"
+          },
+          {
+            "ref": "C65",
+            "pin": "1"
+          },
+          {
+            "ref": "C66",
+            "pin": "1"
+          },
+          {
+            "ref": "C67",
+            "pin": "1"
+          },
+          {
+            "ref": "D1",
+            "pin": "2"
+          },
+          {
+            "ref": "LED3",
+            "pin": "1"
+          },
+          {
+            "ref": "U15",
+            "pin": "1"
+          },
+          {
+            "ref": "LED4",
+            "pin": "1"
+          },
+          {
+            "ref": "D4",
+            "pin": "1"
+          },
+          {
+            "ref": "CN15",
+            "pin": "1"
+          },
+          {
+            "ref": "R41",
+            "pin": "2"
+          },
+          {
+            "ref": "U16",
+            "pin": "10"
+          },
+          {
+            "ref": "U16",
+            "pin": "20"
+          },
+          {
+            "ref": "U16",
+            "pin": "27"
+          },
+          {
+            "ref": "U16",
+            "pin": "74"
+          },
+          {
+            "ref": "U16",
+            "pin": "99"
+          },
+          {
+            "ref": "X1",
+            "pin": "4"
+          },
+          {
+            "ref": "X1",
+            "pin": "2"
+          },
+          {
+            "ref": "C12",
+            "pin": "2"
+          },
+          {
+            "ref": "C13",
+            "pin": "1"
+          },
+          {
+            "ref": "U5",
+            "pin": "1"
+          },
+          {
+            "ref": "C57",
+            "pin": "2"
+          },
+          {
+            "ref": "U22",
+            "pin": "3"
+          },
+          {
+            "ref": "U22",
+            "pin": "2"
+          },
+          {
+            "ref": "U22",
+            "pin": "1"
+          },
+          {
+            "ref": "LED5",
+            "pin": "1"
+          },
+          {
+            "ref": "CN2",
+            "pin": "4"
+          },
+          {
+            "ref": "U26",
+            "pin": "2"
+          },
+          {
+            "ref": "U26",
+            "pin": "8"
+          },
+          {
+            "ref": "U26",
+            "pin": "9"
+          },
+          {
+            "ref": "U27",
+            "pin": "2"
+          },
+          {
+            "ref": "U27",
+            "pin": "4"
+          },
+          {
+            "ref": "U27",
+            "pin": "5"
+          },
+          {
+            "ref": "SW7",
+            "pin": "1"
+          },
+          {
+            "ref": "SW8",
+            "pin": "1"
+          },
+          {
+            "ref": "SW9",
+            "pin": "1"
+          },
+          {
+            "ref": "H6",
+            "pin": "1"
+          },
+          {
+            "ref": "H6",
+            "pin": "2"
+          },
+          {
+            "ref": "H6",
+            "pin": "3"
+          },
+          {
+            "ref": "H3",
+            "pin": "2"
+          },
+          {
+            "ref": "H4",
+            "pin": "4"
+          },
+          {
+            "ref": "CN17",
+            "pin": "4"
+          },
+          {
+            "ref": "CN17",
+            "pin": "5"
+          },
+          {
+            "ref": "CN17",
+            "pin": "6"
+          },
+          {
+            "ref": "H8",
+            "pin": "4"
+          },
+          {
+            "ref": "Q2",
+            "pin": "2"
+          },
+          {
+            "ref": "R45",
+            "pin": "2"
+          },
+          {
+            "ref": "H12",
+            "pin": "1"
+          },
+          {
+            "ref": "H12",
+            "pin": "2"
+          },
+          {
+            "ref": "H12",
+            "pin": "3"
+          },
+          {
+            "ref": "U28",
+            "pin": "2"
+          },
+          {
+            "ref": "U28",
+            "pin": "5"
+          },
+          {
+            "ref": "U28",
+            "pin": "6"
+          },
+          {
+            "ref": "H15",
+            "pin": "2"
+          },
+          {
+            "ref": "H1",
+            "pin": "4"
+          },
+          {
+            "ref": "C1",
+            "pin": "1"
+          },
+          {
+            "ref": "C2",
+            "pin": "1"
+          },
+          {
+            "ref": "C28",
+            "pin": "1"
+          },
+          {
+            "ref": "C29",
+            "pin": "1"
+          },
+          {
+            "ref": "C30",
+            "pin": "1"
+          },
+          {
+            "ref": "C68",
+            "pin": "2"
+          },
+          {
+            "ref": "C69",
+            "pin": "2"
+          },
+          {
+            "ref": "C70",
+            "pin": "1"
+          },
+          {
+            "ref": "C71",
+            "pin": "1"
+          },
+          {
+            "ref": "C72",
+            "pin": "1"
+          },
+          {
+            "ref": "C73",
+            "pin": "1"
+          },
+          {
+            "ref": "C74",
+            "pin": "1"
+          },
+          {
+            "ref": "C75",
+            "pin": "1"
+          },
+          {
+            "ref": "C76",
+            "pin": "1"
+          },
+          {
+            "ref": "C77",
+            "pin": "1"
+          },
+          {
+            "ref": "C78",
+            "pin": "1"
+          },
+          {
+            "ref": "C80",
+            "pin": "2"
+          },
+          {
+            "ref": "C81",
+            "pin": "1"
+          },
+          {
+            "ref": "R42",
+            "pin": "2"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "N$3961_4",
+        "pins": [
+          {
+            "ref": "U13",
+            "pin": "8"
+          },
+          {
+            "ref": "C58",
+            "pin": "2"
+          },
+          {
+            "ref": "D1",
+            "pin": "1"
+          },
+          {
+            "ref": "L1",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "+5V",
+        "pins": [
+          {
+            "ref": "R32",
+            "pin": "2"
+          },
+          {
+            "ref": "C65",
+            "pin": "2"
+          },
+          {
+            "ref": "C66",
+            "pin": "2"
+          },
+          {
+            "ref": "C67",
+            "pin": "2"
+          },
+          {
+            "ref": "L1",
+            "pin": "2"
+          },
+          {
+            "ref": "R40",
+            "pin": "2"
+          },
+          {
+            "ref": "U15",
+            "pin": "3"
+          },
+          {
+            "ref": "U26",
+            "pin": "3"
+          },
+          {
+            "ref": "U26",
+            "pin": "5"
+          },
+          {
+            "ref": "H5",
+            "pin": "1"
+          },
+          {
+            "ref": "H5",
+            "pin": "2"
+          },
+          {
+            "ref": "H5",
+            "pin": "3"
+          },
+          {
+            "ref": "H3",
+            "pin": "1"
+          },
+          {
+            "ref": "H4",
+            "pin": "1"
+          },
+          {
+            "ref": "CN17",
+            "pin": "1"
+          },
+          {
+            "ref": "H8",
+            "pin": "1"
+          },
+          {
+            "ref": "H9",
+            "pin": "1"
+          },
+          {
+            "ref": "H11",
+            "pin": "1"
+          },
+          {
+            "ref": "H11",
+            "pin": "2"
+          },
+          {
+            "ref": "H11",
+            "pin": "3"
+          },
+          {
+            "ref": "U28",
+            "pin": "1"
+          },
+          {
+            "ref": "H1",
+            "pin": "1"
+          },
+          {
+            "ref": "C29",
+            "pin": "2"
+          },
+          {
+            "ref": "C80",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_5",
+        "pins": [
+          {
+            "ref": "R33",
+            "pin": "1"
+          },
+          {
+            "ref": "C64",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_6",
+        "pins": [
+          {
+            "ref": "R40",
+            "pin": "1"
+          },
+          {
+            "ref": "LED3",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "3V3",
+        "pins": [
+          {
+            "ref": "U15",
+            "pin": "2"
+          },
+          {
+            "ref": "U15",
+            "pin": "4"
+          },
+          {
+            "ref": "R12",
+            "pin": "2"
+          },
+          {
+            "ref": "U16",
+            "pin": "7"
+          },
+          {
+            "ref": "U16",
+            "pin": "6"
+          },
+          {
+            "ref": "U16",
+            "pin": "11"
+          },
+          {
+            "ref": "U16",
+            "pin": "19"
+          },
+          {
+            "ref": "U16",
+            "pin": "21"
+          },
+          {
+            "ref": "U16",
+            "pin": "22"
+          },
+          {
+            "ref": "U16",
+            "pin": "28"
+          },
+          {
+            "ref": "U16",
+            "pin": "50"
+          },
+          {
+            "ref": "U16",
+            "pin": "75"
+          },
+          {
+            "ref": "U16",
+            "pin": "100"
+          },
+          {
+            "ref": "CN2",
+            "pin": "1"
+          },
+          {
+            "ref": "H15",
+            "pin": "1"
+          },
+          {
+            "ref": "C28",
+            "pin": "2"
+          },
+          {
+            "ref": "C30",
+            "pin": "2"
+          },
+          {
+            "ref": "C70",
+            "pin": "2"
+          },
+          {
+            "ref": "C71",
+            "pin": "2"
+          },
+          {
+            "ref": "C72",
+            "pin": "2"
+          },
+          {
+            "ref": "C73",
+            "pin": "2"
+          },
+          {
+            "ref": "C74",
+            "pin": "2"
+          },
+          {
+            "ref": "C75",
+            "pin": "2"
+          },
+          {
+            "ref": "C76",
+            "pin": "2"
+          },
+          {
+            "ref": "C77",
+            "pin": "2"
+          },
+          {
+            "ref": "C78",
+            "pin": "2"
+          },
+          {
+            "ref": "R22",
+            "pin": "2"
+          },
+          {
+            "ref": "R25",
+            "pin": "2"
+          },
+          {
+            "ref": "R44",
+            "pin": "2"
+          },
+          {
+            "ref": "R52",
+            "pin": "2"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "N$3961_7",
+        "pins": [
+          {
+            "ref": "R12",
+            "pin": "1"
+          },
+          {
+            "ref": "LED4",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SW12V",
+        "pins": [
+          {
+            "ref": "SW3",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_8",
+        "pins": [
+          {
+            "ref": "R41",
+            "pin": "1"
+          },
+          {
+            "ref": "U16",
+            "pin": "94"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "KEY0",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "23"
+          },
+          {
+            "ref": "SW9",
+            "pin": "2"
+          },
+          {
+            "ref": "C81",
+            "pin": "2"
+          },
+          {
+            "ref": "R52",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PA1",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "24"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART2_TX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "25"
+          },
+          {
+            "ref": "H4",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART2_RX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "26"
+          },
+          {
+            "ref": "H4",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SPI1_SCK",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "30"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SPI1_MISO",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "31"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SPI1_MOSI",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "32"
+          },
+          {
+            "ref": "H17",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SPI_CS",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "35"
+          },
+          {
+            "ref": "H13",
+            "pin": "4"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SPI_DC",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "36"
+          },
+          {
+            "ref": "H13",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PB10",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "47"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PB14",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "53"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PB15",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "54"
+          },
+          {
+            "ref": "Q2",
+            "pin": "1"
+          },
+          {
+            "ref": "R45",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PA8",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "67"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART1_TX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "68"
+          },
+          {
+            "ref": "H3",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART1_RX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "69"
+          },
+          {
+            "ref": "H3",
+            "pin": "4"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "CAN1_RX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "70"
+          },
+          {
+            "ref": "R50",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "CAN1_TX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "71"
+          },
+          {
+            "ref": "R49",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SWDIO",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "72"
+          },
+          {
+            "ref": "CN2",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SCL",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "92"
+          },
+          {
+            "ref": "H13",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SDA",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "93"
+          },
+          {
+            "ref": "H13",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PB9",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "96"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SWCLK",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "76"
+          },
+          {
+            "ref": "CN2",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "LED1",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "77"
+          },
+          {
+            "ref": "R53",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PC0",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "15"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "RGB-B",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "17"
+          },
+          {
+            "ref": "R38",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "RGB-G",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "18"
+          },
+          {
+            "ref": "R30",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "RGB-R",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "33"
+          },
+          {
+            "ref": "R39",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART3_TX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "55"
+          },
+          {
+            "ref": "H1",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART3_RX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "56"
+          },
+          {
+            "ref": "H1",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PD12",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "59"
+          },
+          {
+            "ref": "H7",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PD13",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "60"
+          },
+          {
+            "ref": "H7",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PD14",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "61"
+          },
+          {
+            "ref": "H7",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PD15",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "62"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART6_TX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "63"
+          },
+          {
+            "ref": "H8",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART6_RX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "64"
+          },
+          {
+            "ref": "H8",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PC8",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "65"
+          },
+          {
+            "ref": "H16",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "PC9",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "66"
+          },
+          {
+            "ref": "H16",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART4_TX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "78"
+          },
+          {
+            "ref": "CN17",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART4_RX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "79"
+          },
+          {
+            "ref": "CN17",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART5_TX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "80"
+          },
+          {
+            "ref": "U28",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "UART5_RX",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "83"
+          },
+          {
+            "ref": "U28",
+            "pin": "4"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "RST",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "1"
+          },
+          {
+            "ref": "H17",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "KEY1",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "97"
+          },
+          {
+            "ref": "SW7",
+            "pin": "2"
+          },
+          {
+            "ref": "C1",
+            "pin": "2"
+          },
+          {
+            "ref": "R22",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "KEY2",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "98"
+          },
+          {
+            "ref": "SW8",
+            "pin": "2"
+          },
+          {
+            "ref": "C2",
+            "pin": "2"
+          },
+          {
+            "ref": "R44",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "RESET",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "14"
+          },
+          {
+            "ref": "U5",
+            "pin": "2"
+          },
+          {
+            "ref": "C57",
+            "pin": "1"
+          },
+          {
+            "ref": "R25",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "OSC_IN",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "12"
+          },
+          {
+            "ref": "X1",
+            "pin": "3"
+          },
+          {
+            "ref": "C12",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "OSC_OUT",
+        "pins": [
+          {
+            "ref": "U16",
+            "pin": "13"
+          },
+          {
+            "ref": "X1",
+            "pin": "1"
+          },
+          {
+            "ref": "C13",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_9",
+        "pins": [
+          {
+            "ref": "U22",
+            "pin": "6"
+          },
+          {
+            "ref": "R38",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_10",
+        "pins": [
+          {
+            "ref": "U22",
+            "pin": "5"
+          },
+          {
+            "ref": "R30",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$3961_11",
+        "pins": [
+          {
+            "ref": "U22",
+            "pin": "4"
+          },
+          {
+            "ref": "R39",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "CAN_L",
+        "pins": [
+          {
+            "ref": "U26",
+            "pin": "6"
+          },
+          {
+            "ref": "U27",
+            "pin": "3"
+          },
+          {
+            "ref": "R51",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "CAN_H",
+        "pins": [
+          {
+            "ref": "U26",
+            "pin": "7"
+          },
+          {
+            "ref": "U27",
+            "pin": "1"
+          },
+          {
+            "ref": "R51",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "N$55c0_0",
+        "pins": [
+          {
+            "ref": "Q2",
+            "pin": "3"
+          },
+          {
+            "ref": "H9",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N971",
+        "pins": [
+          {
+            "ref": "C58",
+            "pin": "2"
+          },
+          {
+            "ref": "D1",
+            "pin": "1"
+          },
+          {
+            "ref": "L1",
+            "pin": "1"
+          },
+          {
+            "ref": "U13",
+            "pin": "8"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N968",
+        "pins": [
+          {
+            "ref": "C58",
+            "pin": "1"
+          },
+          {
+            "ref": "U13",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N966",
+        "pins": [
+          {
+            "ref": "C63",
+            "pin": "2"
+          },
+          {
+            "ref": "R33",
+            "pin": "2"
+          },
+          {
+            "ref": "U13",
+            "pin": "6"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N967",
+        "pins": [
+          {
+            "ref": "C64",
+            "pin": "2"
+          },
+          {
+            "ref": "R33",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N4933",
+        "pins": [
+          {
+            "ref": "C68",
+            "pin": "1"
+          },
+          {
+            "ref": "U16",
+            "pin": "49"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N4937",
+        "pins": [
+          {
+            "ref": "C69",
+            "pin": "1"
+          },
+          {
+            "ref": "U16",
+            "pin": "73"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N977",
+        "pins": [
+          {
+            "ref": "LED3",
+            "pin": "2"
+          },
+          {
+            "ref": "R40",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N1398",
+        "pins": [
+          {
+            "ref": "LED4",
+            "pin": "2"
+          },
+          {
+            "ref": "R12",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$2N3350",
+        "pins": [
+          {
+            "ref": "Q2",
+            "pin": "3"
+          },
+          {
+            "ref": "H9",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N974",
+        "pins": [
+          {
+            "ref": "R27",
+            "pin": "2"
+          },
+          {
+            "ref": "U13",
+            "pin": "4"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N973",
+        "pins": [
+          {
+            "ref": "R28",
+            "pin": "2"
+          },
+          {
+            "ref": "R29",
+            "pin": "1"
+          },
+          {
+            "ref": "U13",
+            "pin": "3"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N8135",
+        "pins": [
+          {
+            "ref": "R30",
+            "pin": "1"
+          },
+          {
+            "ref": "U22",
+            "pin": "5"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N8134",
+        "pins": [
+          {
+            "ref": "R38",
+            "pin": "1"
+          },
+          {
+            "ref": "U22",
+            "pin": "6"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N8133",
+        "pins": [
+          {
+            "ref": "R39",
+            "pin": "1"
+          },
+          {
+            "ref": "U22",
+            "pin": "4"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N3746",
+        "pins": [
+          {
+            "ref": "R41",
+            "pin": "1"
+          },
+          {
+            "ref": "U16",
+            "pin": "94"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N8191",
+        "pins": [
+          {
+            "ref": "R42",
+            "pin": "1"
+          },
+          {
+            "ref": "U16",
+            "pin": "37"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$2N395",
+        "pins": [
+          {
+            "ref": "R49",
+            "pin": "2"
+          },
+          {
+            "ref": "U26",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$2N396",
+        "pins": [
+          {
+            "ref": "R50",
+            "pin": "2"
+          },
+          {
+            "ref": "U26",
+            "pin": "4"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "$1N10538",
+        "pins": [
+          {
+            "ref": "R53",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "CAN1_L",
+        "pins": [
+          {
+            "ref": "CN4",
+            "pin": "2"
+          },
+          {
+            "ref": "CN5",
+            "pin": "2"
+          },
+          {
+            "ref": "CN6",
+            "pin": "2"
+          },
+          {
+            "ref": "CN7",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "8"
+          },
+          {
+            "ref": "U4",
+            "pin": "8"
+          },
+          {
+            "ref": "U5",
+            "pin": "8"
+          },
+          {
+            "ref": "U27",
+            "pin": "3"
+          },
+          {
+            "ref": "U28",
+            "pin": "8"
+          },
+          {
+            "ref": "R51",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "CAN1_H",
+        "pins": [
+          {
+            "ref": "CN4",
+            "pin": "3"
+          },
+          {
+            "ref": "CN5",
+            "pin": "3"
+          },
+          {
+            "ref": "CN6",
+            "pin": "3"
+          },
+          {
+            "ref": "CN7",
+            "pin": "3"
+          },
+          {
+            "ref": "U3",
+            "pin": "7"
+          },
+          {
+            "ref": "U4",
+            "pin": "7"
+          },
+          {
+            "ref": "U5",
+            "pin": "7"
+          },
+          {
+            "ref": "U27",
+            "pin": "1"
+          },
+          {
+            "ref": "U28",
+            "pin": "7"
+          },
+          {
+            "ref": "R51",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "GND",
+        "pins": [
+          {
+            "ref": "CN4",
+            "pin": "8"
+          },
+          {
+            "ref": "CN5",
+            "pin": "8"
+          },
+          {
+            "ref": "CN6",
+            "pin": "8"
+          },
+          {
+            "ref": "CN7",
+            "pin": "8"
+          },
+          {
+            "ref": "U3",
+            "pin": "2"
+          },
+          {
+            "ref": "U4",
+            "pin": "2"
+          },
+          {
+            "ref": "U5",
+            "pin": "2"
+          },
+          {
+            "ref": "U27",
+            "pin": "2"
+          },
+          {
+            "ref": "U27",
+            "pin": "4"
+          },
+          {
+            "ref": "U27",
+            "pin": "5"
+          },
+          {
+            "ref": "CN14",
+            "pin": "1"
+          },
+          {
+            "ref": "C23",
+            "pin": "2"
+          },
+          {
+            "ref": "D4",
+            "pin": "1"
+          },
+          {
+            "ref": "U28",
+            "pin": "2"
+          },
+          {
+            "ref": "C1",
+            "pin": "2"
+          },
+          {
+            "ref": "C2",
+            "pin": "2"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "+12V",
+        "pins": [
+          {
+            "ref": "CN4",
+            "pin": "9"
+          },
+          {
+            "ref": "CN5",
+            "pin": "9"
+          },
+          {
+            "ref": "CN6",
+            "pin": "9"
+          },
+          {
+            "ref": "CN7",
+            "pin": "9"
+          },
+          {
+            "ref": "U3",
+            "pin": "1"
+          },
+          {
+            "ref": "U4",
+            "pin": "1"
+          },
+          {
+            "ref": "U5",
+            "pin": "1"
+          },
+          {
+            "ref": "CN14",
+            "pin": "2"
+          },
+          {
+            "ref": "C23",
+            "pin": "1"
+          },
+          {
+            "ref": "D4",
+            "pin": "2"
+          },
+          {
+            "ref": "SW3",
+            "pin": "2"
+          },
+          {
+            "ref": "U28",
+            "pin": "1"
+          },
+          {
+            "ref": "C1",
+            "pin": "1"
+          },
+          {
+            "ref": "C2",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SW12V",
+        "pins": [
+          {
+            "ref": "SW3",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      }
+    ]
+  },
+  "findings": [
+    {
+      "rule": "BOM-001",
+      "title": "R32 原理图写 50k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R32"
+        ],
+        "nets": [
+          "FB",
+          "+5V"
+        ]
+      },
+      "observed": "Value=50k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.066,
+      "formula": "declared / actual = 50 kΩ / 3.3 kΩ = 15.15",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF3301T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 50 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R32",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "C65 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C65"
+        ],
+        "nets": [
+          "GND",
+          "+5V"
+        ]
+      },
+      "observed": "Value=47uF；Device=CL10C101JB8NNNC（容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.0000021276595744680853,
+      "formula": "declared / actual = 47 µF / 100 pF = 470000.00",
+      "evidence": [
+        {
+          "doc": "器件库 CL10C101JB8NNNC",
+          "locator": "device description",
+          "quote": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 100 pF，要么把 Device 换成 47 µF 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:C65",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "C66 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C66"
+        ],
+        "nets": [
+          "GND",
+          "+5V"
+        ]
+      },
+      "observed": "Value=47uF；Device=CL10C101JB8NNNC（容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.0000021276595744680853,
+      "formula": "declared / actual = 47 µF / 100 pF = 470000.00",
+      "evidence": [
+        {
+          "doc": "器件库 CL10C101JB8NNNC",
+          "locator": "device description",
+          "quote": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 100 pF，要么把 Device 换成 47 µF 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:C66",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "C67 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C67"
+        ],
+        "nets": [
+          "GND",
+          "+5V"
+        ]
+      },
+      "observed": "Value=47uF；Device=CL10C101JB8NNNC（容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.0000021276595744680853,
+      "formula": "declared / actual = 47 µF / 100 pF = 470000.00",
+      "evidence": [
+        {
+          "doc": "器件库 CL10C101JB8NNNC",
+          "locator": "device description",
+          "quote": "容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 100 pF，要么把 Device 换成 47 µF 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:C67",
+      "board": "Board1"
+    },
+    {
+      "rule": "ANA-001",
+      "title": "U13 输出电压最坏情况 1.568~1.633 V（±2.0%）",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "U13",
+          "R32",
+          "R31"
+        ],
+        "nets": [
+          "+5V",
+          "FB"
+        ]
+      },
+      "observed": "1.600 V 标称，最坏 1.568~1.633 V",
+      "limit": "系统要求 4.75~5.25 V",
+      "margin": 0.02040818601365475,
+      "formula": "Vout = Vref(1+Rtop/Rbot) + Ifb·Rtop；取 Vref±1.0%、R±1.0%、Ifb=0~0.2µA 的极值组合",
+      "evidence": [
+        {
+          "doc": "TPS54560 5-A 60-V Step-Down Converter Datasheet",
+          "rev": "",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+          "quote": "Input voltage 60 V; output current 5 A; reference voltage 0.8 V",
+          "url": "",
+          "confidence": "reference",
+          "field": "recommended.vref"
+        },
+        {
+          "doc": "TPS54560 5-A 60-V Step-Down Converter Datasheet",
+          "rev": "",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+          "quote": "Input voltage 60 V; output current 5 A; reference voltage 0.8 V",
+          "url": "",
+          "confidence": "reference",
+          "field": "recommended.vref_tol"
+        }
+      ],
+      "judgment": "分压电阻用 1% 不代表输出 1%：Vref 精度、FB 偏置电流、电阻温漂会叠加，最坏情况要按极值组合算。",
+      "consequence": "批量输出偏高/偏低，ADC 基准漂移、通信电平余量不足；极端批次无法通过测试。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用 0.1% 电阻、降低分压电阻阻值（提高分压电流）或选更高精度基准",
+          "auto": false
+        }
+      ],
+      "verify": "用极值法/蒙特卡洛复核；批量抽测输出分布。",
+      "assumption": false,
+      "id": "Board1:ANA-001:U13,R32,R31",
+      "board": "Board1"
+    },
+    {
+      "rule": "ANA-004",
+      "title": "SCL 没有上拉到 3V3 的电阻",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [],
+        "nets": [
+          "SCL",
+          "3V3"
+        ]
+      },
+      "observed": "未识别到上拉电阻",
+      "limit": "需要 933 Ω ~ 2.36 kΩ 的上拉",
+      "margin": 0,
+      "formula": "I²C 开漏总线必须 external pull-up",
+      "evidence": [
+        {
+          "doc": "I2C-bus specification (NXP UM10204)",
+          "locator": "7.1 Pull-up resistor sizing",
+          "quote": "Rp(max) = tr/(0.8473·Cb)",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "I2C 不是“接上就能通”：没有上拉，开漏永远拉不高；上拉太大，上升沿过慢，400k 下直接误码。",
+      "consequence": "总线锁死、ACK 丢失、低温/长线时随机不通。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "在 SCL 与 3V3 之间加上拉电阻（先按 2.36 kΩ 取值）",
+          "auto": false
+        }
+      ],
+      "verify": "示波器看 SCL/SDA 上升时间与电平；最坏 Cb 下留 30% 余量。",
+      "assumption": false,
+      "id": "Board1:ANA-004:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "ANA-004",
+      "title": "SDA 没有上拉到 3V3 的电阻",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [],
+        "nets": [
+          "SDA",
+          "3V3"
+        ]
+      },
+      "observed": "未识别到上拉电阻",
+      "limit": "需要 933 Ω ~ 2.36 kΩ 的上拉",
+      "margin": 0,
+      "formula": "I²C 开漏总线必须 external pull-up",
+      "evidence": [
+        {
+          "doc": "I2C-bus specification (NXP UM10204)",
+          "locator": "7.1 Pull-up resistor sizing",
+          "quote": "Rp(max) = tr/(0.8473·Cb)",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "I2C 不是“接上就能通”：没有上拉，开漏永远拉不高；上拉太大，上升沿过慢，400k 下直接误码。",
+      "consequence": "总线锁死、ACK 丢失、低温/长线时随机不通。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "在 SDA 与 3V3 之间加上拉电阻（先按 2.36 kΩ 取值）",
+          "auto": false
+        }
+      ],
+      "verify": "示波器看 SCL/SDA 上升时间与电平；最坏 Cb 下留 30% 余量。",
+      "assumption": false,
+      "id": "Board1:ANA-004:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R27 原理图写 250k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R27"
+        ],
+        "nets": [
+          "GND",
+          "N$3961_2"
+        ]
+      },
+      "observed": "Value=250k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.013200000000000002,
+      "formula": "declared / actual = 250 kΩ / 3.3 kΩ = 75.76",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF3301T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 250 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R27",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R28 原理图写 100k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R28"
+        ],
+        "nets": [
+          "GND",
+          "N$3961_1"
+        ]
+      },
+      "observed": "Value=100k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.033,
+      "formula": "declared / actual = 100 kΩ / 3.3 kΩ = 30.30",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF3301T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 100 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R28",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R29 原理图写 500k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R29"
+        ],
+        "nets": [
+          "N$3961_1",
+          "+12V"
+        ]
+      },
+      "observed": "Value=500k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.006600000000000001,
+      "formula": "declared / actual = 500 kΩ / 3.3 kΩ = 151.52",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF3301T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 500 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R29",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R31 原理图写 10k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R31"
+        ],
+        "nets": [
+          "GND",
+          "FB"
+        ]
+      },
+      "observed": "Value=10k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.33,
+      "formula": "declared / actual = 10 kΩ / 3.3 kΩ = 3.03",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF3301T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 10 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R31",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R33 原理图写 15k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R33"
+        ],
+        "nets": [
+          "N$3961_5",
+          "N$3961_3"
+        ]
+      },
+      "observed": "Value=15k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.21999999999999997,
+      "formula": "declared / actual = 15 kΩ / 3.3 kΩ = 4.55",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF3301T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 15 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R33",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R12 原理图写 1k，实际 MPN 0603WAF4700T5E 是 470 Ω",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R12"
+        ],
+        "nets": [
+          "N$3961_7",
+          "3V3"
+        ]
+      },
+      "observed": "Value=1k；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.47000000000000003,
+      "formula": "declared / actual = 1 kΩ / 470 Ω = 2.13",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF4700T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 1 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R12",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "C57 原理图写 100nF，实际 MPN 0603F105M250NT 是 1 µF",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C57"
+        ],
+        "nets": [
+          "RESET",
+          "GND"
+        ]
+      },
+      "observed": "Value=100nF；Device=0603F105M250NT（容值:1uF;精度:±20%;额定电压:25V;温度系数:Y5V;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.10000000000000002,
+      "formula": "declared / actual = 100 nF / 1 µF = 0.10",
+      "evidence": [
+        {
+          "doc": "器件库 0603F105M250NT",
+          "locator": "device description",
+          "quote": "容值:1uF;精度:±20%;额定电压:25V;温度系数:Y5V;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 1 µF，要么把 Device 换成 100 nF 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:C57",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R38 原理图写 1kΩ，实际 MPN 0603WAF4700T5E 是 470 Ω",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R38"
+        ],
+        "nets": [
+          "N$3961_9",
+          "RGB-B"
+        ]
+      },
+      "observed": "Value=1kΩ；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.47000000000000003,
+      "formula": "declared / actual = 1 kΩ / 470 Ω = 2.13",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF4700T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 1 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R38",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R30 原理图写 1kΩ，实际 MPN 0603WAF4700T5E 是 470 Ω",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R30"
+        ],
+        "nets": [
+          "N$3961_10",
+          "RGB-G"
+        ]
+      },
+      "observed": "Value=1kΩ；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.47000000000000003,
+      "formula": "declared / actual = 1 kΩ / 470 Ω = 2.13",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF4700T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 1 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R30",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R39 原理图写 1kΩ，实际 MPN 0603WAF4700T5E 是 470 Ω",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R39"
+        ],
+        "nets": [
+          "N$3961_11",
+          "RGB-R"
+        ]
+      },
+      "observed": "Value=1kΩ；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.47000000000000003,
+      "formula": "declared / actual = 1 kΩ / 470 Ω = 2.13",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF4700T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 1 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R39",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-001",
+      "title": "R45 原理图写 10kΩ，实际 MPN 0603WAF4700T5E 是 470 Ω",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R45"
+        ],
+        "nets": [
+          "PB15",
+          "GND"
+        ]
+      },
+      "observed": "Value=10kΩ；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）",
+      "limit": "BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致",
+      "margin": 0.047,
+      "formula": "declared / actual = 10 kΩ / 470 Ω = 21.28",
+      "evidence": [
+        {
+          "doc": "器件库 0603WAF4700T5E",
+          "locator": "device description",
+          "quote": "电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。",
+      "consequence": "分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 10 kΩ 对应的 MPN，并同步 BOM",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。",
+      "assumption": false,
+      "id": "Board1:BOM-001:R45",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-101",
+      "title": "+5V / PC9 并行间距 20.8 mil < 3W（70.9 mil）",
+      "severity": "major",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "+5V",
+          "PC9"
+        ],
+        "x": 1835,
+        "y": -1105
+      },
+      "observed": "层 2，重叠 3.3 mm，线宽 23.6 mil",
+      "limit": "一般网络建议 3W：中心距 ≥ 70.9 mil",
+      "margin": 0.29388846555470993,
+      "formula": "间距比 = 中心距 / 线宽 = 20.8 / 23.6 = 0.88W",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则（3W/10W）",
+          "locator": "走线间距",
+          "quote": "3W 保持约 70% 电场不互扰，10W 约 98%",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。",
+      "consequence": "串扰、时钟抖动、模拟小信号被数字噪声污染。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "拉开到 ≥ 71 mil，或缩短并行长度/加地线隔离",
+          "auto": false
+        }
+      ],
+      "verify": "SI 仿真或近场探头；关键网络实测眼图/抖动。",
+      "assumption": false,
+      "id": "Board1:PCB-101:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PWR-002",
+      "title": "+12V 缺少输入保险丝",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "nets": [
+          "+12V"
+        ]
+      },
+      "observed": "输入轨最大 1.5 A",
+      "limit": "要求输入保护（constraints.requirements.fuse=true）",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "项目约束",
+          "locator": "requirements.fuse",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "保险丝是最后一道防线：选大了不起作用，选小了正常启动就断。",
+      "consequence": "后级短路时烧板/起火，无法通过安规。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "加自恢复/一次性保险丝，额定 ≥ 2.3 A",
+          "auto": false
+        }
+      ],
+      "verify": "按启动浪涌与稳态电流选型，做短路测试。",
+      "assumption": false,
+      "id": "Board1:PWR-002:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PWR-002",
+      "title": "+12V 缺少输入保险丝",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "nets": [
+          "+12V"
+        ]
+      },
+      "observed": "输入轨最大 1.5 A",
+      "limit": "要求输入保护（constraints.requirements.fuse=true）",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "项目约束",
+          "locator": "requirements.fuse",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "保险丝是最后一道防线：选大了不起作用，选小了正常启动就断。",
+      "consequence": "后级短路时烧板/起火，无法通过安规。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "加自恢复/一次性保险丝，额定 ≥ 2.3 A",
+          "auto": false
+        }
+      ],
+      "verify": "按启动浪涌与稳态电流选型，做短路测试。",
+      "assumption": false,
+      "id": "Board2:PWR-002:design",
+      "board": "Board2"
+    },
+    {
+      "rule": "PWR-004",
+      "title": "U13 输出电容 10 µF < 需求 47 µF（+5V）",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "U13",
+          "C65",
+          "C66",
+          "C67",
+          "C29",
+          "C80"
+        ],
+        "nets": [
+          "+5V"
+        ]
+      },
+      "observed": "5 只电容，按实际器件值合计 10 µF；另有 1 只未标值",
+      "limit": "手册建议 ≥ 47 µF",
+      "margin": 0.21277234042553192,
+      "formula": "C_out = Σ C_actual(+5V) = 10 µF",
+      "evidence": [
+        {
+          "doc": "TPS54560 5-A 60-V Step-Down Converter Datasheet",
+          "rev": "",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+          "quote": "Input voltage 60 V; output current 5 A; reference voltage 0.8 V",
+          "url": "",
+          "confidence": "reference",
+          "field": "recommended.cout_min_uf"
+        }
+      ],
+      "judgment": "输出电容是环路的一部分；Value 写 47µF、实物是 100pF，环路和纹波会一起崩。",
+      "consequence": "输出纹波大、负载跳变跌落、环路振荡；严重时上电过冲。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "按实际器件值补足到 ≥ 47 µF（注意 DC-bias 与 ESR）",
+          "auto": false
+        }
+      ],
+      "verify": "满载/半载/跳变测纹波与环路；按实际偏压曲线复核有效容值。",
+      "assumption": false,
+      "id": "Board1:PWR-004:U13,C65,C66,C67,C29,C80",
+      "board": "Board1"
+    },
+    {
+      "rule": "DER-003",
+      "title": "C59 电容耐压降额不足",
+      "severity": "minor",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C59"
+        ],
+        "nets": [
+          "GND",
+          "+12V"
+        ]
+      },
+      "observed": "最坏 13.20 V / 额定 16 V",
+      "limit": "陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）",
+      "margin": 0.825,
+      "formula": "13.20 / 16 = 83%；DC-bias 后有效容值约 792 nF（−64%）",
+      "evidence": [
+        {
+          "doc": "",
+          "locator": "rated voltage / DC bias curve",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。",
+      "consequence": "有效容值不足，纹波超标、环路不稳、复位误动作。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用 ≥ 17 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R",
+          "auto": false
+        }
+      ],
+      "verify": "按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。",
+      "assumption": false,
+      "id": "Board1:DER-003:C59",
+      "board": "Board1"
+    },
+    {
+      "rule": "DER-003",
+      "title": "C60 电容耐压降额不足",
+      "severity": "minor",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C60"
+        ],
+        "nets": [
+          "GND",
+          "+12V"
+        ]
+      },
+      "observed": "最坏 13.20 V / 额定 16 V",
+      "limit": "陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）",
+      "margin": 0.825,
+      "formula": "13.20 / 16 = 83%；DC-bias 后有效容值约 792 nF（−64%）",
+      "evidence": [
+        {
+          "doc": "",
+          "locator": "rated voltage / DC bias curve",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。",
+      "consequence": "有效容值不足，纹波超标、环路不稳、复位误动作。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用 ≥ 17 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R",
+          "auto": false
+        }
+      ],
+      "verify": "按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。",
+      "assumption": false,
+      "id": "Board1:DER-003:C60",
+      "board": "Board1"
+    },
+    {
+      "rule": "DER-003",
+      "title": "C61 电容耐压降额不足",
+      "severity": "minor",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C61"
+        ],
+        "nets": [
+          "GND",
+          "+12V"
+        ]
+      },
+      "observed": "最坏 13.20 V / 额定 16 V",
+      "limit": "陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）",
+      "margin": 0.825,
+      "formula": "13.20 / 16 = 83%；DC-bias 后有效容值约 792 nF（−64%）",
+      "evidence": [
+        {
+          "doc": "",
+          "locator": "rated voltage / DC bias curve",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。",
+      "consequence": "有效容值不足，纹波超标、环路不稳、复位误动作。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用 ≥ 17 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R",
+          "auto": false
+        }
+      ],
+      "verify": "按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。",
+      "assumption": false,
+      "id": "Board1:DER-003:C61",
+      "board": "Board1"
+    },
+    {
+      "rule": "DER-003",
+      "title": "C62 电容耐压降额不足",
+      "severity": "minor",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C62"
+        ],
+        "nets": [
+          "GND",
+          "+12V"
+        ]
+      },
+      "observed": "最坏 13.20 V / 额定 16 V",
+      "limit": "陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）",
+      "margin": 0.825,
+      "formula": "13.20 / 16 = 83%；DC-bias 后有效容值约 792 nF（−64%）",
+      "evidence": [
+        {
+          "doc": "",
+          "locator": "rated voltage / DC bias curve",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。",
+      "consequence": "有效容值不足，纹波超标、环路不稳、复位误动作。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用 ≥ 17 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R",
+          "auto": false
+        }
+      ],
+      "verify": "按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。",
+      "assumption": false,
+      "id": "Board1:DER-003:C62",
+      "board": "Board1"
+    },
+    {
+      "rule": "DIG-003",
+      "title": "CAN 支线 0.2 m 超过 500 kbps 建议 0.15 m",
+      "severity": "minor",
+      "gate": "schematic",
+      "location": {
+        "nets": [
+          "CAN_H",
+          "CAN_L"
+        ]
+      },
+      "observed": "0.2 m",
+      "limit": "≤ 0.15 m",
+      "margin": 1.3333333333333335,
+      "formula": "支线长度按比特率经验表",
+      "evidence": [
+        {
+          "doc": "CAN 布线经验",
+          "locator": "stub length vs bitrate",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "支线是 CAN 反射的来源；能短则短，节点多时用菊花链而不是星形。",
+      "consequence": "高速下误码、偶发总线关闭。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "缩短支线/改菊花链，必要时降速",
+          "auto": false
+        }
+      ],
+      "verify": "示波器看差分眼图与振铃。",
+      "assumption": false,
+      "id": "Board1:DIG-003:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "DIG-003",
+      "title": "CAN 支线 0.2 m 超过 500 kbps 建议 0.15 m",
+      "severity": "minor",
+      "gate": "schematic",
+      "location": {
+        "nets": [
+          "CAN1_H",
+          "CAN1_L"
+        ]
+      },
+      "observed": "0.2 m",
+      "limit": "≤ 0.15 m",
+      "margin": 1.3333333333333335,
+      "formula": "支线长度按比特率经验表",
+      "evidence": [
+        {
+          "doc": "CAN 布线经验",
+          "locator": "stub length vs bitrate",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "支线是 CAN 反射的来源；能短则短，节点多时用菊花链而不是星形。",
+      "consequence": "高速下误码、偶发总线关闭。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "缩短支线/改菊花链，必要时降速",
+          "auto": false
+        }
+      ],
+      "verify": "示波器看差分眼图与振铃。",
+      "assumption": false,
+      "id": "Board2:DIG-003:design",
+      "board": "Board2"
+    },
+    {
+      "rule": "PCB-004",
+      "title": "C61 距 U13 电源脚 5.2 mm，偏远",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "refs": [
+          "C61",
+          "U13"
+        ],
+        "nets": [
+          "+12V"
+        ],
+        "x": 505.721,
+        "y": -622.436
+      },
+      "observed": "5.2 mm（最近电容 C61）",
+      "limit": "高频去耦 ≤ 5 mm；MCU 主去耦建议 ≤ 3 mm",
+      "margin": 1.03231696,
+      "formula": "焊盘边缘距离（mm）",
+      "evidence": [
+        {
+          "doc": "去耦布局经验 / 器件手册",
+          "locator": "bypass capacitor placement",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "电容离得远，引线电感就把高频旁路变成“摆设”；10MHz 以上，1cm 的走线就是 10nH。",
+      "consequence": "高频噪声不过电容，EMC 辐射/抗扰度变差。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "把 100nF 移到电源脚 2~5mm 内，地端单独过孔",
+          "auto": false
+        }
+      ],
+      "verify": "近场探头/频谱看电源噪声；回流路径用仿真或目视。",
+      "assumption": false,
+      "id": "Board1:PCB-004:C61,U13",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-101",
+      "title": "RGB-R / 3V3 并行间距 14.0 mil < 3W（30.0 mil）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "RGB-R",
+          "3V3"
+        ],
+        "x": 911.4998,
+        "y": -1579.0157
+      },
+      "observed": "层 2，重叠 3.0 mm，线宽 10.0 mil",
+      "limit": "一般网络建议 3W：中心距 ≥ 30.0 mil",
+      "margin": 0.4671899999999975,
+      "formula": "间距比 = 中心距 / 线宽 = 14.0 / 10.0 = 1.40W",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则（3W/10W）",
+          "locator": "走线间距",
+          "quote": "3W 保持约 70% 电场不互扰，10W 约 98%",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。",
+      "consequence": "串扰、时钟抖动、模拟小信号被数字噪声污染。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "拉开到 ≥ 30 mil，或缩短并行长度/加地线隔离",
+          "auto": false
+        }
+      ],
+      "verify": "SI 仿真或近场探头；关键网络实测眼图/抖动。",
+      "assumption": false,
+      "id": "Board1:PCB-101:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-101",
+      "title": "PD13 / PD12 并行间距 14.0 mil < 3W（30.0 mil）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "PD13",
+          "PD12"
+        ],
+        "x": 1494.06,
+        "y": -1199.06
+      },
+      "observed": "层 1，重叠 2.7 mm，线宽 10.0 mil",
+      "limit": "一般网络建议 3W：中心距 ≥ 30.0 mil",
+      "margin": 0.4671901643751621,
+      "formula": "间距比 = 中心距 / 线宽 = 14.0 / 10.0 = 1.40W",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则（3W/10W）",
+          "locator": "走线间距",
+          "quote": "3W 保持约 70% 电场不互扰，10W 约 98%",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。",
+      "consequence": "串扰、时钟抖动、模拟小信号被数字噪声污染。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "拉开到 ≥ 30 mil，或缩短并行长度/加地线隔离",
+          "auto": false
+        }
+      ],
+      "verify": "SI 仿真或近场探头；关键网络实测眼图/抖动。",
+      "assumption": false,
+      "id": "Board1:PCB-101:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-101",
+      "title": "UART6_TX / PD14 并行间距 14.1 mil < 3W（30.0 mil）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "UART6_TX",
+          "PD14"
+        ],
+        "x": 1545,
+        "y": -1195
+      },
+      "observed": "层 1，重叠 2.9 mm，线宽 10.0 mil",
+      "limit": "一般网络建议 3W：中心距 ≥ 30.0 mil",
+      "margin": 0.4714115918588364,
+      "formula": "间距比 = 中心距 / 线宽 = 14.1 / 10.0 = 1.41W",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则（3W/10W）",
+          "locator": "走线间距",
+          "quote": "3W 保持约 70% 电场不互扰，10W 约 98%",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。",
+      "consequence": "串扰、时钟抖动、模拟小信号被数字噪声污染。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "拉开到 ≥ 30 mil，或缩短并行长度/加地线隔离",
+          "auto": false
+        }
+      ],
+      "verify": "SI 仿真或近场探头；关键网络实测眼图/抖动。",
+      "assumption": false,
+      "id": "Board1:PCB-101:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-101",
+      "title": "CAN1_RX / UART1_RX 并行间距 15.0 mil < 10W（100.0 mil）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "CAN1_RX",
+          "UART1_RX"
+        ],
+        "x": 1632.4329,
+        "y": -1025.0157
+      },
+      "observed": "层 1，重叠 3.4 mm，线宽 10.0 mil",
+      "limit": "敏感/高速网络建议 10W：中心距 ≥ 100.0 mil",
+      "margin": 0.14984300000000075,
+      "formula": "间距比 = 中心距 / 线宽 = 15.0 / 10.0 = 1.50W",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则（3W/10W）",
+          "locator": "走线间距",
+          "quote": "3W 保持约 70% 电场不互扰，10W 约 98%",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。",
+      "consequence": "串扰、时钟抖动、模拟小信号被数字噪声污染。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "拉开到 ≥ 100 mil，或缩短并行长度/加地线隔离",
+          "auto": false
+        }
+      ],
+      "verify": "SI 仿真或近场探头；关键网络实测眼图/抖动。",
+      "assumption": false,
+      "id": "Board1:PCB-101:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-103",
+      "title": "3V3 走线夹角 45°（锐角）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "3V3"
+        ],
+        "x": 720,
+        "y": -1310
+      },
+      "observed": "L1，两段夹角 45°",
+      "limit": "建议 ≥135°（45° 折线）；避免锐角/直角",
+      "margin": 0.33333333333332205,
+      "formula": "夹角 = arccos(v1·v2/(|v1||v2|))",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "走线角度",
+          "quote": "避免锐角和直角，用 45° 或圆弧",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。",
+      "consequence": "阻抗不连续、EMI 辐射、蚀刻不良。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改为 45°/圆弧，或缩短该折点",
+          "auto": false
+        }
+      ],
+      "verify": "目视/DRC；高速网络看 TDR 阻抗。",
+      "assumption": false,
+      "id": "Board1:PCB-103:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-103",
+      "title": "GND 走线夹角 45°（锐角）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "GND"
+        ],
+        "x": 1757.471,
+        "y": -1003.7764
+      },
+      "observed": "L1，两段夹角 45°",
+      "limit": "建议 ≥135°（45° 折线）；避免锐角/直角",
+      "margin": 0.3333333333333318,
+      "formula": "夹角 = arccos(v1·v2/(|v1||v2|))",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "走线角度",
+          "quote": "避免锐角和直角，用 45° 或圆弧",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。",
+      "consequence": "阻抗不连续、EMI 辐射、蚀刻不良。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改为 45°/圆弧，或缩短该折点",
+          "auto": false
+        }
+      ],
+      "verify": "目视/DRC；高速网络看 TDR 阻抗。",
+      "assumption": false,
+      "id": "Board1:PCB-103:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-103",
+      "title": "3V3 走线夹角 45°（锐角）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "3V3"
+        ],
+        "x": 780,
+        "y": -995
+      },
+      "observed": "L1，两段夹角 45°",
+      "limit": "建议 ≥135°（45° 折线）；避免锐角/直角",
+      "margin": 0.3333333333333333,
+      "formula": "夹角 = arccos(v1·v2/(|v1||v2|))",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "走线角度",
+          "quote": "避免锐角和直角，用 45° 或圆弧",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。",
+      "consequence": "阻抗不连续、EMI 辐射、蚀刻不良。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改为 45°/圆弧，或缩短该折点",
+          "auto": false
+        }
+      ],
+      "verify": "目视/DRC；高速网络看 TDR 阻抗。",
+      "assumption": false,
+      "id": "Board1:PCB-103:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-103",
+      "title": "$1N971 走线夹角 45°（锐角）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "$1N971"
+        ],
+        "x": 1015,
+        "y": -500
+      },
+      "observed": "L1，两段夹角 45°",
+      "limit": "建议 ≥135°（45° 折线）；避免锐角/直角",
+      "margin": 0.33333333333333337,
+      "formula": "夹角 = arccos(v1·v2/(|v1||v2|))",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "走线角度",
+          "quote": "避免锐角和直角，用 45° 或圆弧",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。",
+      "consequence": "阻抗不连续、EMI 辐射、蚀刻不良。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改为 45°/圆弧，或缩短该折点",
+          "auto": false
+        }
+      ],
+      "verify": "目视/DRC；高速网络看 TDR 阻抗。",
+      "assumption": false,
+      "id": "Board1:PCB-103:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-103",
+      "title": "3V3 走线夹角 45°（锐角）",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "3V3"
+        ],
+        "x": 893.947,
+        "y": -776.053
+      },
+      "observed": "L1，两段夹角 45°",
+      "limit": "建议 ≥135°（45° 折线）；避免锐角/直角",
+      "margin": 0.33333333333333337,
+      "formula": "夹角 = arccos(v1·v2/(|v1||v2|))",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "走线角度",
+          "quote": "避免锐角和直角，用 45° 或圆弧",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。",
+      "consequence": "阻抗不连续、EMI 辐射、蚀刻不良。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改为 45°/圆弧，或缩短该折点",
+          "auto": false
+        }
+      ],
+      "verify": "目视/DRC；高速网络看 TDR 阻抗。",
+      "assumption": false,
+      "id": "Board1:PCB-103:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-104",
+      "title": "$1N977 存在悬空走线 1.7 mm",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "$1N977"
+        ],
+        "x": 1550,
+        "y": -114.78
+      },
+      "observed": "L1 端点 (1550, -115) 不接焊盘/过孔/其他走线",
+      "limit": "不允许一端悬空的走线",
+      "margin": 0,
+      "formula": "端点连接性检查",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "悬空走线",
+          "quote": "不允许一端悬空的布线",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "悬空线是天线；还会在蚀刻后留下毛刺/短路风险。",
+      "consequence": "EMI 辐射、偶发短路、DRC 报错。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "删除悬空段，或补过孔/焊盘/连接",
+          "auto": false
+        }
+      ],
+      "verify": "客户端 DRC + 目视。",
+      "assumption": false,
+      "id": "Board1:PCB-104:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-104",
+      "title": "$1N10538 存在悬空走线 1.8 mm",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "$1N10538"
+        ],
+        "x": 1298.985,
+        "y": -553.2145
+      },
+      "observed": "L1 端点 (1299, -553) 不接焊盘/过孔/其他走线",
+      "limit": "不允许一端悬空的走线",
+      "margin": 0,
+      "formula": "端点连接性检查",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "悬空走线",
+          "quote": "不允许一端悬空的布线",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "悬空线是天线；还会在蚀刻后留下毛刺/短路风险。",
+      "consequence": "EMI 辐射、偶发短路、DRC 报错。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "删除悬空段，或补过孔/焊盘/连接",
+          "auto": false
+        }
+      ],
+      "verify": "客户端 DRC + 目视。",
+      "assumption": false,
+      "id": "Board1:PCB-104:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-104",
+      "title": "$1N10538 存在悬空走线 1.8 mm",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "$1N10538"
+        ],
+        "x": 1298.985,
+        "y": -623.5945
+      },
+      "observed": "L1 端点 (1299, -624) 不接焊盘/过孔/其他走线",
+      "limit": "不允许一端悬空的走线",
+      "margin": 0,
+      "formula": "端点连接性检查",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "悬空走线",
+          "quote": "不允许一端悬空的布线",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "悬空线是天线；还会在蚀刻后留下毛刺/短路风险。",
+      "consequence": "EMI 辐射、偶发短路、DRC 报错。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "删除悬空段，或补过孔/焊盘/连接",
+          "auto": false
+        }
+      ],
+      "verify": "客户端 DRC + 目视。",
+      "assumption": false,
+      "id": "Board1:PCB-104:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-104",
+      "title": "UART3_RX 存在悬空走线 1.8 mm",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "UART3_RX"
+        ],
+        "x": 1900,
+        "y": -1820
+      },
+      "observed": "L1 端点 (1900, -1820) 不接焊盘/过孔/其他走线",
+      "limit": "不允许一端悬空的走线",
+      "margin": 0,
+      "formula": "端点连接性检查",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "悬空走线",
+          "quote": "不允许一端悬空的布线",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "悬空线是天线；还会在蚀刻后留下毛刺/短路风险。",
+      "consequence": "EMI 辐射、偶发短路、DRC 报错。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "删除悬空段，或补过孔/焊盘/连接",
+          "auto": false
+        }
+      ],
+      "verify": "客户端 DRC + 目视。",
+      "assumption": false,
+      "id": "Board1:PCB-104:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-104",
+      "title": "UART3_TX 存在悬空走线 2.4 mm",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "UART3_TX"
+        ],
+        "x": 1800,
+        "y": -1820
+      },
+      "observed": "L1 端点 (1800, -1820) 不接焊盘/过孔/其他走线",
+      "limit": "不允许一端悬空的走线",
+      "margin": 0,
+      "formula": "端点连接性检查",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "悬空走线",
+          "quote": "不允许一端悬空的布线",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "悬空线是天线；还会在蚀刻后留下毛刺/短路风险。",
+      "consequence": "EMI 辐射、偶发短路、DRC 报错。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "删除悬空段，或补过孔/焊盘/连接",
+          "auto": false
+        }
+      ],
+      "verify": "客户端 DRC + 目视。",
+      "assumption": false,
+      "id": "Board1:PCB-104:design",
+      "board": "Board1"
+    },
+    {
+      "rule": "PCB-104",
+      "title": "CAN1_L 存在悬空走线 1.5 mm",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "CAN1_L"
+        ],
+        "x": 925.28,
+        "y": -205
+      },
+      "observed": "L2 端点 (925, -205) 不接焊盘/过孔/其他走线",
+      "limit": "不允许一端悬空的走线",
+      "margin": 0,
+      "formula": "端点连接性检查",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "悬空走线",
+          "quote": "不允许一端悬空的布线",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "悬空线是天线；还会在蚀刻后留下毛刺/短路风险。",
+      "consequence": "EMI 辐射、偶发短路、DRC 报错。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "删除悬空段，或补过孔/焊盘/连接",
+          "auto": false
+        }
+      ],
+      "verify": "客户端 DRC + 目视。",
+      "assumption": false,
+      "id": "Board2:PCB-104:design",
+      "board": "Board2"
+    },
+    {
+      "rule": "PCB-104",
+      "title": "CAN1_H 存在悬空走线 1.5 mm",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "CAN1_H"
+        ],
+        "x": 826.85,
+        "y": -205
+      },
+      "observed": "L2 端点 (827, -205) 不接焊盘/过孔/其他走线",
+      "limit": "不允许一端悬空的走线",
+      "margin": 0,
+      "formula": "端点连接性检查",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "悬空走线",
+          "quote": "不允许一端悬空的布线",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "悬空线是天线；还会在蚀刻后留下毛刺/短路风险。",
+      "consequence": "EMI 辐射、偶发短路、DRC 报错。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "删除悬空段，或补过孔/焊盘/连接",
+          "auto": false
+        }
+      ],
+      "verify": "客户端 DRC + 目视。",
+      "assumption": false,
+      "id": "Board2:PCB-104:design",
+      "board": "Board2"
+    },
+    {
+      "rule": "PCB-104",
+      "title": "CAN1_H 存在悬空走线 3.8 mm",
+      "severity": "minor",
+      "gate": "layout",
+      "location": {
+        "nets": [
+          "CAN1_H"
+        ],
+        "x": 433.15,
+        "y": -1705.677
+      },
+      "observed": "L1 端点 (433, -1706) 不接焊盘/过孔/其他走线",
+      "limit": "不允许一端悬空的走线",
+      "margin": 0,
+      "formula": "端点连接性检查",
+      "evidence": [
+        {
+          "doc": "PCB Layout 经验规则",
+          "locator": "悬空走线",
+          "quote": "不允许一端悬空的布线",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "悬空线是天线；还会在蚀刻后留下毛刺/短路风险。",
+      "consequence": "EMI 辐射、偶发短路、DRC 报错。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "删除悬空段，或补过孔/焊盘/连接",
+          "auto": false
+        }
+      ],
+      "verify": "客户端 DRC + 目视。",
+      "assumption": false,
+      "id": "Board2:PCB-104:design",
+      "board": "Board2"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R40 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R40"
+        ],
+        "nets": [
+          "N$3961_6",
+          "+5V"
+        ]
+      },
+      "observed": "Value=空；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R40",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C28 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C28"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=10uF；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C28",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C29 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C29"
+        ],
+        "nets": [
+          "GND",
+          "+5V"
+        ]
+      },
+      "observed": "Value=10uF；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C29",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C30 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C30"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C30",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R41 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R41"
+        ],
+        "nets": [
+          "N$3961_8",
+          "GND"
+        ]
+      },
+      "observed": "Value=空；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R41",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C68 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C68"
+        ],
+        "nets": [
+          "$1N4933",
+          "GND"
+        ]
+      },
+      "observed": "Value=22UF；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C68",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C69 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C69"
+        ],
+        "nets": [
+          "$1N4937",
+          "GND"
+        ]
+      },
+      "observed": "Value=22UF；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C69",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C70 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C70"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C70",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C71 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C71"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C71",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C72 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C72"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C72",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C73 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C73"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C73",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C74 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C74"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C74",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C75 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C75"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C75",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C76 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C76"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C76",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C77 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C77"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C77",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C78 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C78"
+        ],
+        "nets": [
+          "GND",
+          "3V3"
+        ]
+      },
+      "observed": "Value=10UF；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C78",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R25 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R25"
+        ],
+        "nets": [
+          "RESET",
+          "3V3"
+        ]
+      },
+      "observed": "Value=空；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R25",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R42 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R42"
+        ],
+        "nets": [
+          "$1N8191",
+          "GND"
+        ]
+      },
+      "observed": "Value=空；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R42",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R53 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R53"
+        ],
+        "nets": [
+          "LED1",
+          "$1N10538"
+        ]
+      },
+      "observed": "Value=空；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R53",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R49 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R49"
+        ],
+        "nets": [
+          "CAN1_TX",
+          "$2N395"
+        ]
+      },
+      "observed": "Value=22；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R49",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R50 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R50"
+        ],
+        "nets": [
+          "CAN1_RX",
+          "$2N396"
+        ]
+      },
+      "observed": "Value=22；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R50",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C80 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C80"
+        ],
+        "nets": [
+          "+5V",
+          "GND"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C80",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R51 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R51"
+        ],
+        "nets": [
+          "CAN_L",
+          "CAN_H"
+        ]
+      },
+      "observed": "Value=120；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R51",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R22 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R22"
+        ],
+        "nets": [
+          "KEY1",
+          "3V3"
+        ]
+      },
+      "observed": "Value=10k；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R22",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C1 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C1"
+        ],
+        "nets": [
+          "GND",
+          "KEY1"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C1",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R44 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R44"
+        ],
+        "nets": [
+          "KEY2",
+          "3V3"
+        ]
+      },
+      "observed": "Value=10k；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R44",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C2 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C2"
+        ],
+        "nets": [
+          "GND",
+          "KEY2"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C2",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R52 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R52"
+        ],
+        "nets": [
+          "KEY0",
+          "3V3"
+        ]
+      },
+      "observed": "Value=10k；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:R52",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C81 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C81"
+        ],
+        "nets": [
+          "GND",
+          "KEY0"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board1:BOM-002:C81",
+      "board": "Board1"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C1 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C1"
+        ],
+        "nets": [
+          "+12V",
+          "GND"
+        ]
+      },
+      "observed": "Value=空；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board2:BOM-002:C1",
+      "board": "Board2"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C2 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C2"
+        ],
+        "nets": [
+          "+12V",
+          "GND"
+        ]
+      },
+      "observed": "Value=10UF；Device=CAP_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board2:BOM-002:C2",
+      "board": "Board2"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "C23 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C23"
+        ],
+        "nets": [
+          "+12V",
+          "GND"
+        ]
+      },
+      "observed": "Value=空；Device=JVJ50V470M12x13；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board2:BOM-002:C23",
+      "board": "Board2"
+    },
+    {
+      "rule": "BOM-002",
+      "title": "R51 没有可采购的值/MPN",
+      "severity": "needs_data",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R51"
+        ],
+        "nets": [
+          "CAN1_L",
+          "CAN1_H"
+        ]
+      },
+      "observed": "Value=120；Device=Res_0603；描述=空",
+      "limit": "BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "BOM 完整性检查",
+          "locator": "Value / MPN",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。",
+      "consequence": "采购随意替代、阻容值/耐压不符，批次性能漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号",
+          "auto": false
+        }
+      ],
+      "verify": "导出 BOM，确认每一行都有 Value 与 Manufacturer Part。",
+      "assumption": false,
+      "id": "Board2:BOM-002:R51",
+      "board": "Board2"
+    }
+  ],
+  "skipped": [
+    {
+      "rule": "THM-002",
+      "title": "MOSFET 结温与安全工作区",
+      "reason": "[Board1] Q2 缺少负载电流",
+      "detail": "在 constraints.loads 中声明",
+      "board": "Board1"
+    },
+    {
+      "rule": "PWR-004",
+      "title": "输出电容不足",
+      "reason": "[Board1] U15 输出电容有 9 只未标值",
+      "detail": "3V3 已知 20 µF / 需求 22 µF",
+      "board": "Board1"
+    },
+    {
+      "rule": "DIG-003",
+      "title": "CAN 终端与支线",
+      "reason": "[Board1] 本板没有 CAN 网络 CAN1_H/CAN1_L",
+      "detail": "接口定义属于其他板卡",
+      "board": "Board1"
+    },
+    {
+      "rule": "ANA-004",
+      "title": "I2C 上拉电阻窗口",
+      "reason": "[Board2] 本板没有 I2C 网络 SCL/SDA",
+      "detail": "接口定义属于其他板卡",
+      "board": "Board2"
+    },
+    {
+      "rule": "DIG-003",
+      "title": "CAN 终端与支线",
+      "reason": "[Board2] 本板没有 CAN 网络 CAN_H/CAN_L",
+      "detail": "接口定义属于其他板卡",
+      "board": "Board2"
+    }
+  ],
+  "assumptions": [],
+  "score": 0,
+  "verdict": "推翻重来：风险不可接受",
+  "veto": false,
+  "rulesRun": 58,
+  "rulesSkipped": 5,
+  "semanticProblems": []
+}

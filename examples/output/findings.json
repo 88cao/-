@@ -1,0 +1,1621 @@
+{
+  "meta": {
+    "toolName": "老法师 · master-hw-review",
+    "toolVersion": "0.9.0",
+    "timestamp": "2026-12-04 15:12:31",
+    "gate": "all",
+    "live": false,
+    "liveError": null,
+    "cliVersion": null,
+    "drc": null,
+    "drcError": null,
+    "project": "D:\\Maxwell\\file\\glm\\master-hw-review\\examples\\demo-board",
+    "constraints": "D:\\Maxwell\\file\\glm\\master-hw-review\\examples\\demo-board\\constraints.json",
+    "format": "eprj3",
+    "boards": [],
+    "facts": [
+      "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards"
+    ],
+    "llm": {
+      "provider": "none"
+    },
+    "semanticError": null
+  },
+  "design": {
+    "name": "demo-industrial-io",
+    "format": "eprj3",
+    "stats": {
+      "parts": 24,
+      "nets": 16,
+      "rails": 5,
+      "board": "81.3 × 61.0 mm",
+      "layers": 2
+    },
+    "boards": [
+      {
+        "name": null,
+        "stats": {
+          "parts": 24,
+          "nets": 16,
+          "rails": 5,
+          "board": "81.3 × 61.0 mm",
+          "layers": 2
+        }
+      }
+    ],
+    "rails": [
+      {
+        "net": "VIN",
+        "nominal": 24,
+        "min": 18,
+        "max": 30,
+        "maxCurrent": 2,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "VIN_F",
+        "nominal": 24,
+        "min": 18,
+        "max": 30,
+        "maxCurrent": 2,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "24V_IN",
+        "nominal": 24,
+        "min": 18,
+        "max": 30,
+        "maxCurrent": null,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "5V",
+        "nominal": 5,
+        "min": 4.75,
+        "max": 5.25,
+        "maxCurrent": 1,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "3V3",
+        "nominal": 3.3,
+        "min": 3.2,
+        "max": 3.4,
+        "maxCurrent": 0.4,
+        "rippleMv": null,
+        "source": "constraints",
+        "specified": true
+      },
+      {
+        "net": "GND",
+        "nominal": 0,
+        "min": 0,
+        "max": 0,
+        "ground": true,
+        "specified": true
+      }
+    ],
+    "interfaces": [
+      {
+        "type": "i2c",
+        "nets": {
+          "scl": "SCL",
+          "sda": "SDA"
+        },
+        "vdd": "3V3",
+        "speed_hz": 400000,
+        "bus_cap_pf": 200,
+        "pullups": [
+          "R4",
+          "R5"
+        ],
+        "vol_v": 0.4,
+        "iol_a": 0.003
+      },
+      {
+        "type": "can",
+        "nets": {
+          "h": "CANH",
+          "l": "CANL"
+        },
+        "bitrate": 500000,
+        "terminations": 1,
+        "stub_m": 0.2
+      }
+    ],
+    "parts": [
+      {
+        "ref": "J1",
+        "value": "24V IN",
+        "mpn": "",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "VIN",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "F1",
+        "value": "2A",
+        "mpn": "",
+        "category": "fuse",
+        "footprint": "",
+        "pins": {
+          "1": "VIN",
+          "2": "VIN_F"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "D1",
+        "value": "SMAJ30A",
+        "mpn": "",
+        "category": "tvs",
+        "footprint": "",
+        "pins": {
+          "1": "VIN_F",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C1",
+        "value": "10uF/16V/X5R",
+        "mpn": "",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "VIN_F",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C4",
+        "value": "100uF/25V",
+        "mpn": "",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "VIN_F",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U1",
+        "value": "AMS1117-5.0",
+        "mpn": "",
+        "category": "ldo",
+        "footprint": "",
+        "pins": {
+          "1": "GND",
+          "2": "5V",
+          "3": "VIN_F"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C2",
+        "value": "10uF/10V/X5R",
+        "mpn": "",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "5V",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C5",
+        "value": "100nF/50V/X7R",
+        "mpn": "",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "5V",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U2",
+        "value": "AMS1117-ADJ",
+        "mpn": "",
+        "category": "ldo",
+        "footprint": "",
+        "pins": {
+          "1": "ADJ",
+          "2": "3V3",
+          "3": "5V"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R1",
+        "value": "10k 1%",
+        "mpn": "",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "3V3",
+          "2": "ADJ"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R2",
+        "value": "6.2k 1%",
+        "mpn": "",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "ADJ",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C3",
+        "value": "22uF/6.3V/X5R",
+        "mpn": "",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "3V3",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U3",
+        "value": "TJA1050",
+        "mpn": "",
+        "category": "can",
+        "footprint": "",
+        "pins": {
+          "1": "TXD",
+          "2": "GND",
+          "3": "5V",
+          "4": "RXD",
+          "6": "CANL",
+          "7": "CANH",
+          "8": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R3",
+        "value": "60 1%",
+        "mpn": "",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "CANH",
+          "2": "CANL"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "J2",
+        "value": "CAN",
+        "mpn": "",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "CANH",
+          "2": "CANL",
+          "3": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "J3",
+        "value": "I2C",
+        "mpn": "",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "3V3",
+          "2": "SCL",
+          "3": "SDA",
+          "4": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R4",
+        "value": "10k 1%",
+        "mpn": "",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "3V3",
+          "2": "SCL"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R5",
+        "value": "10k 1%",
+        "mpn": "",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "3V3",
+          "2": "SDA"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "J4",
+        "value": "DI",
+        "mpn": "",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "24V_IN",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R6",
+        "value": "47k 1%",
+        "mpn": "",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "24V_IN",
+          "2": "LED_IN"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "U4",
+        "value": "PC817",
+        "mpn": "",
+        "category": "optocoupler",
+        "footprint": "",
+        "pins": {
+          "1": "LED_IN",
+          "2": "GND",
+          "3": "GND",
+          "4": "INT"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "R7",
+        "value": "10k 1%",
+        "mpn": "",
+        "category": "resistor",
+        "footprint": "",
+        "pins": {
+          "1": "3V3",
+          "2": "INT"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "C6",
+        "value": "100nF/50V/X7R",
+        "mpn": "",
+        "category": "capacitor",
+        "footprint": "",
+        "pins": {
+          "1": "NRST",
+          "2": "GND"
+        },
+        "dnp": false
+      },
+      {
+        "ref": "J5",
+        "value": "SWD",
+        "mpn": "",
+        "category": "connector",
+        "footprint": "",
+        "pins": {
+          "1": "NRST",
+          "2": "GND"
+        },
+        "dnp": false
+      }
+    ],
+    "nets": [
+      {
+        "name": "VIN",
+        "pins": [
+          {
+            "ref": "J1",
+            "pin": "1"
+          },
+          {
+            "ref": "F1",
+            "pin": "1"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "GND",
+        "pins": [
+          {
+            "ref": "J1",
+            "pin": "2"
+          },
+          {
+            "ref": "D1",
+            "pin": "2"
+          },
+          {
+            "ref": "C1",
+            "pin": "2"
+          },
+          {
+            "ref": "C4",
+            "pin": "2"
+          },
+          {
+            "ref": "U1",
+            "pin": "1"
+          },
+          {
+            "ref": "C2",
+            "pin": "2"
+          },
+          {
+            "ref": "C5",
+            "pin": "2"
+          },
+          {
+            "ref": "R2",
+            "pin": "2"
+          },
+          {
+            "ref": "C3",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "2"
+          },
+          {
+            "ref": "U3",
+            "pin": "8"
+          },
+          {
+            "ref": "J2",
+            "pin": "3"
+          },
+          {
+            "ref": "J3",
+            "pin": "4"
+          },
+          {
+            "ref": "J4",
+            "pin": "2"
+          },
+          {
+            "ref": "U4",
+            "pin": "2"
+          },
+          {
+            "ref": "U4",
+            "pin": "3"
+          },
+          {
+            "ref": "C6",
+            "pin": "2"
+          },
+          {
+            "ref": "J5",
+            "pin": "2"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "VIN_F",
+        "pins": [
+          {
+            "ref": "F1",
+            "pin": "2"
+          },
+          {
+            "ref": "D1",
+            "pin": "1"
+          },
+          {
+            "ref": "C1",
+            "pin": "1"
+          },
+          {
+            "ref": "C4",
+            "pin": "1"
+          },
+          {
+            "ref": "U1",
+            "pin": "3"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "5V",
+        "pins": [
+          {
+            "ref": "U1",
+            "pin": "2"
+          },
+          {
+            "ref": "C2",
+            "pin": "1"
+          },
+          {
+            "ref": "C5",
+            "pin": "1"
+          },
+          {
+            "ref": "U2",
+            "pin": "3"
+          },
+          {
+            "ref": "U3",
+            "pin": "3"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "ADJ",
+        "pins": [
+          {
+            "ref": "U2",
+            "pin": "1"
+          },
+          {
+            "ref": "R1",
+            "pin": "2"
+          },
+          {
+            "ref": "R2",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "3V3",
+        "pins": [
+          {
+            "ref": "U2",
+            "pin": "2"
+          },
+          {
+            "ref": "R1",
+            "pin": "1"
+          },
+          {
+            "ref": "C3",
+            "pin": "1"
+          },
+          {
+            "ref": "J3",
+            "pin": "1"
+          },
+          {
+            "ref": "R4",
+            "pin": "1"
+          },
+          {
+            "ref": "R5",
+            "pin": "1"
+          },
+          {
+            "ref": "R7",
+            "pin": "1"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "TXD",
+        "pins": [
+          {
+            "ref": "U3",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "CANH",
+        "pins": [
+          {
+            "ref": "U3",
+            "pin": "7"
+          },
+          {
+            "ref": "R3",
+            "pin": "1"
+          },
+          {
+            "ref": "J2",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "RXD",
+        "pins": [
+          {
+            "ref": "U3",
+            "pin": "4"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "CANL",
+        "pins": [
+          {
+            "ref": "U3",
+            "pin": "6"
+          },
+          {
+            "ref": "R3",
+            "pin": "2"
+          },
+          {
+            "ref": "J2",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SCL",
+        "pins": [
+          {
+            "ref": "J3",
+            "pin": "2"
+          },
+          {
+            "ref": "R4",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "SDA",
+        "pins": [
+          {
+            "ref": "J3",
+            "pin": "3"
+          },
+          {
+            "ref": "R5",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "24V_IN",
+        "pins": [
+          {
+            "ref": "J4",
+            "pin": "1"
+          },
+          {
+            "ref": "R6",
+            "pin": "1"
+          }
+        ],
+        "power": true
+      },
+      {
+        "name": "LED_IN",
+        "pins": [
+          {
+            "ref": "R6",
+            "pin": "2"
+          },
+          {
+            "ref": "U4",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "INT",
+        "pins": [
+          {
+            "ref": "U4",
+            "pin": "4"
+          },
+          {
+            "ref": "R7",
+            "pin": "2"
+          }
+        ],
+        "power": false
+      },
+      {
+        "name": "NRST",
+        "pins": [
+          {
+            "ref": "C6",
+            "pin": "1"
+          },
+          {
+            "ref": "J5",
+            "pin": "1"
+          }
+        ],
+        "power": false
+      }
+    ]
+  },
+  "findings": [
+    {
+      "rule": "DER-001",
+      "title": "U1 输入电压 超过绝对最大额定值",
+      "severity": "veto",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "U1"
+        ],
+        "nets": [
+          "VIN_F"
+        ]
+      },
+      "observed": "VIN_F 最坏 30.00 V",
+      "limit": "18 V（输入电压）",
+      "margin": 1.6666666666666667,
+      "formula": "30.00 V / 18 V = 167%（要求 ≤ 80%）",
+      "evidence": [
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+          "quote": "Input Voltage 18 V; Junction Temperature 125 °C; Dropout Voltage 1.3 V max @ 1 A",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "abs_max.vin"
+        }
+      ],
+      "judgment": "这不是“余量小”，是越过器件物理极限；来料批次、浪涌、热态都会让它先坏。",
+      "consequence": "过压击穿/闩锁，通常表现为上电即坏或雷击/热插拔后批量失效。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用耐压 ≥ 38 V 的器件，或把 VIN_F 限制到 ≤ 14.4 V",
+          "auto": false
+        }
+      ],
+      "verify": "改型后重新导出网表，复核工作电压与器件降额曲线；做最坏工况上电/浪涌测试。",
+      "assumption": false,
+      "id": "DER-001:U1"
+    },
+    {
+      "rule": "DER-003",
+      "title": "C1 电容耐压超限",
+      "severity": "veto",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C1"
+        ],
+        "nets": [
+          "VIN_F",
+          "GND"
+        ]
+      },
+      "observed": "最坏 30.00 V / 额定 16 V",
+      "limit": "陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）",
+      "margin": 1.875,
+      "formula": "30.00 / 16 = 188%；DC-bias 后有效容值约 2.2 µF（−78%）",
+      "evidence": [
+        {
+          "doc": "10uF/16V/X5R",
+          "locator": "rated voltage / DC bias curve",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。",
+      "consequence": "介质击穿/短路，轻则烧保险，重则起弧。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用 ≥ 38 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R",
+          "auto": false
+        }
+      ],
+      "verify": "按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。",
+      "assumption": false,
+      "id": "DER-003:C1"
+    },
+    {
+      "rule": "ANA-005",
+      "title": "NRST 复位网络没有上拉/驱动",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C6",
+          "J5"
+        ],
+        "nets": [
+          "NRST"
+        ]
+      },
+      "observed": "C6.1, J5.1 均无上拉/驱动",
+      "limit": "复位脚必须有确定电平（上拉、复位芯片或调试器驱动）",
+      "margin": 0,
+      "formula": "—",
+      "evidence": [
+        {
+          "doc": "MCU 数据手册复位脚说明",
+          "locator": "NRST pin / internal pull-up",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "复位脚悬空是最典型的“实验室好、现场随机死机”：手一碰、静电一打就复位。",
+      "consequence": "随机复位、无法启动、EMC 测试失败。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "加 10k 上拉到 VDD，并按手册加 100nF 到地；必要时用复位芯片",
+          "auto": false
+        }
+      ],
+      "verify": "上电/掉电/ESD 打复位脚，示波器确认电平与脉宽。",
+      "assumption": false,
+      "id": "ANA-005:C6,J5"
+    },
+    {
+      "rule": "DER-003",
+      "title": "C4 电容耐压超限",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C4"
+        ],
+        "nets": [
+          "VIN_F",
+          "GND"
+        ]
+      },
+      "observed": "最坏 30.00 V / 额定 25 V",
+      "limit": "电解电容建议 ≤ 80% 额定电压；105°C 品还要按纹波/寿命曲线再降额",
+      "margin": 1.2,
+      "formula": "30.00 / 25 = 120%",
+      "evidence": [
+        {
+          "doc": "100uF/25V",
+          "locator": "rated voltage / endurance",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。",
+      "consequence": "介质击穿/短路，轻则烧保险，重则起弧。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用 ≥ 38 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R",
+          "auto": false
+        }
+      ],
+      "verify": "按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。",
+      "assumption": false,
+      "id": "DER-003:C4"
+    },
+    {
+      "rule": "DER-004",
+      "title": "C4 电解电容寿命 21259 h < 目标 87600 h",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "C4"
+        ],
+        "nets": [
+          "VIN_F",
+          "GND"
+        ]
+      },
+      "observed": "2000 h @ 105°C，实际芯温约 70.9°C",
+      "limit": "目标寿命 87600 h（10 年）",
+      "margin": 0.24268234047424858,
+      "formula": "L = L0 × 2^((Tmax − Tcore)/10) = 2000 × 2^((105 − 70.9)/10) = 21259 h",
+      "evidence": [
+        {
+          "doc": "Aluminum Electrolytic Capacitor General Datasheet",
+          "rev": "generic",
+          "locator": "Endurance; Ripple Current; ESR",
+          "quote": "Load life 2000 h at 105 °C; ripple current 300 mA rms; ESR 0.5 Ω",
+          "url": "",
+          "confidence": "reference",
+          "field": "life.hours"
+        }
+      ],
+      "judgment": "电解电容的寿命是设计出来的，不是买来的。芯温每降 10°C 寿命翻倍，这条比任何“品牌”都管用。",
+      "consequence": "3~5 年后批量鼓包/容量衰减，表现为上电困难、纹波变大、随机重启。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "提高耐压/加大容量降低纹波；远离热源；改用固态电容或更高温度等级",
+          "auto": false
+        }
+      ],
+      "verify": "按实际纹波电流与热阻复算芯温；做 85°C/85%RH 加速寿命评估。",
+      "assumption": false,
+      "id": "DER-004:C4"
+    },
+    {
+      "rule": "PWR-003",
+      "title": "D1 钳位 48.4 V 高于 U1 绝对最大 18 V",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "D1",
+          "U1"
+        ],
+        "nets": [
+          "VIN_F"
+        ]
+      },
+      "observed": "浪涌时钳位 48.4 V",
+      "limit": "U1 绝对最大 18 V",
+      "margin": 2.6888888888888887,
+      "formula": "V_clamp < V_abs_max(downstream)",
+      "evidence": [
+        {
+          "doc": "SMAJ Series Transient Voltage Suppressor Datasheet",
+          "rev": "generic",
+          "locator": "Electrical Characteristics; Absolute Maximum Ratings",
+          "quote": "Stand-off Voltage 30 V; Breakdown Voltage 33.3–36.8 V; Clamping Voltage 48.4 V @ 8.3 A",
+          "url": "",
+          "confidence": "reference",
+          "field": "electrical.clamp_v"
+        },
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+          "quote": "Input Voltage 18 V; Junction Temperature 125 °C; Dropout Voltage 1.3 V max @ 1 A",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "abs_max.vin"
+        }
+      ],
+      "judgment": "TVS 不是“装上就安全”：钳位电压才是下游看到的电压，钳位高于耐压等于没保护。",
+      "consequence": "浪涌/静电时下游先死，TVS 完好。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "选更低钳位 TVS，或加两级保护/串联电阻",
+          "auto": false
+        }
+      ],
+      "verify": "8/20µs 浪涌下测下游端电压。",
+      "assumption": false,
+      "id": "PWR-003:D1,U1"
+    },
+    {
+      "rule": "THM-001",
+      "title": "U1 结温 225°C，距 Tjmax 仅 -100°C",
+      "severity": "critical",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "U1"
+        ],
+        "nets": [
+          "VIN_F",
+          "5V"
+        ]
+      },
+      "observed": "30.0 V → 5 V @ 0.50 A，Ta 70°C",
+      "limit": "Tjmax 125°C，建议留 ≥ 15°C（计算值已远超模型范围，按热失控处理）",
+      "margin": -0.8,
+      "formula": "P = (Vin−Vout)·Iout + Vin·Iq = 12.65 W；Tj = Ta + P·RθJA = 70 + 12.65×60 = 829°C",
+      "evidence": [
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+          "quote": "Input Voltage 18 V; Junction Temperature 125 °C; Dropout Voltage 1.3 V max @ 1 A",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "thermal.rth_ja_cw"
+        },
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+          "quote": "Input Voltage 18 V; Junction Temperature 125 °C; Dropout Voltage 1.3 V max @ 1 A",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "thermal.tj_max_c"
+        }
+      ],
+      "judgment": "线性稳压的功耗是 (Vin−Vout)×I，不是“效率 60%”这种账面话。SOT-223 在无铜皮时 RθJA 可以到 100°C/W 以上。",
+      "consequence": "热保护/热关断、输出跌落；长期高温加速键合线疲劳。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "加大铜皮/过孔阵列、降低 Vin 或改开关电源；必要时加散热片",
+          "auto": false
+        },
+        {
+          "kind": "manual",
+          "action": "把负载降到 ≤ 0.03 A 可满足 15°C 余量",
+          "auto": false
+        }
+      ],
+      "verify": "按实际铜皮面积修正 RθJA；满载高温老化时用热电偶/热像仪测壳温反推 Tj。",
+      "assumption": false,
+      "id": "THM-001:U1"
+    },
+    {
+      "rule": "AGE-001",
+      "title": "U4 光耦 10 年后低电平 1.94 V（需 ≤ 1.02 V）",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "U4",
+          "R6",
+          "R7"
+        ],
+        "nets": [
+          "LED_IN",
+          "INT"
+        ]
+      },
+      "observed": "IF 0.4 mA，CTR 50%→41%，Ic 0.1 mA",
+      "limit": "EOL VOL ≤ 1.02 V",
+      "margin": 0.5258546045969517,
+      "formula": "CTR(t)=CTR0·(1−d)^t=50%·(1−0.02)^10=41%；VOL=max(0,VDD−CTR·IF·RL)",
+      "evidence": [
+        {
+          "doc": "PC817 Photocoupler Datasheet",
+          "rev": "generic",
+          "locator": "Absolute Maximum Ratings; Electro-optical Characteristics; CTR degradation",
+          "quote": "Collector-emitter voltage 35 V; Forward current 50 mA; CTR 50–600%; recommended IF 5 mA",
+          "url": "",
+          "confidence": "reference",
+          "field": "electrical.ctr_min"
+        },
+        {
+          "doc": "PC817 Photocoupler Datasheet",
+          "rev": "generic",
+          "locator": "Absolute Maximum Ratings; Electro-optical Characteristics; CTR degradation",
+          "quote": "Collector-emitter voltage 35 V; Forward current 50 mA; CTR 50–600%; recommended IF 5 mA",
+          "url": "",
+          "confidence": "reference",
+          "field": "electrical.ctr_degradation_per_year"
+        }
+      ],
+      "judgment": "光耦的 CTR 会随 LED 老化持续下降，BOL 能通不代表 10 年后能通；工业产品必须按 EOL 算。",
+      "consequence": "使用 3~5 年后通信丢包/误动作，批量返修。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "把输入电流提高到 ≥ 0.6 mA（当前 0.4 mA），或减小输出上拉",
+          "auto": false
+        }
+      ],
+      "verify": "按 CTR 下限 + 老化曲线复算；85°C 加速老化 1000h 后测 CTR。",
+      "assumption": false,
+      "id": "AGE-001:U4,R6,R7"
+    },
+    {
+      "rule": "ANA-001",
+      "title": "U2 输出电压最坏情况 3.162~4.383 V（±16.4%）",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "U2",
+          "R1",
+          "R2"
+        ],
+        "nets": [
+          "3V3",
+          "ADJ"
+        ]
+      },
+      "observed": "3.766 V 标称，最坏 3.162~4.383 V",
+      "limit": "系统要求 3.2~3.4 V",
+      "margin": 0.1637933943287262,
+      "formula": "Vout = Vref(1+Rtop/Rbot) + Ifb·Rtop；取 Vref±2.0%、R±1.0%、Ifb=0~100.0µA 的极值组合",
+      "evidence": [
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics; Application Information",
+          "quote": "Reference Voltage 1.25 V; Adjust Pin Current 50 µA max; Input Voltage 18 V",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "recommended.vref"
+        },
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics; Application Information",
+          "quote": "Reference Voltage 1.25 V; Adjust Pin Current 50 µA max; Input Voltage 18 V",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "recommended.vref_tol"
+        }
+      ],
+      "judgment": "分压电阻用 1% 不代表输出 1%：Vref 精度、FB 偏置电流、电阻温漂会叠加，最坏情况要按极值组合算。",
+      "consequence": "批量输出偏高/偏低，ADC 基准漂移、通信电平余量不足；极端批次无法通过测试。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "改用 0.1% 电阻、降低分压电阻阻值（提高分压电流）或选更高精度基准",
+          "auto": false
+        }
+      ],
+      "verify": "用极值法/蒙特卡洛复核；批量抽测输出分布。",
+      "assumption": false,
+      "id": "ANA-001:U2,R1,R2"
+    },
+    {
+      "rule": "ANA-001",
+      "title": "U2 分压电流 201.6 µA 不足 FB 偏置的 10 倍",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R1",
+          "R2"
+        ],
+        "nets": [
+          "ADJ"
+        ]
+      },
+      "observed": "201.6 µA",
+      "limit": "≥ 500 µA（Ifb=50.0 µA 的 10 倍）",
+      "margin": 0.4032258064516129,
+      "formula": "I_div = Vref / Rbot = 1.25 / 6.2 kΩ = 201.6 µA",
+      "evidence": [
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics; Application Information",
+          "quote": "Reference Voltage 1.25 V; Adjust Pin Current 50 µA max; Input Voltage 18 V",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "recommended.fb_bias_a"
+        }
+      ],
+      "judgment": "分压电流太小，FB 脚的偏置电流和漏电会直接把输出抬高；低功耗设计最容易踩这个坑。",
+      "consequence": "空载输出偏高、轻载不稳、批次漂移。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "把 Rbot 降到使分压电流 ≥ 10×Ifb（注意静态功耗）",
+          "auto": false
+        }
+      ],
+      "verify": "按 Ifb 最大/最小与漏电复算；空载/满载输出实测。",
+      "assumption": false,
+      "id": "ANA-001:R1,R2"
+    },
+    {
+      "rule": "ANA-004",
+      "title": "R4 I2C 上拉 10 kΩ 超出 400 kHz 窗口",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R4"
+        ],
+        "nets": [
+          "SCL",
+          "3V3"
+        ]
+      },
+      "observed": "10 kΩ（SCL）",
+      "limit": "933 Ω ~ 1.77 kΩ",
+      "margin": 5.648666666666668,
+      "formula": "Rp,max = tr/(0.8473·Cb) = 300 ns/(0.8473×200 pF) = 1.77 kΩ；Rp,min = (VDD−VOL)/IOL = 933 Ω",
+      "evidence": [
+        {
+          "doc": "I2C-bus specification (NXP UM10204)",
+          "locator": "7.1 Pull-up resistor sizing",
+          "quote": "Rp(max) = tr/(0.8473·Cb)",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "上拉电阻是速度和功耗的折中：太大上升沿慢，太小灌电流大、Vol 抬高。400k 下 10k 很常见，但总线电容一大就不够。",
+      "consequence": "高速下误码/时钟拉伸异常；低电平 Vol 超限。",
+      "fixes": [
+        {
+          "kind": "set_value",
+          "ref": "R4",
+          "value": "1.285 kΩ",
+          "reason": "取几何中心附近的标准值",
+          "auto": true
+        }
+      ],
+      "verify": "按实测 Cb 重算；示波器测 tr/tf 与 Vol。",
+      "assumption": false,
+      "id": "ANA-004:R4"
+    },
+    {
+      "rule": "ANA-004",
+      "title": "R5 I2C 上拉 10 kΩ 超出 400 kHz 窗口",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R5"
+        ],
+        "nets": [
+          "SDA",
+          "3V3"
+        ]
+      },
+      "observed": "10 kΩ（SDA）",
+      "limit": "933 Ω ~ 1.77 kΩ",
+      "margin": 5.648666666666668,
+      "formula": "Rp,max = tr/(0.8473·Cb) = 300 ns/(0.8473×200 pF) = 1.77 kΩ；Rp,min = (VDD−VOL)/IOL = 933 Ω",
+      "evidence": [
+        {
+          "doc": "I2C-bus specification (NXP UM10204)",
+          "locator": "7.1 Pull-up resistor sizing",
+          "quote": "Rp(max) = tr/(0.8473·Cb)",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "上拉电阻是速度和功耗的折中：太大上升沿慢，太小灌电流大、Vol 抬高。400k 下 10k 很常见，但总线电容一大就不够。",
+      "consequence": "高速下误码/时钟拉伸异常；低电平 Vol 超限。",
+      "fixes": [
+        {
+          "kind": "set_value",
+          "ref": "R5",
+          "value": "1.285 kΩ",
+          "reason": "取几何中心附近的标准值",
+          "auto": true
+        }
+      ],
+      "verify": "按实测 Cb 重算；示波器测 tr/tf 与 Vol。",
+      "assumption": false,
+      "id": "ANA-004:R5"
+    },
+    {
+      "rule": "DIG-003",
+      "title": "CAN 终端等效 60Ω，偏离 120Ω",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "R3"
+        ],
+        "nets": [
+          "CANH",
+          "CANL"
+        ]
+      },
+      "observed": "R3=60 1%",
+      "limit": "等效 120Ω（单端 120Ω）",
+      "margin": 0.5,
+      "formula": "R_eq = 60.0Ω",
+      "evidence": [
+        {
+          "doc": "ISO 11898-2",
+          "locator": "bus termination",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "终端不是“随便放一个 120”：两端各一个才是 60，单端只有一个 120 会让反射和共模都变差。",
+      "consequence": "高速/长线误码，EMC 辐射变大。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "按两端各 120Ω 配置；分裂终端用 2×60Ω + 4.7nF 到地",
+          "auto": false
+        }
+      ],
+      "verify": "断电测阻值；CAN 分析仪看错误计数。",
+      "assumption": false,
+      "id": "DIG-003:R3"
+    },
+    {
+      "rule": "PCB-004",
+      "title": "C2 距 U1 电源脚 11.7 mm，偏远",
+      "severity": "major",
+      "gate": "layout",
+      "location": {
+        "refs": [
+          "C2",
+          "U1"
+        ],
+        "nets": [
+          "5V",
+          "VIN_F"
+        ],
+        "x": 1122.44,
+        "y": 1900
+      },
+      "observed": "11.7 mm（最近电容 C2）",
+      "limit": "高频去耦 ≤ 5 mm；MCU 主去耦建议 ≤ 3 mm",
+      "margin": 2.342342880198875,
+      "formula": "焊盘边缘距离（mm）",
+      "evidence": [
+        {
+          "doc": "去耦布局经验 / 器件手册",
+          "locator": "bypass capacitor placement",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "电容离得远，引线电感就把高频旁路变成“摆设”；10MHz 以上，1cm 的走线就是 10nH。",
+      "consequence": "高频噪声不过电容，EMC 辐射/抗扰度变差。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "把 100nF 移到电源脚 2~5mm 内，地端单独过孔",
+          "auto": false
+        }
+      ],
+      "verify": "近场探头/频谱看电源噪声；回流路径用仿真或目视。",
+      "assumption": false,
+      "id": "PCB-004:C2,U1"
+    },
+    {
+      "rule": "PCB-004",
+      "title": "C3 距 U2 电源脚 11.2 mm，偏远",
+      "severity": "major",
+      "gate": "layout",
+      "location": {
+        "refs": [
+          "C3",
+          "U2"
+        ],
+        "nets": [
+          "3V3",
+          "5V"
+        ],
+        "x": 1472.44,
+        "y": 900
+      },
+      "observed": "11.2 mm（最近电容 C3）",
+      "limit": "高频去耦 ≤ 5 mm；MCU 主去耦建议 ≤ 3 mm",
+      "margin": 2.23363536,
+      "formula": "焊盘边缘距离（mm）",
+      "evidence": [
+        {
+          "doc": "去耦布局经验 / 器件手册",
+          "locator": "bypass capacitor placement",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "电容离得远，引线电感就把高频旁路变成“摆设”；10MHz 以上，1cm 的走线就是 10nH。",
+      "consequence": "高频噪声不过电容，EMC 辐射/抗扰度变差。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "把 100nF 移到电源脚 2~5mm 内，地端单独过孔",
+          "auto": false
+        }
+      ],
+      "verify": "近场探头/频谱看电源噪声；回流路径用仿真或目视。",
+      "assumption": false,
+      "id": "PCB-004:C3,U2"
+    },
+    {
+      "rule": "PCB-004",
+      "title": "C2 距 U3 电源脚 38.6 mm，偏远",
+      "severity": "major",
+      "gate": "layout",
+      "location": {
+        "refs": [
+          "C2",
+          "U3"
+        ],
+        "nets": [
+          "5V"
+        ],
+        "x": 1122.44,
+        "y": 1900
+      },
+      "observed": "38.6 mm（最近电容 C2）",
+      "limit": "高频去耦 ≤ 5 mm；MCU 主去耦建议 ≤ 3 mm",
+      "margin": 7.719431249367894,
+      "formula": "焊盘边缘距离（mm）",
+      "evidence": [
+        {
+          "doc": "去耦布局经验 / 器件手册",
+          "locator": "bypass capacitor placement",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "电容离得远，引线电感就把高频旁路变成“摆设”；10MHz 以上，1cm 的走线就是 10nH。",
+      "consequence": "高频噪声不过电容，EMC 辐射/抗扰度变差。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "把 100nF 移到电源脚 2~5mm 内，地端单独过孔",
+          "auto": false
+        }
+      ],
+      "verify": "近场探头/频谱看电源噪声；回流路径用仿真或目视。",
+      "assumption": false,
+      "id": "PCB-004:C2,U3"
+    },
+    {
+      "rule": "THM-001",
+      "title": "U2 结温 118°C，距 Tjmax 仅 7°C",
+      "severity": "major",
+      "gate": "schematic",
+      "location": {
+        "refs": [
+          "U2"
+        ],
+        "nets": [
+          "5V",
+          "3V3"
+        ]
+      },
+      "observed": "5.3 V → 3.3 V @ 0.40 A，Ta 70°C",
+      "limit": "Tjmax 125°C，建议留 ≥ 15°C",
+      "margin": 0.053,
+      "formula": "P = (Vin−Vout)·Iout + Vin·Iq = 0.81 W；Tj = Ta + P·RθJA = 70 + 0.81×60 = 118°C",
+      "evidence": [
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics; Application Information",
+          "quote": "Reference Voltage 1.25 V; Adjust Pin Current 50 µA max; Input Voltage 18 V",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "thermal.rth_ja_cw"
+        },
+        {
+          "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+          "rev": "1.3",
+          "locator": "Absolute Maximum Ratings; Electrical Characteristics; Application Information",
+          "quote": "Reference Voltage 1.25 V; Adjust Pin Current 50 µA max; Input Voltage 18 V",
+          "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+          "confidence": "reference",
+          "field": "thermal.tj_max_c"
+        }
+      ],
+      "judgment": "线性稳压的功耗是 (Vin−Vout)×I，不是“效率 60%”这种账面话。SOT-223 在无铜皮时 RθJA 可以到 100°C/W 以上。",
+      "consequence": "热保护/热关断、输出跌落；长期高温加速键合线疲劳。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "加大铜皮/过孔阵列、降低 Vin 或改开关电源；必要时加散热片",
+          "auto": false
+        },
+        {
+          "kind": "manual",
+          "action": "把负载降到 ≤ 0.34 A 可满足 15°C 余量",
+          "auto": false
+        }
+      ],
+      "verify": "按实际铜皮面积修正 RθJA；满载高温老化时用热电偶/热像仪测壳温反推 Tj。",
+      "assumption": false,
+      "id": "THM-001:U2"
+    },
+    {
+      "rule": "DIG-003",
+      "title": "CAN 支线 0.2 m 超过 500 kbps 建议 0.15 m",
+      "severity": "minor",
+      "gate": "schematic",
+      "location": {
+        "nets": [
+          "CANH",
+          "CANL"
+        ]
+      },
+      "observed": "0.2 m",
+      "limit": "≤ 0.15 m",
+      "margin": 1.3333333333333335,
+      "formula": "支线长度按比特率经验表",
+      "evidence": [
+        {
+          "doc": "CAN 布线经验",
+          "locator": "stub length vs bitrate",
+          "quote": "",
+          "confidence": "reference"
+        }
+      ],
+      "judgment": "支线是 CAN 反射的来源；能短则短，节点多时用菊花链而不是星形。",
+      "consequence": "高速下误码、偶发总线关闭。",
+      "fixes": [
+        {
+          "kind": "manual",
+          "action": "缩短支线/改菊花链，必要时降速",
+          "auto": false
+        }
+      ],
+      "verify": "示波器看差分眼图与振铃。",
+      "assumption": false,
+      "id": "DIG-003:design"
+    }
+  ],
+  "skipped": [
+    {
+      "rule": "THM-004",
+      "title": "走线载流能力（IPC-2221）",
+      "reason": "没有 PCB 走线数据",
+      "detail": "需要 .epcb2 布局",
+      "board": null
+    },
+    {
+      "rule": "PCB-101",
+      "title": "并行走线 3W/10W 间距",
+      "reason": "没有走线数据",
+      "detail": "需要 PCB 布局",
+      "board": null
+    },
+    {
+      "rule": "PCB-102",
+      "title": "相邻层走线平行（应正交）",
+      "reason": "没有走线数据",
+      "detail": "需要 PCB 布局",
+      "board": null
+    },
+    {
+      "rule": "PCB-103",
+      "title": "锐角/直角走线",
+      "reason": "没有走线数据",
+      "detail": "需要 PCB 布局",
+      "board": null
+    },
+    {
+      "rule": "PCB-104",
+      "title": "悬空/残桩走线",
+      "reason": "没有走线数据",
+      "detail": "需要 PCB 布局",
+      "board": null
+    },
+    {
+      "rule": "PCB-106",
+      "title": "过孔环宽与钻孔",
+      "reason": "没有过孔数据",
+      "detail": "需要 PCB 布局",
+      "board": null
+    }
+  ],
+  "assumptions": [],
+  "score": 0,
+  "verdict": "禁止投产：存在安全/失效底线问题",
+  "veto": true,
+  "rulesRun": 29,
+  "rulesSkipped": 6,
+  "semanticProblems": []
+}

@@ -1,0 +1,1154 @@
+{
+  "parts": [
+    {
+      "ref": "J1",
+      "footprint": "HDR2",
+      "partType": "J1_SYM",
+      "value": "J1_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "J1",
+        "FOOTPRINT": "HDR2",
+        "PARTTYPE": "J1_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "J1_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "24V IN",
+        "SYMBOL": "J1_SYM",
+        "UNIQUE ID": "gge1",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "F1",
+      "footprint": "FUSE1206",
+      "partType": "F1_SYM",
+      "value": "F1_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "F1",
+        "FOOTPRINT": "FUSE1206",
+        "PARTTYPE": "F1_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "F1_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "2A",
+        "SYMBOL": "F1_SYM",
+        "UNIQUE ID": "gge2",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "D1",
+      "footprint": "SMA",
+      "partType": "D1_SYM",
+      "value": "D1_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "D1",
+        "FOOTPRINT": "SMA",
+        "PARTTYPE": "D1_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "D1_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "SMAJ30A",
+        "SYMBOL": "D1_SYM",
+        "UNIQUE ID": "gge3",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "C1",
+      "footprint": "C0603",
+      "partType": "CAP",
+      "value": "CAP",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "C1",
+        "FOOTPRINT": "C0603",
+        "PARTTYPE": "CAP",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "CAP",
+        "PCB LAYER": "Default",
+        "SYMBOL": "CAP",
+        "UNIQUE ID": "gge4",
+        "RELEVANCE": "[]",
+        "NAME": "10uF/16V/X5R",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "C4",
+      "footprint": "CAP-RAD",
+      "partType": "CAP",
+      "value": "CAP",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "C4",
+        "FOOTPRINT": "CAP-RAD",
+        "PARTTYPE": "CAP",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "CAP",
+        "PCB LAYER": "Default",
+        "SYMBOL": "CAP",
+        "UNIQUE ID": "gge5",
+        "RELEVANCE": "[]",
+        "NAME": "100uF/25V",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "U1",
+      "footprint": "SOT223",
+      "partType": "U1_SYM",
+      "value": "U1_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "U1",
+        "FOOTPRINT": "SOT223",
+        "PARTTYPE": "U1_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "U1_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "AMS1117-5.0",
+        "SYMBOL": "U1_SYM",
+        "UNIQUE ID": "gge6",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "C2",
+      "footprint": "C0603",
+      "partType": "CAP",
+      "value": "CAP",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "C2",
+        "FOOTPRINT": "C0603",
+        "PARTTYPE": "CAP",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "CAP",
+        "PCB LAYER": "Default",
+        "SYMBOL": "CAP",
+        "UNIQUE ID": "gge7",
+        "RELEVANCE": "[]",
+        "NAME": "10uF/10V/X5R",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "C5",
+      "footprint": "C0603",
+      "partType": "CAP",
+      "value": "CAP",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "C5",
+        "FOOTPRINT": "C0603",
+        "PARTTYPE": "CAP",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "CAP",
+        "PCB LAYER": "Default",
+        "SYMBOL": "CAP",
+        "UNIQUE ID": "gge8",
+        "RELEVANCE": "[]",
+        "NAME": "100nF/50V/X7R",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "U2",
+      "footprint": "SOT223",
+      "partType": "U2_SYM",
+      "value": "U2_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "U2",
+        "FOOTPRINT": "SOT223",
+        "PARTTYPE": "U2_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "U2_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "AMS1117-ADJ",
+        "SYMBOL": "U2_SYM",
+        "UNIQUE ID": "gge9",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "R1",
+      "footprint": "R0603",
+      "partType": "RES",
+      "value": "RES",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "R1",
+        "FOOTPRINT": "R0603",
+        "PARTTYPE": "RES",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "RES",
+        "PCB LAYER": "Default",
+        "SYMBOL": "RES",
+        "UNIQUE ID": "gge10",
+        "RELEVANCE": "[]",
+        "NAME": "10k 1%",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "R2",
+      "footprint": "R0603",
+      "partType": "RES",
+      "value": "RES",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "R2",
+        "FOOTPRINT": "R0603",
+        "PARTTYPE": "RES",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "RES",
+        "PCB LAYER": "Default",
+        "SYMBOL": "RES",
+        "UNIQUE ID": "gge11",
+        "RELEVANCE": "[]",
+        "NAME": "6.2k 1%",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "C3",
+      "footprint": "C0603",
+      "partType": "CAP",
+      "value": "CAP",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "C3",
+        "FOOTPRINT": "C0603",
+        "PARTTYPE": "CAP",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "CAP",
+        "PCB LAYER": "Default",
+        "SYMBOL": "CAP",
+        "UNIQUE ID": "gge12",
+        "RELEVANCE": "[]",
+        "NAME": "22uF/6.3V/X5R",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "U3",
+      "footprint": "SOP8",
+      "partType": "U3_SYM",
+      "value": "U3_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "U3",
+        "FOOTPRINT": "SOP8",
+        "PARTTYPE": "U3_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "U3_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "TJA1050",
+        "SYMBOL": "U3_SYM",
+        "UNIQUE ID": "gge13",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "R3",
+      "footprint": "R0603",
+      "partType": "RES",
+      "value": "RES",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "R3",
+        "FOOTPRINT": "R0603",
+        "PARTTYPE": "RES",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "RES",
+        "PCB LAYER": "Default",
+        "SYMBOL": "RES",
+        "UNIQUE ID": "gge14",
+        "RELEVANCE": "[]",
+        "NAME": "60 1%",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "J2",
+      "footprint": "HDR3",
+      "partType": "J2_SYM",
+      "value": "J2_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "J2",
+        "FOOTPRINT": "HDR3",
+        "PARTTYPE": "J2_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "J2_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "CAN",
+        "SYMBOL": "J2_SYM",
+        "UNIQUE ID": "gge15",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "J3",
+      "footprint": "HDR4",
+      "partType": "J3_SYM",
+      "value": "J3_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "J3",
+        "FOOTPRINT": "HDR4",
+        "PARTTYPE": "J3_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "J3_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "I2C",
+        "SYMBOL": "J3_SYM",
+        "UNIQUE ID": "gge16",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "R4",
+      "footprint": "R0603",
+      "partType": "R4_SYM",
+      "value": "R4_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "R4",
+        "FOOTPRINT": "R0603",
+        "PARTTYPE": "R4_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "R4_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "10k 1%",
+        "SYMBOL": "R4_SYM",
+        "UNIQUE ID": "gge17",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "R5",
+      "footprint": "R0603",
+      "partType": "R5_SYM",
+      "value": "R5_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "R5",
+        "FOOTPRINT": "R0603",
+        "PARTTYPE": "R5_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "R5_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "10k 1%",
+        "SYMBOL": "R5_SYM",
+        "UNIQUE ID": "gge18",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "J4",
+      "footprint": "HDR2B",
+      "partType": "J4_SYM",
+      "value": "J4_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "J4",
+        "FOOTPRINT": "HDR2B",
+        "PARTTYPE": "J4_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "J4_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "DI",
+        "SYMBOL": "J4_SYM",
+        "UNIQUE ID": "gge19",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "R6",
+      "footprint": "R0603",
+      "partType": "RES",
+      "value": "RES",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "R6",
+        "FOOTPRINT": "R0603",
+        "PARTTYPE": "RES",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "RES",
+        "PCB LAYER": "Default",
+        "SYMBOL": "RES",
+        "UNIQUE ID": "gge20",
+        "RELEVANCE": "[]",
+        "NAME": "47k 1%",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "U4",
+      "footprint": "DIP4",
+      "partType": "U4_SYM",
+      "value": "U4_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "U4",
+        "FOOTPRINT": "DIP4",
+        "PARTTYPE": "U4_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "U4_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "PC817",
+        "SYMBOL": "U4_SYM",
+        "UNIQUE ID": "gge21",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "R7",
+      "footprint": "R0603",
+      "partType": "RES",
+      "value": "RES",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "R7",
+        "FOOTPRINT": "R0603",
+        "PARTTYPE": "RES",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "RES",
+        "PCB LAYER": "Default",
+        "SYMBOL": "RES",
+        "UNIQUE ID": "gge22",
+        "RELEVANCE": "[]",
+        "NAME": "10k 1%",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "C6",
+      "footprint": "C0603",
+      "partType": "CAP",
+      "value": "CAP",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "C6",
+        "FOOTPRINT": "C0603",
+        "PARTTYPE": "CAP",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "CAP",
+        "PCB LAYER": "Default",
+        "SYMBOL": "CAP",
+        "UNIQUE ID": "gge23",
+        "RELEVANCE": "[]",
+        "NAME": "100nF/50V/X7R",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    },
+    {
+      "ref": "J5",
+      "footprint": "HDR2R",
+      "partType": "J5_SYM",
+      "value": "J5_SYM",
+      "manufacturer": "",
+      "supplier": "",
+      "supplierPart": "",
+      "raw": {
+        "DESIGNATOR": "J5",
+        "FOOTPRINT": "HDR2R",
+        "PARTTYPE": "J5_SYM",
+        "DESCRIPTION": "",
+        "COMPONENT KIND": "Standard",
+        "ADD INTO BOM": "yes",
+        "CONVERT TO PCB": "yes",
+        "DEVICE": "J5_SYM",
+        "PCB LAYER": "Default",
+        "NAME": "SWD",
+        "SYMBOL": "J5_SYM",
+        "UNIQUE ID": "gge24",
+        "RELEVANCE": "[]",
+        "REUSE BLOCK": "",
+        "GROUP ID": "",
+        "CHANNEL ID": ""
+      }
+    }
+  ],
+  "nets": [
+    {
+      "name": "VIN",
+      "members": [
+        {
+          "ref": "J1",
+          "pin": "1",
+          "pinName": "J1_SYM-VIN",
+          "pinType": "Passive",
+          "raw": "J1-1 J1_SYM-VIN Passive"
+        },
+        {
+          "ref": "F1",
+          "pin": "1",
+          "pinName": "F1_SYM-IN",
+          "pinType": "Passive",
+          "raw": "F1-1 F1_SYM-IN Passive"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "members": [
+        {
+          "ref": "J1",
+          "pin": "2",
+          "pinName": "J1_SYM-GND",
+          "pinType": "Passive",
+          "raw": "J1-2 J1_SYM-GND Passive"
+        },
+        {
+          "ref": "D1",
+          "pin": "2",
+          "pinName": "D1_SYM-A",
+          "pinType": "Passive",
+          "raw": "D1-2 D1_SYM-A Passive"
+        },
+        {
+          "ref": "C1",
+          "pin": "2",
+          "pinName": "CAP-2",
+          "pinType": "Input",
+          "raw": "C1-2 CAP-2 Input"
+        },
+        {
+          "ref": "C4",
+          "pin": "2",
+          "pinName": "CAP-2",
+          "pinType": "Input",
+          "raw": "C4-2 CAP-2 Input"
+        },
+        {
+          "ref": "U1",
+          "pin": "1",
+          "pinName": "U1_SYM-GND",
+          "pinType": "Passive",
+          "raw": "U1-1 U1_SYM-GND Passive"
+        },
+        {
+          "ref": "C2",
+          "pin": "2",
+          "pinName": "CAP-2",
+          "pinType": "Input",
+          "raw": "C2-2 CAP-2 Input"
+        },
+        {
+          "ref": "C5",
+          "pin": "2",
+          "pinName": "CAP-2",
+          "pinType": "Input",
+          "raw": "C5-2 CAP-2 Input"
+        },
+        {
+          "ref": "R2",
+          "pin": "2",
+          "pinName": "RES-2",
+          "pinType": "Input",
+          "raw": "R2-2 RES-2 Input"
+        },
+        {
+          "ref": "C3",
+          "pin": "2",
+          "pinName": "CAP-2",
+          "pinType": "Input",
+          "raw": "C3-2 CAP-2 Input"
+        },
+        {
+          "ref": "U3",
+          "pin": "2",
+          "pinName": "U3_SYM-GND",
+          "pinType": "Passive",
+          "raw": "U3-2 U3_SYM-GND Passive"
+        },
+        {
+          "ref": "U3",
+          "pin": "8",
+          "pinName": "U3_SYM-S",
+          "pinType": "Passive",
+          "raw": "U3-8 U3_SYM-S Passive"
+        },
+        {
+          "ref": "J2",
+          "pin": "3",
+          "pinName": "J2_SYM-GND",
+          "pinType": "Passive",
+          "raw": "J2-3 J2_SYM-GND Passive"
+        },
+        {
+          "ref": "J3",
+          "pin": "4",
+          "pinName": "J3_SYM-GND",
+          "pinType": "Passive",
+          "raw": "J3-4 J3_SYM-GND Passive"
+        },
+        {
+          "ref": "J4",
+          "pin": "2",
+          "pinName": "J4_SYM-GND",
+          "pinType": "Passive",
+          "raw": "J4-2 J4_SYM-GND Passive"
+        },
+        {
+          "ref": "U4",
+          "pin": "2",
+          "pinName": "U4_SYM-K",
+          "pinType": "Passive",
+          "raw": "U4-2 U4_SYM-K Passive"
+        },
+        {
+          "ref": "U4",
+          "pin": "3",
+          "pinName": "U4_SYM-E",
+          "pinType": "Passive",
+          "raw": "U4-3 U4_SYM-E Passive"
+        },
+        {
+          "ref": "C6",
+          "pin": "2",
+          "pinName": "CAP-2",
+          "pinType": "Input",
+          "raw": "C6-2 CAP-2 Input"
+        },
+        {
+          "ref": "J5",
+          "pin": "2",
+          "pinName": "J5_SYM-GND",
+          "pinType": "Passive",
+          "raw": "J5-2 J5_SYM-GND Passive"
+        }
+      ]
+    },
+    {
+      "name": "VIN_F",
+      "members": [
+        {
+          "ref": "F1",
+          "pin": "2",
+          "pinName": "F1_SYM-OUT",
+          "pinType": "Passive",
+          "raw": "F1-2 F1_SYM-OUT Passive"
+        },
+        {
+          "ref": "D1",
+          "pin": "1",
+          "pinName": "D1_SYM-K",
+          "pinType": "Passive",
+          "raw": "D1-1 D1_SYM-K Passive"
+        },
+        {
+          "ref": "C1",
+          "pin": "1",
+          "pinName": "CAP-1",
+          "pinType": "Input",
+          "raw": "C1-1 CAP-1 Input"
+        },
+        {
+          "ref": "C4",
+          "pin": "1",
+          "pinName": "CAP-1",
+          "pinType": "Input",
+          "raw": "C4-1 CAP-1 Input"
+        },
+        {
+          "ref": "U1",
+          "pin": "3",
+          "pinName": "U1_SYM-VIN",
+          "pinType": "Passive",
+          "raw": "U1-3 U1_SYM-VIN Passive"
+        }
+      ]
+    },
+    {
+      "name": "5V",
+      "members": [
+        {
+          "ref": "U1",
+          "pin": "2",
+          "pinName": "U1_SYM-VOUT",
+          "pinType": "Passive",
+          "raw": "U1-2 U1_SYM-VOUT Passive"
+        },
+        {
+          "ref": "C2",
+          "pin": "1",
+          "pinName": "CAP-1",
+          "pinType": "Input",
+          "raw": "C2-1 CAP-1 Input"
+        },
+        {
+          "ref": "C5",
+          "pin": "1",
+          "pinName": "CAP-1",
+          "pinType": "Input",
+          "raw": "C5-1 CAP-1 Input"
+        },
+        {
+          "ref": "U2",
+          "pin": "3",
+          "pinName": "U2_SYM-VIN",
+          "pinType": "Passive",
+          "raw": "U2-3 U2_SYM-VIN Passive"
+        },
+        {
+          "ref": "U3",
+          "pin": "3",
+          "pinName": "U3_SYM-VCC",
+          "pinType": "Passive",
+          "raw": "U3-3 U3_SYM-VCC Passive"
+        }
+      ]
+    },
+    {
+      "name": "ADJ",
+      "members": [
+        {
+          "ref": "U2",
+          "pin": "1",
+          "pinName": "U2_SYM-ADJ",
+          "pinType": "Passive",
+          "raw": "U2-1 U2_SYM-ADJ Passive"
+        },
+        {
+          "ref": "R1",
+          "pin": "2",
+          "pinName": "RES-2",
+          "pinType": "Input",
+          "raw": "R1-2 RES-2 Input"
+        },
+        {
+          "ref": "R2",
+          "pin": "1",
+          "pinName": "RES-1",
+          "pinType": "Input",
+          "raw": "R2-1 RES-1 Input"
+        }
+      ]
+    },
+    {
+      "name": "3V3",
+      "members": [
+        {
+          "ref": "U2",
+          "pin": "2",
+          "pinName": "U2_SYM-VOUT",
+          "pinType": "Passive",
+          "raw": "U2-2 U2_SYM-VOUT Passive"
+        },
+        {
+          "ref": "R1",
+          "pin": "1",
+          "pinName": "RES-1",
+          "pinType": "Input",
+          "raw": "R1-1 RES-1 Input"
+        },
+        {
+          "ref": "C3",
+          "pin": "1",
+          "pinName": "CAP-1",
+          "pinType": "Input",
+          "raw": "C3-1 CAP-1 Input"
+        },
+        {
+          "ref": "J3",
+          "pin": "1",
+          "pinName": "J3_SYM-3V3",
+          "pinType": "Passive",
+          "raw": "J3-1 J3_SYM-3V3 Passive"
+        },
+        {
+          "ref": "R4",
+          "pin": "1",
+          "pinName": "R4_SYM-P1",
+          "pinType": "Passive",
+          "raw": "R4-1 R4_SYM-P1 Passive"
+        },
+        {
+          "ref": "R5",
+          "pin": "1",
+          "pinName": "R5_SYM-P1",
+          "pinType": "Passive",
+          "raw": "R5-1 R5_SYM-P1 Passive"
+        },
+        {
+          "ref": "R7",
+          "pin": "1",
+          "pinName": "RES-1",
+          "pinType": "Input",
+          "raw": "R7-1 RES-1 Input"
+        }
+      ]
+    },
+    {
+      "name": "TXD",
+      "members": [
+        {
+          "ref": "U3",
+          "pin": "1",
+          "pinName": "U3_SYM-TXD",
+          "pinType": "Passive",
+          "raw": "U3-1 U3_SYM-TXD Passive"
+        }
+      ]
+    },
+    {
+      "name": "CANH",
+      "members": [
+        {
+          "ref": "U3",
+          "pin": "7",
+          "pinName": "U3_SYM-CANH",
+          "pinType": "Passive",
+          "raw": "U3-7 U3_SYM-CANH Passive"
+        },
+        {
+          "ref": "R3",
+          "pin": "1",
+          "pinName": "RES-1",
+          "pinType": "Input",
+          "raw": "R3-1 RES-1 Input"
+        },
+        {
+          "ref": "J2",
+          "pin": "1",
+          "pinName": "J2_SYM-CANH",
+          "pinType": "Passive",
+          "raw": "J2-1 J2_SYM-CANH Passive"
+        }
+      ]
+    },
+    {
+      "name": "RXD",
+      "members": [
+        {
+          "ref": "U3",
+          "pin": "4",
+          "pinName": "U3_SYM-RXD",
+          "pinType": "Passive",
+          "raw": "U3-4 U3_SYM-RXD Passive"
+        }
+      ]
+    },
+    {
+      "name": "CANL",
+      "members": [
+        {
+          "ref": "U3",
+          "pin": "6",
+          "pinName": "U3_SYM-CANL",
+          "pinType": "Passive",
+          "raw": "U3-6 U3_SYM-CANL Passive"
+        },
+        {
+          "ref": "R3",
+          "pin": "2",
+          "pinName": "RES-2",
+          "pinType": "Input",
+          "raw": "R3-2 RES-2 Input"
+        },
+        {
+          "ref": "J2",
+          "pin": "2",
+          "pinName": "J2_SYM-CANL",
+          "pinType": "Passive",
+          "raw": "J2-2 J2_SYM-CANL Passive"
+        }
+      ]
+    },
+    {
+      "name": "SCL",
+      "members": [
+        {
+          "ref": "J3",
+          "pin": "2",
+          "pinName": "J3_SYM-SCL",
+          "pinType": "Passive",
+          "raw": "J3-2 J3_SYM-SCL Passive"
+        },
+        {
+          "ref": "R4",
+          "pin": "2",
+          "pinName": "R4_SYM-P2",
+          "pinType": "Passive",
+          "raw": "R4-2 R4_SYM-P2 Passive"
+        }
+      ]
+    },
+    {
+      "name": "SDA",
+      "members": [
+        {
+          "ref": "J3",
+          "pin": "3",
+          "pinName": "J3_SYM-SDA",
+          "pinType": "Passive",
+          "raw": "J3-3 J3_SYM-SDA Passive"
+        },
+        {
+          "ref": "R5",
+          "pin": "2",
+          "pinName": "R5_SYM-P2",
+          "pinType": "Passive",
+          "raw": "R5-2 R5_SYM-P2 Passive"
+        }
+      ]
+    },
+    {
+      "name": "24V_IN",
+      "members": [
+        {
+          "ref": "J4",
+          "pin": "1",
+          "pinName": "J4_SYM-24V",
+          "pinType": "Passive",
+          "raw": "J4-1 J4_SYM-24V Passive"
+        },
+        {
+          "ref": "R6",
+          "pin": "1",
+          "pinName": "RES-1",
+          "pinType": "Input",
+          "raw": "R6-1 RES-1 Input"
+        }
+      ]
+    },
+    {
+      "name": "LED_IN",
+      "members": [
+        {
+          "ref": "R6",
+          "pin": "2",
+          "pinName": "RES-2",
+          "pinType": "Input",
+          "raw": "R6-2 RES-2 Input"
+        },
+        {
+          "ref": "U4",
+          "pin": "1",
+          "pinName": "U4_SYM-A",
+          "pinType": "Passive",
+          "raw": "U4-1 U4_SYM-A Passive"
+        }
+      ]
+    },
+    {
+      "name": "INT",
+      "members": [
+        {
+          "ref": "U4",
+          "pin": "4",
+          "pinName": "U4_SYM-C",
+          "pinType": "Passive",
+          "raw": "U4-4 U4_SYM-C Passive"
+        },
+        {
+          "ref": "R7",
+          "pin": "2",
+          "pinName": "RES-2",
+          "pinType": "Input",
+          "raw": "R7-2 RES-2 Input"
+        }
+      ]
+    },
+    {
+      "name": "NRST",
+      "members": [
+        {
+          "ref": "C6",
+          "pin": "1",
+          "pinName": "CAP-1",
+          "pinType": "Input",
+          "raw": "C6-1 CAP-1 Input"
+        },
+        {
+          "ref": "J5",
+          "pin": "1",
+          "pinName": "J5_SYM-NRST",
+          "pinType": "Passive",
+          "raw": "J5-1 J5_SYM-NRST Passive"
+        }
+      ]
+    }
+  ]
+}

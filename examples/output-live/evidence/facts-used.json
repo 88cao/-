@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2n7002",
+    "mpn": "2N7002",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\2n7002.json"
+  },
+  {
+    "id": "ams1117-3.3",
+    "mpn": "AMS1117-3.3",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\ams1117-3.3.json"
+  },
+  {
+    "id": "ams1117-5.0",
+    "mpn": "AMS1117-5.0",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\ams1117-5.0.json"
+  },
+  {
+    "id": "ams1117-adj",
+    "mpn": "AMS1117-ADJ",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\ams1117-adj.json"
+  },
+  {
+    "id": "b560c",
+    "mpn": "B560C",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\b560c.json"
+  },
+  {
+    "id": "ca-if1044vd-q1",
+    "mpn": "CA-IF1044VD-Q1",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\ca-if1044vd-q1.json"
+  },
+  {
+    "id": "electrolytic-100uf-25v",
+    "mpn": "100uF/25V",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\electrolytic-100uf-25v.json"
+  },
+  {
+    "id": "pc817",
+    "mpn": "PC817",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\pc817.json"
+  },
+  {
+    "id": "smaj30a",
+    "mpn": "SMAJ30A",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\smaj30a.json"
+  },
+  {
+    "id": "smf24ca",
+    "mpn": "SMF24CA",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\smf24ca.json"
+  },
+  {
+    "id": "stm32f407vet6",
+    "mpn": "STM32F407VET6",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\stm32f407vet6.json"
+  },
+  {
+    "id": "tja1050",
+    "mpn": "TJA1050",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\tja1050.json"
+  },
+  {
+    "id": "tps54560",
+    "mpn": "TPS54560",
+    "confidence": "reference",
+    "file": "D:\\Maxwell\\file\\glm\\master-hw-review\\assets\\factcards\\tps54560.json"
+  }
+]

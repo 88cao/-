@@ -1,0 +1,16 @@
+{
+  "id": "smf24ca",
+  "mpn": "SMF24CA",
+  "aliases": ["SMF24CA", "SMF24CA_C19077515"],
+  "manufacturer": "Littelfuse / generic",
+  "category": "tvs",
+  "package": "SOD-123FL",
+  "confidence": "reference",
+  "source": [{
+    "doc": "SMF Series TVS Datasheet",
+    "locator": "Electrical Characteristics",
+    "quote": "Stand-off voltage 24 V; clamping voltage 38.9 V; peak pulse power 200 W"
+  }],
+  "abs_max": { "pppm_w": 200, "tj": 150 },
+  "electrical": { "standoff_v": 24, "clamp_v": 38.9, "clamp_current_a": 5.1 }
+}

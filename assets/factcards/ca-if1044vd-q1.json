@@ -1,0 +1,19 @@
+{
+  "id": "ca-if1044vd-q1",
+  "mpn": "CA-IF1044VD-Q1",
+  "aliases": ["CA-IF1044VD-Q1", "CA-IF1044"],
+  "manufacturer": "Chipanalog",
+  "category": "can",
+  "package": "SOIC-8",
+  "confidence": "reference",
+  "source": [{
+    "doc": "CA-IF1044VD-Q1 CAN-FD Transceiver Datasheet",
+    "locator": "Recommended Operating Conditions; DC Characteristics",
+    "quote": "VCC 4.5–5.5 V; VIO 3.0–5.5 V; VIH 0.7×VIO; data rate up to 5 Mbps"
+  }],
+  "abs_max": { "vcc": 6, "vin_pin": 6, "tj": 150 },
+  "recommended": { "vin_min": 4.5, "vin_max": 5.5, "iout_max": 0.07 },
+  "thermal": { "rth_ja_cw": 100, "tj_max_c": 150 },
+  "electrical": { "vih_v": 3.5, "vil_v": 1.5, "voh_v": 4.0, "vol_v": 0.5 },
+  "notes": ["VIO 接 5V 时，3.3V MCU 的 TXD 高电平只有 3.3V，低于 0.7×VIO=3.5V 的 VIH。"]
+}

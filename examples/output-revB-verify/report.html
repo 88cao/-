@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>硬件安全裕量审查 · demo-board-revB</title>
+<style>
+:root{--ink:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#f8fafc;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font:15px/1.65 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+h1{font-size:30px;margin:0 0 6px}h2{font-size:20px;margin:40px 0 14px;padding-top:18px;border-top:1px solid var(--line)}
+h3{font-size:16px;margin:0}
+.meta{color:var(--muted);font-size:13px}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin:22px 0}
+.score{display:flex;align-items:baseline;gap:10px}.score b{font-size:46px;line-height:1}.score span{color:var(--muted)}
+.verdict{font-size:18px;font-weight:600;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.kpi{background:#f9fafb;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kpi span{display:block;color:var(--muted);font-size:12px}.kpi b{font-size:18px}
+.bars{margin:18px 0 0}.bar{display:grid;grid-template-columns:70px 1fr 34px;align-items:center;gap:10px;margin:6px 0;font-size:12px;color:var(--muted)}
+.bar b{display:block;height:9px;border-radius:9px;min-width:0}.bar em{font-style:normal;text-align:right}
+.finding{background:var(--card);border:1px solid var(--line);border-left:5px solid #94a3b8;border-radius:10px;padding:16px 18px;margin:12px 0}
+.finding.sev-veto{border-left-color:#7f1d1d}.finding.sev-critical{border-left-color:#b91c1c}
+.finding.sev-major{border-left-color:#c2410c}.finding.sev-minor{border-left-color:#a16207}
+.finding.sev-needs_data{border-left-color:#475569}
+.finding header{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.badge{font-size:12px;padding:2px 8px;border-radius:99px;background:#f1f5f9;color:#334155}
+.rule{font:12px ui-monospace,monospace;color:var(--muted)}.finding h3{flex-basis:100%}
+dl{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;margin:12px 0 0}dt{color:var(--muted);font-size:13px}dd{margin:0}
+code{font:12px ui-monospace,monospace;background:#f1f5f9;padding:1px 5px;border-radius:4px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);font-size:14px}th{background:#f9fafb;color:var(--muted);font-weight:600}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:600}
+footer{margin-top:40px;color:var(--muted);font-size:12px}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}dl{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>硬件安全裕量审查报告</h1>
+<div class="meta">demo-board-revB · 全阶段 · 2026-12-04 15:12:47 · 技能 v0.9.0 · 离线模式</div>
+
+<section class="hero">
+  <div class="score"><b>0</b><span>/ 100</span></div>
+  <div class="verdict">禁止投产：存在安全/失效底线问题</div>
+  <div class="meta">禁止投产 2 · 重大 5 · 需整改 8 · 建议 1 · 离线读取 .eprj3</div>
+  <div class="grid">
+    <div class="kpi"><span>器件 / 网络</span><b>24 / 16</b></div>
+    <div class="kpi"><span>板尺寸 / 层数</span><b>81.3 × 61.0 mm / 2L</b></div>
+    <div class="kpi"><span>规则执行 / 跳过</span><b>29 / 6</b></div>
+    <div class="kpi"><span>规则跳过 / 待确认</span><b>6 / 0</b></div>
+  </div>
+  <div class="bars"><div class="bar"><span>禁止投产</span><b style="background:#7f1d1d;width:24%"></b><em>2</em></div><div class="bar"><span>重大风险</span><b style="background:#b91c1c;width:60%"></b><em>5</em></div><div class="bar"><span>需整改</span><b style="background:#c2410c;width:96%"></b><em>8</em></div><div class="bar"><span>建议优化</span><b style="background:#a16207;width:12%"></b><em>1</em></div><div class="bar"><span>资料不足</span><b style="background:#475569;width:0%"></b><em>0</em></div></div>
+</section>
+
+<h2>逐项发现</h2>
+
+  <article class="finding sev-veto">
+    <header><span class="badge">禁止投产</span><span class="rule">DER-001</span><h3>U1 输入电压 超过绝对最大额定值</h3></header>
+    <dl>
+      <dt>位置</dt><dd>U1；网络 VIN_F</dd>
+      <dt>实测/计算</dt><dd>VIN_F 最坏 30.00 V</dd>
+      <dt>限值</dt><dd>18 V（输入电压）</dd>
+      <dt>计算</dt><dd><code>30.00 V / 18 V = 167%（要求 ≤ 80%）</code></dd>
+      <dt>老法师判断</dt><dd>这不是“余量小”，是越过器件物理极限；来料批次、浪涌、热态都会让它先坏。</dd>
+      <dt>现场后果</dt><dd>过压击穿/闩锁，通常表现为上电即坏或雷击/热插拔后批量失效。</dd>
+      <dt>依据</dt><dd>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics</dd>
+      <dt>修法</dt><dd>改用耐压 ≥ 38 V 的器件，或把 VIN_F 限制到 ≤ 14.4 V</dd>
+      <dt>验证</dt><dd>改型后重新导出网表，复核工作电压与器件降额曲线；做最坏工况上电/浪涌测试。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-veto">
+    <header><span class="badge">禁止投产</span><span class="rule">DER-003</span><h3>C1 电容耐压超限</h3></header>
+    <dl>
+      <dt>位置</dt><dd>C1；网络 VIN_F / GND</dd>
+      <dt>实测/计算</dt><dd>最坏 30.00 V / 额定 16 V</dd>
+      <dt>限值</dt><dd>陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）</dd>
+      <dt>计算</dt><dd><code>30.00 / 16 = 188%；DC-bias 后有效容值约 2.2 µF（−78%）</code></dd>
+      <dt>老法师判断</dt><dd>耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。</dd>
+      <dt>现场后果</dt><dd>介质击穿/短路，轻则烧保险，重则起弧。</dd>
+      <dt>依据</dt><dd>10uF/16V/X5R · rated voltage / DC bias curve</dd>
+      <dt>修法</dt><dd>改用 ≥ 38 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R</dd>
+      <dt>验证</dt><dd>按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">ANA-005</span><h3>NRST 复位网络没有上拉/驱动</h3></header>
+    <dl>
+      <dt>位置</dt><dd>C6, J5；网络 NRST</dd>
+      <dt>实测/计算</dt><dd>C6.1, J5.1 均无上拉/驱动</dd>
+      <dt>限值</dt><dd>复位脚必须有确定电平（上拉、复位芯片或调试器驱动）</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>复位脚悬空是最典型的“实验室好、现场随机死机”：手一碰、静电一打就复位。</dd>
+      <dt>现场后果</dt><dd>随机复位、无法启动、EMC 测试失败。</dd>
+      <dt>依据</dt><dd>MCU 数据手册复位脚说明 · NRST pin / internal pull-up</dd>
+      <dt>修法</dt><dd>加 10k 上拉到 VDD，并按手册加 100nF 到地；必要时用复位芯片</dd>
+      <dt>验证</dt><dd>上电/掉电/ESD 打复位脚，示波器确认电平与脉宽。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">DER-003</span><h3>C4 电容耐压超限</h3></header>
+    <dl>
+      <dt>位置</dt><dd>C4；网络 VIN_F / GND</dd>
+      <dt>实测/计算</dt><dd>最坏 30.00 V / 额定 25 V</dd>
+      <dt>限值</dt><dd>电解电容建议 ≤ 80% 额定电压；105°C 品还要按纹波/寿命曲线再降额</dd>
+      <dt>计算</dt><dd><code>30.00 / 25 = 120%</code></dd>
+      <dt>老法师判断</dt><dd>耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。</dd>
+      <dt>现场后果</dt><dd>介质击穿/短路，轻则烧保险，重则起弧。</dd>
+      <dt>依据</dt><dd>100uF/25V · rated voltage / endurance</dd>
+      <dt>修法</dt><dd>改用 ≥ 38 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R</dd>
+      <dt>验证</dt><dd>按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">DER-004</span><h3>C4 电解电容寿命 21259 h &lt; 目标 87600 h</h3></header>
+    <dl>
+      <dt>位置</dt><dd>C4；网络 VIN_F / GND</dd>
+      <dt>实测/计算</dt><dd>2000 h @ 105°C，实际芯温约 70.9°C</dd>
+      <dt>限值</dt><dd>目标寿命 87600 h（10 年）</dd>
+      <dt>计算</dt><dd><code>L = L0 × 2^((Tmax − Tcore)/10) = 2000 × 2^((105 − 70.9)/10) = 21259 h</code></dd>
+      <dt>老法师判断</dt><dd>电解电容的寿命是设计出来的，不是买来的。芯温每降 10°C 寿命翻倍，这条比任何“品牌”都管用。</dd>
+      <dt>现场后果</dt><dd>3~5 年后批量鼓包/容量衰减，表现为上电困难、纹波变大、随机重启。</dd>
+      <dt>依据</dt><dd>Aluminum Electrolytic Capacitor General Datasheet · Endurance; Ripple Current; ESR</dd>
+      <dt>修法</dt><dd>提高耐压/加大容量降低纹波；远离热源；改用固态电容或更高温度等级</dd>
+      <dt>验证</dt><dd>按实际纹波电流与热阻复算芯温；做 85°C/85%RH 加速寿命评估。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">PWR-003</span><h3>D1 钳位 48.4 V 高于 U1 绝对最大 18 V</h3></header>
+    <dl>
+      <dt>位置</dt><dd>D1, U1；网络 VIN_F</dd>
+      <dt>实测/计算</dt><dd>浪涌时钳位 48.4 V</dd>
+      <dt>限值</dt><dd>U1 绝对最大 18 V</dd>
+      <dt>计算</dt><dd><code>V_clamp &lt; V_abs_max(downstream)</code></dd>
+      <dt>老法师判断</dt><dd>TVS 不是“装上就安全”：钳位电压才是下游看到的电压，钳位高于耐压等于没保护。</dd>
+      <dt>现场后果</dt><dd>浪涌/静电时下游先死，TVS 完好。</dd>
+      <dt>依据</dt><dd>SMAJ Series Transient Voltage Suppressor Datasheet · Electrical Characteristics; Absolute Maximum Ratings<br>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics</dd>
+      <dt>修法</dt><dd>选更低钳位 TVS，或加两级保护/串联电阻</dd>
+      <dt>验证</dt><dd>8/20µs 浪涌下测下游端电压。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">THM-001</span><h3>U1 结温 225°C，距 Tjmax 仅 -100°C</h3></header>
+    <dl>
+      <dt>位置</dt><dd>U1；网络 VIN_F / 5V</dd>
+      <dt>实测/计算</dt><dd>30.0 V → 5 V @ 0.50 A，Ta 70°C</dd>
+      <dt>限值</dt><dd>Tjmax 125°C，建议留 ≥ 15°C（计算值已远超模型范围，按热失控处理）</dd>
+      <dt>计算</dt><dd><code>P = (Vin−Vout)·Iout + Vin·Iq = 12.65 W；Tj = Ta + P·RθJA = 70 + 12.65×60 = 829°C</code></dd>
+      <dt>老法师判断</dt><dd>线性稳压的功耗是 (Vin−Vout)×I，不是“效率 60%”这种账面话。SOT-223 在无铜皮时 RθJA 可以到 100°C/W 以上。</dd>
+      <dt>现场后果</dt><dd>热保护/热关断、输出跌落；长期高温加速键合线疲劳。</dd>
+      <dt>依据</dt><dd>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics<br>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics</dd>
+      <dt>修法</dt><dd>加大铜皮/过孔阵列、降低 Vin 或改开关电源；必要时加散热片<br>把负载降到 ≤ 0.03 A 可满足 15°C 余量</dd>
+      <dt>验证</dt><dd>按实际铜皮面积修正 RθJA；满载高温老化时用热电偶/热像仪测壳温反推 Tj。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">AGE-001</span><h3>U4 光耦 10 年后低电平 1.94 V（需 ≤ 1.02 V）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>U4, R6, R7；网络 LED_IN / INT</dd>
+      <dt>实测/计算</dt><dd>IF 0.4 mA，CTR 50%→41%，Ic 0.1 mA</dd>
+      <dt>限值</dt><dd>EOL VOL ≤ 1.02 V</dd>
+      <dt>计算</dt><dd><code>CTR(t)=CTR0·(1−d)^t=50%·(1−0.02)^10=41%；VOL=max(0,VDD−CTR·IF·RL)</code></dd>
+      <dt>老法师判断</dt><dd>光耦的 CTR 会随 LED 老化持续下降，BOL 能通不代表 10 年后能通；工业产品必须按 EOL 算。</dd>
+      <dt>现场后果</dt><dd>使用 3~5 年后通信丢包/误动作，批量返修。</dd>
+      <dt>依据</dt><dd>PC817 Photocoupler Datasheet · Absolute Maximum Ratings; Electro-optical Characteristics; CTR degradation<br>PC817 Photocoupler Datasheet · Absolute Maximum Ratings; Electro-optical Characteristics; CTR degradation</dd>
+      <dt>修法</dt><dd>把输入电流提高到 ≥ 0.6 mA（当前 0.4 mA），或减小输出上拉</dd>
+      <dt>验证</dt><dd>按 CTR 下限 + 老化曲线复算；85°C 加速老化 1000h 后测 CTR。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">ANA-001</span><h3>U2 输出电压最坏情况 3.162~4.383 V（±16.4%）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>U2, R1, R2；网络 3V3 / ADJ</dd>
+      <dt>实测/计算</dt><dd>3.766 V 标称，最坏 3.162~4.383 V</dd>
+      <dt>限值</dt><dd>系统要求 3.2~3.4 V</dd>
+      <dt>计算</dt><dd><code>Vout = Vref(1+Rtop/Rbot) + Ifb·Rtop；取 Vref±2.0%、R±1.0%、Ifb=0~100.0µA 的极值组合</code></dd>
+      <dt>老法师判断</dt><dd>分压电阻用 1% 不代表输出 1%：Vref 精度、FB 偏置电流、电阻温漂会叠加，最坏情况要按极值组合算。</dd>
+      <dt>现场后果</dt><dd>批量输出偏高/偏低，ADC 基准漂移、通信电平余量不足；极端批次无法通过测试。</dd>
+      <dt>依据</dt><dd>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics; Application Information<br>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics; Application Information</dd>
+      <dt>修法</dt><dd>改用 0.1% 电阻、降低分压电阻阻值（提高分压电流）或选更高精度基准</dd>
+      <dt>验证</dt><dd>用极值法/蒙特卡洛复核；批量抽测输出分布。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">ANA-001</span><h3>U2 分压电流 201.6 µA 不足 FB 偏置的 10 倍</h3></header>
+    <dl>
+      <dt>位置</dt><dd>R1, R2；网络 ADJ</dd>
+      <dt>实测/计算</dt><dd>201.6 µA</dd>
+      <dt>限值</dt><dd>≥ 500 µA（Ifb=50.0 µA 的 10 倍）</dd>
+      <dt>计算</dt><dd><code>I_div = Vref / Rbot = 1.25 / 6.2 kΩ = 201.6 µA</code></dd>
+      <dt>老法师判断</dt><dd>分压电流太小，FB 脚的偏置电流和漏电会直接把输出抬高；低功耗设计最容易踩这个坑。</dd>
+      <dt>现场后果</dt><dd>空载输出偏高、轻载不稳、批次漂移。</dd>
+      <dt>依据</dt><dd>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics; Application Information</dd>
+      <dt>修法</dt><dd>把 Rbot 降到使分压电流 ≥ 10×Ifb（注意静态功耗）</dd>
+      <dt>验证</dt><dd>按 Ifb 最大/最小与漏电复算；空载/满载输出实测。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">DIG-003</span><h3>CAN 终端等效 60Ω，偏离 120Ω</h3></header>
+    <dl>
+      <dt>位置</dt><dd>R3；网络 CANH / CANL</dd>
+      <dt>实测/计算</dt><dd>R3=60 1%</dd>
+      <dt>限值</dt><dd>等效 120Ω（单端 120Ω）</dd>
+      <dt>计算</dt><dd><code>R_eq = 60.0Ω</code></dd>
+      <dt>老法师判断</dt><dd>终端不是“随便放一个 120”：两端各一个才是 60，单端只有一个 120 会让反射和共模都变差。</dd>
+      <dt>现场后果</dt><dd>高速/长线误码，EMC 辐射变大。</dd>
+      <dt>依据</dt><dd>ISO 11898-2 · bus termination</dd>
+      <dt>修法</dt><dd>按两端各 120Ω 配置；分裂终端用 2×60Ω + 4.7nF 到地</dd>
+      <dt>验证</dt><dd>断电测阻值；CAN 分析仪看错误计数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">PCB-004</span><h3>C2 距 U1 电源脚 11.7 mm，偏远</h3></header>
+    <dl>
+      <dt>位置</dt><dd>C2, U1；网络 5V / VIN_F @ (1122, 1900)</dd>
+      <dt>实测/计算</dt><dd>11.7 mm（最近电容 C2）</dd>
+      <dt>限值</dt><dd>高频去耦 ≤ 5 mm；MCU 主去耦建议 ≤ 3 mm</dd>
+      <dt>计算</dt><dd><code>焊盘边缘距离（mm）</code></dd>
+      <dt>老法师判断</dt><dd>电容离得远，引线电感就把高频旁路变成“摆设”；10MHz 以上，1cm 的走线就是 10nH。</dd>
+      <dt>现场后果</dt><dd>高频噪声不过电容，EMC 辐射/抗扰度变差。</dd>
+      <dt>依据</dt><dd>去耦布局经验 / 器件手册 · bypass capacitor placement</dd>
+      <dt>修法</dt><dd>把 100nF 移到电源脚 2~5mm 内，地端单独过孔</dd>
+      <dt>验证</dt><dd>近场探头/频谱看电源噪声；回流路径用仿真或目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">PCB-004</span><h3>C3 距 U2 电源脚 11.2 mm，偏远</h3></header>
+    <dl>
+      <dt>位置</dt><dd>C3, U2；网络 3V3 / 5V @ (1472, 900)</dd>
+      <dt>实测/计算</dt><dd>11.2 mm（最近电容 C3）</dd>
+      <dt>限值</dt><dd>高频去耦 ≤ 5 mm；MCU 主去耦建议 ≤ 3 mm</dd>
+      <dt>计算</dt><dd><code>焊盘边缘距离（mm）</code></dd>
+      <dt>老法师判断</dt><dd>电容离得远，引线电感就把高频旁路变成“摆设”；10MHz 以上，1cm 的走线就是 10nH。</dd>
+      <dt>现场后果</dt><dd>高频噪声不过电容，EMC 辐射/抗扰度变差。</dd>
+      <dt>依据</dt><dd>去耦布局经验 / 器件手册 · bypass capacitor placement</dd>
+      <dt>修法</dt><dd>把 100nF 移到电源脚 2~5mm 内，地端单独过孔</dd>
+      <dt>验证</dt><dd>近场探头/频谱看电源噪声；回流路径用仿真或目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">PCB-004</span><h3>C2 距 U3 电源脚 38.6 mm，偏远</h3></header>
+    <dl>
+      <dt>位置</dt><dd>C2, U3；网络 5V @ (1122, 1900)</dd>
+      <dt>实测/计算</dt><dd>38.6 mm（最近电容 C2）</dd>
+      <dt>限值</dt><dd>高频去耦 ≤ 5 mm；MCU 主去耦建议 ≤ 3 mm</dd>
+      <dt>计算</dt><dd><code>焊盘边缘距离（mm）</code></dd>
+      <dt>老法师判断</dt><dd>电容离得远，引线电感就把高频旁路变成“摆设”；10MHz 以上，1cm 的走线就是 10nH。</dd>
+      <dt>现场后果</dt><dd>高频噪声不过电容，EMC 辐射/抗扰度变差。</dd>
+      <dt>依据</dt><dd>去耦布局经验 / 器件手册 · bypass capacitor placement</dd>
+      <dt>修法</dt><dd>把 100nF 移到电源脚 2~5mm 内，地端单独过孔</dd>
+      <dt>验证</dt><dd>近场探头/频谱看电源噪声；回流路径用仿真或目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">THM-001</span><h3>U2 结温 118°C，距 Tjmax 仅 7°C</h3></header>
+    <dl>
+      <dt>位置</dt><dd>U2；网络 5V / 3V3</dd>
+      <dt>实测/计算</dt><dd>5.3 V → 3.3 V @ 0.40 A，Ta 70°C</dd>
+      <dt>限值</dt><dd>Tjmax 125°C，建议留 ≥ 15°C</dd>
+      <dt>计算</dt><dd><code>P = (Vin−Vout)·Iout + Vin·Iq = 0.81 W；Tj = Ta + P·RθJA = 70 + 0.81×60 = 118°C</code></dd>
+      <dt>老法师判断</dt><dd>线性稳压的功耗是 (Vin−Vout)×I，不是“效率 60%”这种账面话。SOT-223 在无铜皮时 RθJA 可以到 100°C/W 以上。</dd>
+      <dt>现场后果</dt><dd>热保护/热关断、输出跌落；长期高温加速键合线疲劳。</dd>
+      <dt>依据</dt><dd>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics; Application Information<br>AMS1117 1A Low Dropout Regulator Datasheet · Absolute Maximum Ratings; Electrical Characteristics; Application Information</dd>
+      <dt>修法</dt><dd>加大铜皮/过孔阵列、降低 Vin 或改开关电源；必要时加散热片<br>把负载降到 ≤ 0.34 A 可满足 15°C 余量</dd>
+      <dt>验证</dt><dd>按实际铜皮面积修正 RθJA；满载高温老化时用热电偶/热像仪测壳温反推 Tj。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">DIG-003</span><h3>CAN 支线 0.2 m 超过 500 kbps 建议 0.15 m</h3></header>
+    <dl>
+      <dt>位置</dt><dd>网络 CANH / CANL</dd>
+      <dt>实测/计算</dt><dd>0.2 m</dd>
+      <dt>限值</dt><dd>≤ 0.15 m</dd>
+      <dt>计算</dt><dd><code>支线长度按比特率经验表</code></dd>
+      <dt>老法师判断</dt><dd>支线是 CAN 反射的来源；能短则短，节点多时用菊花链而不是星形。</dd>
+      <dt>现场后果</dt><dd>高速下误码、偶发总线关闭。</dd>
+      <dt>依据</dt><dd>CAN 布线经验 · stub length vs bitrate</dd>
+      <dt>修法</dt><dd>缩短支线/改菊花链，必要时降速</dd>
+      <dt>验证</dt><dd>示波器看差分眼图与振铃。</dd>
+    </dl>
+  </article>
+
+<h2>资料缺口</h2>
+<p class="meta">这些不是“没问题”，是“还不能下结论”。补齐数据手册/工况后再复评。</p>
+
+<details><summary>没有 PCB 走线数据（1）</summary>
+<ul><li>走线载流能力（IPC-2221）：需要 .epcb2 布局</li></ul></details>
+<details><summary>没有走线数据（4）</summary>
+<ul><li>并行走线 3W/10W 间距：需要 PCB 布局</li><li>相邻层走线平行（应正交）：需要 PCB 布局</li><li>锐角/直角走线：需要 PCB 布局</li><li>悬空/残桩走线：需要 PCB 布局</li></ul></details>
+<details><summary>没有过孔数据（1）</summary>
+<ul><li>过孔环宽与钻孔：需要 PCB 布局</li></ul></details>
+
+
+
+<h2>范围与局限</h2>
+<ul>
+<li>本报告不替代客户端 ERC/DRC；数值规则与客户端规则是两道独立的门。</li>
+<li>热计算使用手册 RθJA 与 IPC-2221 经验公式，未做 CFD；关键热设计仍需实测壳温。</li>
+<li>电气间隙为焊盘边缘近似，未按最终阻焊/开槽/涂覆建模；安规认证前需按 Gerber 复核。</li>
+<li>语义审查条目标注“需工程师复核”，不构成数据手册结论。</li>
+</ul>
+<footer>生成：老法师 · master-hw-review v0.9.0 · 2026-12-04 15:12:47</footer>
+</div></body></html>

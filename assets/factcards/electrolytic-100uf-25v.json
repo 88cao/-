@@ -1,0 +1,33 @@
+{
+  "id": "electrolytic-100uf-25v",
+  "mpn": "100uF/25V",
+  "aliases": ["100uF/25V", "100UF/25V", "100uF 25V", "100UF25V"],
+  "manufacturer": "generic",
+  "category": "capacitor",
+  "package": "radial 6.3×7",
+  "confidence": "reference",
+  "type": "electrolytic",
+  "source": [
+    {
+      "doc": "Aluminum Electrolytic Capacitor General Datasheet",
+      "rev": "generic",
+      "locator": "Endurance; Ripple Current; ESR",
+      "quote": "Load life 2000 h at 105 °C; ripple current 300 mA rms; ESR 0.5 Ω"
+    }
+  ],
+  "abs_max": { "v": 25, "tj": 105 },
+  "electrical": {
+    "rated_v": 25,
+    "capacitance_f": 0.0001,
+    "esr_ohm": 0.5,
+    "ripple_current_a": 0.3,
+    "life_hours": 2000,
+    "life_temp_c": 105,
+    "type": "electrolytic"
+  },
+  "life": { "hours": 2000, "temp_c": 105, "rth_cw": 20 },
+  "notes": [
+    "寿命按 10 °C 减半法则估算；芯温 = 环境 + I_ripple²·ESR·Rθ。",
+    "25 V 额定用在 24 V 轨只有 4% 余量，纹波/浪涌下会加速干涸。"
+  ]
+}

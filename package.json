@@ -1,0 +1,27 @@
+{
+  "name": "master-hw-review",
+  "version": "0.9.0",
+  "description": "老法师 · 40年硬件总工级跨数据手册电气安全裕量审查技能（嘉立创EDA CLI / .eprj3）",
+  "license": "MIT",
+  "private": true,
+  "bin": {
+    "mhr": "scripts/mhr.js"
+  },
+  "scripts": {
+    "test": "node --test tests/units.test.js tests/eprj2.test.js tests/integration.test.js",
+    "demo": "node scripts/mhr.js review --project examples/demo-board --constraints examples/demo-board/constraints.json --facts assets/factcards --out examples/output --live",
+    "mcp": "node scripts/mcp-server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "keywords": [
+    "easyeda",
+    "lceda",
+    "eprj3",
+    "hardware-review",
+    "derating",
+    "datasheet",
+    "agent-skill"
+  ]
+}

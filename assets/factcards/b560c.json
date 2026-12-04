@@ -1,0 +1,17 @@
+{
+  "id": "b560c",
+  "mpn": "B560C",
+  "aliases": ["B560C", "B560C-13-F"],
+  "manufacturer": "Diodes Inc / generic",
+  "category": "schottky",
+  "package": "SMC",
+  "confidence": "reference",
+  "source": [{
+    "doc": "B560C Schottky Barrier Rectifier Datasheet",
+    "locator": "Maximum Ratings; Electrical Characteristics",
+    "quote": "VR 60 V; IF 5 A; VF 0.7 V @ 5 A"
+  }],
+  "abs_max": { "vr": 60, "if": 5, "tj": 150 },
+  "thermal": { "rth_ja_cw": 40, "tj_max_c": 150 },
+  "electrical": { "vf_v": 0.7, "vr": 60, "if": 5 }
+}

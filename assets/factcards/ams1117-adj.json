@@ -1,0 +1,31 @@
+{
+  "id": "ams1117-adj",
+  "mpn": "AMS1117-ADJ",
+  "aliases": ["AMS1117-ADJ", "AMS1117-ADJUST", "AMS1117-ADJ."],
+  "manufacturer": "AMS",
+  "category": "ldo",
+  "package": "SOT-223",
+  "confidence": "reference",
+  "source": [
+    {
+      "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+      "rev": "1.3",
+      "locator": "Absolute Maximum Ratings; Electrical Characteristics; Application Information",
+      "url": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+      "quote": "Reference Voltage 1.25 V; Adjust Pin Current 50 µA max; Input Voltage 18 V"
+    }
+  ],
+  "abs_max": { "vin": 18, "vout": 18, "tj": 125, "pd_w": 1.0 },
+  "recommended": {
+    "vin_min": 4.75, "vin_max": 15, "iout_max": 1.0,
+    "dropout_v": 1.3, "iq_a": 0.005,
+    "vref": 1.25, "vref_tol": 0.02, "fb_bias_a": 0.00005
+  },
+  "thermal": { "rth_ja_cw": 60, "rth_jc_cw": 10, "tj_max_c": 125 },
+  "electrical": { "cout_min_uf": 22, "cout_esr_min_ohm": 0.1, "cout_esr_max_ohm": 10 },
+  "derating": { "vin_ratio": 0.8, "iout_ratio": 0.8, "tj_margin_c": 15 },
+  "notes": [
+    "ADJ 引脚电流会把分压点抬高：Vout = 1.25·(1+Rtop/Rbot) + Iadj·Rtop。",
+    "分压电流建议 ≥ 10×Iadj(max)，否则批量输出偏高。"
+  ]
+}

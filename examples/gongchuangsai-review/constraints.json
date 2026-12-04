@@ -1,0 +1,42 @@
+{
+  "project": "工创赛",
+  "ambient": { "max_c": 40, "min_c": 0 },
+  "lifetime": { "years": 10, "hours": 87600 },
+  "environment": { "pollution_degree": 2, "coating": "none", "altitude_m": 2000 },
+  "board": { "copper_oz": 1, "thickness_mm": 1.6, "layers": 2 },
+  "rails": [
+    { "net": "+12V", "nominal": 12, "min": 10.8, "max": 13.2, "max_current": 5 },
+    { "net": "SW12V", "nominal": 12, "min": 10.8, "max": 13.2, "max_current": 5 },
+    { "net": "+5V", "nominal": 5, "min": 4.75, "max": 5.25, "max_current": 3 },
+    { "net": "3V3", "nominal": 3.3, "min": 3.2, "max": 3.4, "max_current": 1 }
+  ],
+  "loads": [
+    { "rail": "+5V", "current": 0.8 },
+    { "rail": "3V3", "current": 0.3 },
+    { "rail": "+12V", "current": 1.5 }
+  ],
+  "interfaces": [
+    {
+      "type": "i2c",
+      "nets": { "scl": "SCL", "sda": "SDA" },
+      "vdd": "3V3",
+      "speed_hz": 400000,
+      "bus_cap_pf": 150
+    },
+    {
+      "type": "can",
+      "nets": { "h": "CAN_H", "l": "CAN_L" },
+      "bitrate": 500000,
+      "terminations": 1,
+      "stub_m": 0.2
+    },
+    {
+      "type": "can",
+      "nets": { "h": "CAN1_H", "l": "CAN1_L" },
+      "bitrate": 500000,
+      "terminations": 1,
+      "stub_m": 0.2
+    }
+  ],
+  "requirements": { "fuse": true }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ams1117-3.3",
+  "mpn": "AMS1117-3.3",
+  "aliases": [
+    "AMS1117-3.3",
+    "AMS1117-3.3_C6186",
+    "AMS1117-3V3"
+  ],
+  "manufacturer": "AMS",
+  "category": "ldo",
+  "package": "SOT-223",
+  "confidence": "reference",
+  "source": [
+    {
+      "doc": "AMS1117 1A Low Dropout Regulator Datasheet",
+      "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+      "quote": "Input Voltage 18 V; Output 3.3 V; Dropout 1.3 V max @ 1 A"
+    }
+  ],
+  "abs_max": {
+    "vin": 18,
+    "vout": 18,
+    "tj": 125
+  },
+  "recommended": {
+    "vin_min": 4.75,
+    "vin_max": 15,
+    "vout": 3.3,
+    "iout_max": 1,
+    "dropout_v": 1.3,
+    "iq_a": 0.005,
+    "cout_min_uf": 22
+  },
+  "thermal": {
+    "rth_ja_cw": 60,
+    "rth_jc_cw": 10,
+    "tj_max_c": 125
+  },
+  "electrical": {
+    "cout_min_uf": 22,
+    "cout_esr_min_ohm": 0.1,
+    "cout_esr_max_ohm": 10
+  },
+  "derating": {
+    "vin_ratio": 0.8,
+    "iout_ratio": 0.8,
+    "tj_margin_c": 15
+  }
+}

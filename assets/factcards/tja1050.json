@@ -1,0 +1,25 @@
+{
+  "id": "tja1050",
+  "mpn": "TJA1050",
+  "aliases": ["TJA1050", "TJA1050T", "TJA1050T/CM"],
+  "manufacturer": "NXP",
+  "category": "can",
+  "package": "SO8",
+  "confidence": "reference",
+  "source": [
+    {
+      "doc": "TJA1050 High speed CAN transceiver Datasheet",
+      "rev": "2.0",
+      "locator": "Absolute Maximum Ratings; Static Characteristics",
+      "quote": "Supply voltage 4.75–5.25 V; VCC absolute maximum 6 V; TXD/RXD VIH 2.0 V min, VIL 0.8 V max"
+    }
+  ],
+  "abs_max": { "vcc": 6, "vin_pin": 6, "tj": 150 },
+  "recommended": { "vin_min": 4.75, "vin_max": 5.25, "iout_max": 0.07 },
+  "thermal": { "rth_ja_cw": 100, "tj_max_c": 150 },
+  "electrical": { "vih_v": 2.0, "vil_v": 0.8, "voh_v": 4.0, "vol_v": 0.5 },
+  "notes": [
+    "TXD 内部上拉，RXD 推挽输出；总线侧需要 120 Ω 终端。",
+    "S 脚接地为高速模式，接高为静默模式；不要悬空。"
+  ]
+}

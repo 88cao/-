@@ -1,0 +1,49 @@
+{
+  "id": "tps54560",
+  "mpn": "TPS54560",
+  "aliases": [
+    "TPS54560DDAR",
+    "TPS54560DDA",
+    "TPS54560"
+  ],
+  "manufacturer": "TI",
+  "category": "buck",
+  "package": "SOIC-8 PowerPAD",
+  "confidence": "reference",
+  "source": [
+    {
+      "doc": "TPS54560 5-A 60-V Step-Down Converter Datasheet",
+      "locator": "Absolute Maximum Ratings; Electrical Characteristics",
+      "quote": "Input voltage 60 V; output current 5 A; reference voltage 0.8 V"
+    }
+  ],
+  "abs_max": {
+    "vin": 65,
+    "vout": 65,
+    "tj": 150
+  },
+  "recommended": {
+    "vin_min": 4.5,
+    "vin_max": 60,
+    "vout": 5,
+    "iout_max": 5,
+    "vref": 0.8,
+    "vref_tol": 0.01,
+    "iq_a": 0.001,
+    "cout_min_uf": 47
+  },
+  "thermal": {
+    "rth_ja_cw": 40,
+    "tj_max_c": 150
+  },
+  "electrical": {
+    "vref": 0.8,
+    "fb_bias_a": 1e-7,
+    "fsw_hz": 400000
+  },
+  "derating": {
+    "vin_ratio": 0.8,
+    "iout_ratio": 0.8,
+    "tj_margin_c": 15
+  }
+}

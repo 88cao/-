@@ -1,0 +1,29 @@
+{
+  "id": "pc817",
+  "mpn": "PC817",
+  "aliases": ["PC817", "PC817X", "PC817C", "PC817B", "EL817", "TLP521"],
+  "manufacturer": "Sharp / generic",
+  "category": "optocoupler",
+  "package": "DIP-4",
+  "confidence": "reference",
+  "source": [
+    {
+      "doc": "PC817 Photocoupler Datasheet",
+      "rev": "generic",
+      "locator": "Absolute Maximum Ratings; Electro-optical Characteristics; CTR degradation",
+      "quote": "Collector-emitter voltage 35 V; Forward current 50 mA; CTR 50–600%; recommended IF 5 mA"
+    }
+  ],
+  "abs_max": { "vceo": 35, "if": 0.05, "vr": 6, "tj": 100 },
+  "electrical": {
+    "vf_v": 1.2,
+    "ctr_min": 0.5,
+    "ctr_typ": 1.0,
+    "ctr_degradation_per_year": 0.02,
+    "vce_sat_v": 0.2
+  },
+  "notes": [
+    "CTR 随 LED 老化下降；工业产品按 10 年 EOL 计算，不要按 BOL 的 CTR 设计。",
+    "IF 建议 ≤ 10 mA 以控制 LED 老化；高于 20 mA 时寿命明显缩短。"
+  ]
+}

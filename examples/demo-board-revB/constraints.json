@@ -1,0 +1,50 @@
+{
+  "project": "demo-industrial-io",
+  "revision": "A",
+  "ambient": { "max_c": 70, "min_c": -20 },
+  "lifetime": { "years": 10, "hours": 87600 },
+  "environment": {
+    "pollution_degree": 2,
+    "coating": "none",
+    "altitude_m": 2000
+  },
+  "board": { "copper_oz": 1, "thickness_mm": 1.6, "layers": 2 },
+  "rails": [
+    { "net": "VIN", "nominal": 24, "min": 18, "max": 30, "max_current": 2 },
+    { "net": "VIN_F", "nominal": 24, "min": 18, "max": 30, "max_current": 2 },
+    { "net": "24V_IN", "nominal": 24, "min": 18, "max": 30 },
+    { "net": "5V", "nominal": 5, "min": 4.75, "max": 5.25, "max_current": 1.0 },
+    { "net": "3V3", "nominal": 3.3, "min": 3.2, "max": 3.4, "max_current": 0.4 }
+  ],
+  "loads": [
+    { "rail": "5V", "current": 0.5, "note": "U2 LDO + U3 CAN + 上拉" },
+    { "rail": "3V3", "current": 0.4, "note": "I2C 传感器 + 光耦上拉" },
+    { "rail": "VIN_F", "current": 0.6, "note": "经 U1 转 5V，含 LDO 静态电流" }
+  ],
+  "interfaces": [
+    {
+      "type": "i2c",
+      "nets": { "scl": "SCL", "sda": "SDA" },
+      "vdd": "3V3",
+      "speed_hz": 400000,
+      "bus_cap_pf": 200,
+      "pullups": ["R4", "R5"],
+      "vol_v": 0.4,
+      "iol_a": 0.003
+    },
+    {
+      "type": "can",
+      "nets": { "h": "CANH", "l": "CANL" },
+      "bitrate": 500000,
+      "terminations": 1,
+      "stub_m": 0.2
+    }
+  ],
+  "required_capacitance": [
+    { "net": "3V3", "min_uf": 10, "note": "U2 可调 LDO 稳定所需最小输出电容" }
+  ],
+  "requirements": {
+    "fuse": true,
+    "isolation": { "required": false }
+  }
+}

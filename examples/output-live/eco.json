@@ -1,0 +1,123 @@
+{
+  "createdAt": "2026-12-04 10:52:40",
+  "actions": [
+    {
+      "kind": "set_value",
+      "ref": "R4",
+      "value": "1.3k",
+      "reason": "取几何中心附近的标准值",
+      "auto": true,
+      "finding": "ANA-004:R4",
+      "title": "R4 I2C 上拉 10 kΩ 超出 400 kHz 窗口"
+    },
+    {
+      "kind": "set_value",
+      "ref": "R5",
+      "value": "1.3k",
+      "reason": "取几何中心附近的标准值",
+      "auto": true,
+      "finding": "ANA-004:R5",
+      "title": "R5 I2C 上拉 10 kΩ 超出 400 kHz 窗口"
+    }
+  ],
+  "manual": [
+    {
+      "kind": "manual",
+      "action": "改用耐压 ≥ 38 V 的器件，或把 VIN_F 限制到 ≤ 14.4 V",
+      "auto": false,
+      "finding": "DER-001:U1",
+      "title": "U1 输入电压 超过绝对最大额定值"
+    },
+    {
+      "kind": "manual",
+      "action": "改用 ≥ 38 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R",
+      "auto": false,
+      "finding": "DER-003:C1",
+      "title": "C1 电容耐压超限"
+    },
+    {
+      "kind": "manual",
+      "action": "加 10k 上拉到 VDD，并按手册加 100nF 到地；必要时用复位芯片",
+      "auto": false,
+      "finding": "ANA-005:C6,J5",
+      "title": "NRST 复位网络没有上拉/驱动"
+    },
+    {
+      "kind": "manual",
+      "action": "提高耐压/加大容量降低纹波；远离热源；改用固态电容或更高温度等级",
+      "auto": false,
+      "finding": "DER-004:C4",
+      "title": "C4 电解电容寿命 21259 h < 目标 87600 h"
+    },
+    {
+      "kind": "manual",
+      "action": "选更低钳位 TVS，或加两级保护/串联电阻",
+      "auto": false,
+      "finding": "PWR-003:D1,U1",
+      "title": "D1 钳位 48.4 V 高于 U1 绝对最大 18 V"
+    },
+    {
+      "kind": "manual",
+      "action": "加大铜皮/过孔阵列、降低 Vin 或改开关电源；必要时加散热片",
+      "auto": false,
+      "finding": "THM-001:U1",
+      "title": "U1 结温 225°C，距 Tjmax 仅 -100°C"
+    },
+    {
+      "kind": "manual",
+      "action": "把负载降到 ≤ 0.03 A 可满足 15°C 余量",
+      "auto": false,
+      "finding": "THM-001:U1",
+      "title": "U1 结温 225°C，距 Tjmax 仅 -100°C"
+    },
+    {
+      "kind": "manual",
+      "action": "把输入电流提高到 ≥ 0.6 mA（当前 0.4 mA），或减小输出上拉",
+      "auto": false,
+      "finding": "AGE-001:U4,R6,R7",
+      "title": "U4 光耦 10 年后低电平 1.94 V（需 ≤ 1.02 V）"
+    },
+    {
+      "kind": "manual",
+      "action": "改用 0.1% 电阻、降低分压电阻阻值（提高分压电流）或选更高精度基准",
+      "auto": false,
+      "finding": "ANA-001:U2,R1,R2",
+      "title": "U2 输出电压最坏情况 3.162~4.383 V（±16.4%）"
+    },
+    {
+      "kind": "manual",
+      "action": "把 Rbot 降到使分压电流 ≥ 10×Ifb（注意静态功耗）",
+      "auto": false,
+      "finding": "ANA-001:R1,R2",
+      "title": "U2 分压电流 201.6 µA 不足 FB 偏置的 10 倍"
+    },
+    {
+      "kind": "manual",
+      "action": "按两端各 120Ω 配置；分裂终端用 2×60Ω + 4.7nF 到地",
+      "auto": false,
+      "finding": "DIG-003:R3",
+      "title": "CAN 终端等效 60Ω，偏离 120Ω"
+    },
+    {
+      "kind": "manual",
+      "action": "把 100nF 移到电源脚 2~5mm 内，地端单独过孔",
+      "auto": false,
+      "finding": "PCB-004:C2,U1",
+      "title": "C2 距 U1 电源脚 11.7 mm，偏远"
+    },
+    {
+      "kind": "manual",
+      "action": "把负载降到 ≤ 0.34 A 可满足 15°C 余量",
+      "auto": false,
+      "finding": "THM-001:U2",
+      "title": "U2 结温 118°C，距 Tjmax 仅 7°C"
+    },
+    {
+      "kind": "manual",
+      "action": "缩短支线/改菊花链，必要时降速",
+      "auto": false,
+      "finding": "DIG-003:design",
+      "title": "CAN 支线 0.2 m 超过 500 kbps 建议 0.15 m"
+    }
+  ]
+}

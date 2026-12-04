@@ -1,0 +1,1069 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+J1
+FOOTPRINT
+HDR2
+PARTTYPE
+J1_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+J1_SYM
+PCB Layer
+Default
+Name
+24V IN
+Designator
+J1
+Symbol
+J1_SYM
+Unique ID
+gge1
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+F1
+FOOTPRINT
+FUSE1206
+PARTTYPE
+F1_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+F1_SYM
+PCB Layer
+Default
+Name
+2A
+Designator
+F1
+Symbol
+F1_SYM
+Unique ID
+gge2
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+SMA
+PARTTYPE
+D1_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+D1_SYM
+PCB Layer
+Default
+Name
+SMAJ30A
+Designator
+D1
+Symbol
+D1_SYM
+Unique ID
+gge3
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+CAP
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C1
+Device
+CAP
+PCB Layer
+Default
+Symbol
+CAP
+Unique ID
+gge4
+Relevance
+[]
+Name
+10uF/16V/X5R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+CAP-RAD
+PARTTYPE
+CAP
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C4
+Device
+CAP
+PCB Layer
+Default
+Symbol
+CAP
+Unique ID
+gge5
+Relevance
+[]
+Name
+100uF/25V
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U1
+FOOTPRINT
+SOT223
+PARTTYPE
+U1_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+U1_SYM
+PCB Layer
+Default
+Name
+AMS1117-5.0
+Designator
+U1
+Symbol
+U1_SYM
+Unique ID
+gge6
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+CAP
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C2
+Device
+CAP
+PCB Layer
+Default
+Symbol
+CAP
+Unique ID
+gge7
+Relevance
+[]
+Name
+10uF/10V/X5R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603
+PARTTYPE
+CAP
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C5
+Device
+CAP
+PCB Layer
+Default
+Symbol
+CAP
+Unique ID
+gge8
+Relevance
+[]
+Name
+100nF/50V/X7R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U2
+FOOTPRINT
+SOT223
+PARTTYPE
+U2_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+U2_SYM
+PCB Layer
+Default
+Name
+AMS1117-ADJ
+Designator
+U2
+Symbol
+U2_SYM
+Unique ID
+gge9
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+RES
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R1
+Device
+RES
+PCB Layer
+Default
+Symbol
+RES
+Unique ID
+gge10
+Relevance
+[]
+Name
+10k 1%
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0603
+PARTTYPE
+RES
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R2
+Device
+RES
+PCB Layer
+Default
+Symbol
+RES
+Unique ID
+gge11
+Relevance
+[]
+Name
+6.2k 1%
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+CAP
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C3
+Device
+CAP
+PCB Layer
+Default
+Symbol
+CAP
+Unique ID
+gge12
+Relevance
+[]
+Name
+22uF/6.3V/X5R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U3
+FOOTPRINT
+SOP8
+PARTTYPE
+U3_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+U3_SYM
+PCB Layer
+Default
+Name
+TJA1050
+Designator
+U3
+Symbol
+U3_SYM
+Unique ID
+gge13
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0603
+PARTTYPE
+RES
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R3
+Device
+RES
+PCB Layer
+Default
+Symbol
+RES
+Unique ID
+gge14
+Relevance
+[]
+Name
+60 1%
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+J2
+FOOTPRINT
+HDR3
+PARTTYPE
+J2_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+J2_SYM
+PCB Layer
+Default
+Name
+CAN
+Designator
+J2
+Symbol
+J2_SYM
+Unique ID
+gge15
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+J3
+FOOTPRINT
+HDR4
+PARTTYPE
+J3_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+J3_SYM
+PCB Layer
+Default
+Name
+I2C
+Designator
+J3
+Symbol
+J3_SYM
+Unique ID
+gge16
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+R0603
+PARTTYPE
+R4_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R4_SYM
+PCB Layer
+Default
+Name
+10k 1%
+Designator
+R4
+Symbol
+R4_SYM
+Unique ID
+gge17
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0603
+PARTTYPE
+R5_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R5_SYM
+PCB Layer
+Default
+Name
+10k 1%
+Designator
+R5
+Symbol
+R5_SYM
+Unique ID
+gge18
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+J4
+FOOTPRINT
+HDR2B
+PARTTYPE
+J4_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+J4_SYM
+PCB Layer
+Default
+Name
+DI
+Designator
+J4
+Symbol
+J4_SYM
+Unique ID
+gge19
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0603
+PARTTYPE
+RES
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R6
+Device
+RES
+PCB Layer
+Default
+Symbol
+RES
+Unique ID
+gge20
+Relevance
+[]
+Name
+47k 1%
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+U4
+FOOTPRINT
+DIP4
+PARTTYPE
+U4_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+U4_SYM
+PCB Layer
+Default
+Name
+PC817
+Designator
+U4
+Symbol
+U4_SYM
+Unique ID
+gge21
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+R0603
+PARTTYPE
+RES
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R7
+Device
+RES
+PCB Layer
+Default
+Symbol
+RES
+Unique ID
+gge22
+Relevance
+[]
+Name
+10k 1%
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0603
+PARTTYPE
+CAP
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C6
+Device
+CAP
+PCB Layer
+Default
+Symbol
+CAP
+Unique ID
+gge23
+Relevance
+[]
+Name
+100nF/50V/X7R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+J5
+FOOTPRINT
+HDR2R
+PARTTYPE
+J5_SYM
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+J5_SYM
+PCB Layer
+Default
+Name
+SWD
+Designator
+J5
+Symbol
+J5_SYM
+Unique ID
+gge24
+Relevance
+[]
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+(
+VIN 
+J1-1 J1_SYM-VIN Passive 
+F1-1 F1_SYM-IN Passive 
+)
+(
+GND 
+J1-2 J1_SYM-GND Passive 
+D1-2 D1_SYM-A Passive 
+C1-2 CAP-2 Input   
+C4-2 CAP-2 Input   
+U1-1 U1_SYM-GND Passive 
+C2-2 CAP-2 Input   
+C5-2 CAP-2 Input   
+R2-2 RES-2 Input   
+C3-2 CAP-2 Input   
+U3-2 U3_SYM-GND Passive 
+U3-8 U3_SYM-S Passive 
+J2-3 J2_SYM-GND Passive 
+J3-4 J3_SYM-GND Passive 
+J4-2 J4_SYM-GND Passive 
+U4-2 U4_SYM-K Passive 
+U4-3 U4_SYM-E Passive 
+C6-2 CAP-2 Input   
+J5-2 J5_SYM-GND Passive 
+)
+(
+VIN_F 
+F1-2 F1_SYM-OUT Passive 
+D1-1 D1_SYM-K Passive 
+C1-1 CAP-1 Input   
+C4-1 CAP-1 Input   
+U1-3 U1_SYM-VIN Passive 
+)
+(
+5V 
+U1-2 U1_SYM-VOUT Passive 
+C2-1 CAP-1 Input   
+C5-1 CAP-1 Input   
+U2-3 U2_SYM-VIN Passive 
+U3-3 U3_SYM-VCC Passive 
+)
+(
+ADJ 
+U2-1 U2_SYM-ADJ Passive 
+R1-2 RES-2 Input   
+R2-1 RES-1 Input   
+)
+(
+3V3 
+U2-2 U2_SYM-VOUT Passive 
+R1-1 RES-1 Input   
+C3-1 CAP-1 Input   
+J3-1 J3_SYM-3V3 Passive 
+R4-1 R4_SYM-P1 Passive 
+R5-1 R5_SYM-P1 Passive 
+R7-1 RES-1 Input   
+)
+(
+TXD 
+U3-1 U3_SYM-TXD Passive 
+)
+(
+CANH 
+U3-7 U3_SYM-CANH Passive 
+R3-1 RES-1 Input   
+J2-1 J2_SYM-CANH Passive 
+)
+(
+RXD 
+U3-4 U3_SYM-RXD Passive 
+)
+(
+CANL 
+U3-6 U3_SYM-CANL Passive 
+R3-2 RES-2 Input   
+J2-2 J2_SYM-CANL Passive 
+)
+(
+SCL 
+J3-2 J3_SYM-SCL Passive 
+R4-2 R4_SYM-P2 Passive 
+)
+(
+SDA 
+J3-3 J3_SYM-SDA Passive 
+R5-2 R5_SYM-P2 Passive 
+)
+(
+24V_IN 
+J4-1 J4_SYM-24V Passive 
+R6-1 RES-1 Input   
+)
+(
+LED_IN 
+R6-2 RES-2 Input   
+U4-1 U4_SYM-A Passive 
+)
+(
+INT 
+U4-4 U4_SYM-C Passive 
+R7-2 RES-2 Input   
+)
+(
+NRST 
+C6-1 CAP-1 Input   
+J5-1 J5_SYM-NRST Passive 
+)

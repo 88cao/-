@@ -1,0 +1,21 @@
+No.	Quantity	Comment	Designator	Footprint	Value	Manufacturer Part	Manufacturer	Supplier Part	Supplier
+1	1	10uF/16V/X5R	C1	C0603					
+2	1	10uF/10V/X5R	C2	C0603					
+3	1	22uF/6.3V/X5R	C3	C0603					
+4	1	100uF/25V	C4	CAP-RAD					
+5	2	100nF/50V/X7R	C5,C6	C0603					
+6	1	SMAJ30A	D1	SMA					
+7	1	2A	F1	FUSE1206					
+8	1	24V IN	J1	HDR2					
+9	1	CAN	J2	HDR3					
+10	1	I2C	J3	HDR4					
+11	1	DI	J4	HDR2B					
+12	1	SWD	J5	HDR2R					
+13	4	10k 1%	R1,R4,R5,R7	R0603					
+14	1	6.2k 1%	R2	R0603					
+15	1	60 1%	R3	R0603					
+16	1	47k 1%	R6	R0603					
+17	1	AMS1117-5.0	U1	SOT223					
+18	1	AMS1117-ADJ	U2	SOT223					
+19	1	TJA1050	U3	SOP8					
+20	1	PC817	U4	DIP4					

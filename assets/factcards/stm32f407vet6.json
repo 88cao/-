@@ -1,0 +1,19 @@
+{
+  "id": "stm32f407vet6",
+  "mpn": "STM32F407VET6",
+  "aliases": ["STM32F407VET6", "STM32F407"],
+  "manufacturer": "ST",
+  "category": "mcu",
+  "package": "LQFP100",
+  "confidence": "reference",
+  "source": [{
+    "doc": "STM32F407xx Datasheet",
+    "locator": "Absolute Maximum Ratings; Recommended Operating Conditions",
+    "quote": "VDD 1.8–3.6 V; VDD absolute maximum 4.0 V; 5 V-tolerant I/O"
+  }],
+  "abs_max": { "vdd": 4.0, "vin_pin": 5.5, "tj": 150 },
+  "recommended": { "vdd_min": 1.8, "vdd_max": 3.6, "reset_pulse_ns": 20 },
+  "thermal": { "rth_ja_cw": 45, "tj_max_c": 150 },
+  "electrical": { "vih_v": 2.31, "vil_v": 0.99, "internal_pullup": true },
+  "notes": ["NRST 内部有弱上拉，但工业产品建议外部 10k + 100nF。"]
+}

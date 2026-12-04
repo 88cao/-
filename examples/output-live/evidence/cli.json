@@ -1,0 +1,50 @@
+[
+  {
+    "step": "open",
+    "error": null,
+    "ok": true,
+    "durationMs": 429
+  },
+  {
+    "step": "warm-up",
+    "error": null,
+    "ok": true,
+    "durationMs": 4
+  },
+  {
+    "step": "netlist",
+    "error": null,
+    "ok": true,
+    "durationMs": 622
+  },
+  {
+    "step": "bom",
+    "error": null,
+    "ok": true,
+    "durationMs": 156
+  },
+  {
+    "step": "pcb",
+    "error": null,
+    "ok": true,
+    "durationMs": 3236
+  },
+  {
+    "step": "components",
+    "error": null,
+    "ok": true,
+    "durationMs": 333
+  },
+  {
+    "step": "drc",
+    "error": null,
+    "ok": true,
+    "durationMs": 1025
+  },
+  {
+    "step": "session-close",
+    "error": null,
+    "ok": true,
+    "durationMs": 2
+  }
+]

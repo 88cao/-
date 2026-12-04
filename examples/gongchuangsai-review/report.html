@@ -1,0 +1,1182 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>硬件安全裕量审查 · 工创赛</title>
+<style>
+:root{--ink:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#f8fafc;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font:15px/1.65 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+h1{font-size:30px;margin:0 0 6px}h2{font-size:20px;margin:40px 0 14px;padding-top:18px;border-top:1px solid var(--line)}
+h3{font-size:16px;margin:0}
+.meta{color:var(--muted);font-size:13px}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin:22px 0}
+.score{display:flex;align-items:baseline;gap:10px}.score b{font-size:46px;line-height:1}.score span{color:var(--muted)}
+.verdict{font-size:18px;font-weight:600;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.kpi{background:#f9fafb;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kpi span{display:block;color:var(--muted);font-size:12px}.kpi b{font-size:18px}
+.bars{margin:18px 0 0}.bar{display:grid;grid-template-columns:70px 1fr 34px;align-items:center;gap:10px;margin:6px 0;font-size:12px;color:var(--muted)}
+.bar b{display:block;height:9px;border-radius:9px;min-width:0}.bar em{font-style:normal;text-align:right}
+.finding{background:var(--card);border:1px solid var(--line);border-left:5px solid #94a3b8;border-radius:10px;padding:16px 18px;margin:12px 0}
+.finding.sev-veto{border-left-color:#7f1d1d}.finding.sev-critical{border-left-color:#b91c1c}
+.finding.sev-major{border-left-color:#c2410c}.finding.sev-minor{border-left-color:#a16207}
+.finding.sev-needs_data{border-left-color:#475569}
+.finding header{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.badge{font-size:12px;padding:2px 8px;border-radius:99px;background:#f1f5f9;color:#334155}
+.rule{font:12px ui-monospace,monospace;color:var(--muted)}.finding h3{flex-basis:100%}
+dl{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;margin:12px 0 0}dt{color:var(--muted);font-size:13px}dd{margin:0}
+code{font:12px ui-monospace,monospace;background:#f1f5f9;padding:1px 5px;border-radius:4px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);font-size:14px}th{background:#f9fafb;color:var(--muted);font-weight:600}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:600}
+footer{margin-top:40px;color:var(--muted);font-size:12px}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}dl{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>硬件安全裕量审查报告</h1>
+<div class="meta">工创赛 · 全阶段 · 2026-12-04 15:13:45 · 技能 v0.9.0 · 离线模式</div>
+
+<section class="hero">
+  <div class="score"><b>0</b><span>/ 100</span></div>
+  <div class="verdict">推翻重来：风险不可接受</div>
+  <div class="meta">重大 4 · 需整改 18 · 建议 24 · 待确认 33 · 离线读取 .eprj3</div>
+  <div class="grid">
+    <div class="kpi"><span>器件 / 网络</span><b>114 / 92</b></div>
+    <div class="kpi"><span>板尺寸 / 层数</span><b>60.0 × 50.0 mm / 2L</b></div>
+    <div class="kpi"><span>规则执行 / 跳过</span><b>58 / 5</b></div>
+    <div class="kpi"><span>规则跳过 / 待确认</span><b>5 / 33</b></div>
+  </div>
+  <div class="bars"><div class="bar"><span>禁止投产</span><b style="background:#7f1d1d;width:0%"></b><em>0</em></div><div class="bar"><span>重大风险</span><b style="background:#b91c1c;width:48%"></b><em>4</em></div><div class="bar"><span>需整改</span><b style="background:#c2410c;width:100%"></b><em>18</em></div><div class="bar"><span>建议优化</span><b style="background:#a16207;width:100%"></b><em>24</em></div><div class="bar"><span>资料不足</span><b style="background:#475569;width:100%"></b><em>33</em></div></div>
+</section>
+
+<h2>逐项发现</h2>
+
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">BOM-001</span><h3>R32 原理图写 50k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R32；网络 FB / +5V</dd>
+      <dt>实测/计算</dt><dd>Value=50k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 50 kΩ / 3.3 kΩ = 15.15</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF3301T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 50 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">BOM-001</span><h3>C65 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C65；网络 GND / +5V</dd>
+      <dt>实测/计算</dt><dd>Value=47uF；Device=CL10C101JB8NNNC（容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 47 µF / 100 pF = 470000.00</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 CL10C101JB8NNNC · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 100 pF，要么把 Device 换成 47 µF 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">BOM-001</span><h3>C66 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C66；网络 GND / +5V</dd>
+      <dt>实测/计算</dt><dd>Value=47uF；Device=CL10C101JB8NNNC（容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 47 µF / 100 pF = 470000.00</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 CL10C101JB8NNNC · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 100 pF，要么把 Device 换成 47 µF 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-critical">
+    <header><span class="badge">重大风险</span><span class="rule">BOM-001</span><h3>C67 原理图写 47uF，实际 MPN CL10C101JB8NNNC 是 100 pF</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C67；网络 GND / +5V</dd>
+      <dt>实测/计算</dt><dd>Value=47uF；Device=CL10C101JB8NNNC（容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 47 µF / 100 pF = 470000.00</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 CL10C101JB8NNNC · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 100 pF，要么把 Device 换成 47 µF 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">ANA-001</span><h3>U13 输出电压最坏情况 1.568~1.633 V（±2.0%）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] U13, R32, R31；网络 +5V / FB</dd>
+      <dt>实测/计算</dt><dd>1.600 V 标称，最坏 1.568~1.633 V</dd>
+      <dt>限值</dt><dd>系统要求 4.75~5.25 V</dd>
+      <dt>计算</dt><dd><code>Vout = Vref(1+Rtop/Rbot) + Ifb·Rtop；取 Vref±1.0%、R±1.0%、Ifb=0~0.2µA 的极值组合</code></dd>
+      <dt>老法师判断</dt><dd>分压电阻用 1% 不代表输出 1%：Vref 精度、FB 偏置电流、电阻温漂会叠加，最坏情况要按极值组合算。</dd>
+      <dt>现场后果</dt><dd>批量输出偏高/偏低，ADC 基准漂移、通信电平余量不足；极端批次无法通过测试。</dd>
+      <dt>依据</dt><dd>TPS54560 5-A 60-V Step-Down Converter Datasheet · Absolute Maximum Ratings; Electrical Characteristics<br>TPS54560 5-A 60-V Step-Down Converter Datasheet · Absolute Maximum Ratings; Electrical Characteristics</dd>
+      <dt>修法</dt><dd>改用 0.1% 电阻、降低分压电阻阻值（提高分压电流）或选更高精度基准</dd>
+      <dt>验证</dt><dd>用极值法/蒙特卡洛复核；批量抽测输出分布。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">ANA-004</span><h3>SCL 没有上拉到 3V3 的电阻</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 SCL / 3V3</dd>
+      <dt>实测/计算</dt><dd>未识别到上拉电阻</dd>
+      <dt>限值</dt><dd>需要 933 Ω ~ 2.36 kΩ 的上拉</dd>
+      <dt>计算</dt><dd><code>I²C 开漏总线必须 external pull-up</code></dd>
+      <dt>老法师判断</dt><dd>I2C 不是“接上就能通”：没有上拉，开漏永远拉不高；上拉太大，上升沿过慢，400k 下直接误码。</dd>
+      <dt>现场后果</dt><dd>总线锁死、ACK 丢失、低温/长线时随机不通。</dd>
+      <dt>依据</dt><dd>I2C-bus specification (NXP UM10204) · 7.1 Pull-up resistor sizing</dd>
+      <dt>修法</dt><dd>在 SCL 与 3V3 之间加上拉电阻（先按 2.36 kΩ 取值）</dd>
+      <dt>验证</dt><dd>示波器看 SCL/SDA 上升时间与电平；最坏 Cb 下留 30% 余量。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">ANA-004</span><h3>SDA 没有上拉到 3V3 的电阻</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 SDA / 3V3</dd>
+      <dt>实测/计算</dt><dd>未识别到上拉电阻</dd>
+      <dt>限值</dt><dd>需要 933 Ω ~ 2.36 kΩ 的上拉</dd>
+      <dt>计算</dt><dd><code>I²C 开漏总线必须 external pull-up</code></dd>
+      <dt>老法师判断</dt><dd>I2C 不是“接上就能通”：没有上拉，开漏永远拉不高；上拉太大，上升沿过慢，400k 下直接误码。</dd>
+      <dt>现场后果</dt><dd>总线锁死、ACK 丢失、低温/长线时随机不通。</dd>
+      <dt>依据</dt><dd>I2C-bus specification (NXP UM10204) · 7.1 Pull-up resistor sizing</dd>
+      <dt>修法</dt><dd>在 SDA 与 3V3 之间加上拉电阻（先按 2.36 kΩ 取值）</dd>
+      <dt>验证</dt><dd>示波器看 SCL/SDA 上升时间与电平；最坏 Cb 下留 30% 余量。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R27 原理图写 250k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R27；网络 GND / N$3961_2</dd>
+      <dt>实测/计算</dt><dd>Value=250k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 250 kΩ / 3.3 kΩ = 75.76</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF3301T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 250 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R28 原理图写 100k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R28；网络 GND / N$3961_1</dd>
+      <dt>实测/计算</dt><dd>Value=100k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 100 kΩ / 3.3 kΩ = 30.30</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF3301T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 100 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R29 原理图写 500k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R29；网络 N$3961_1 / +12V</dd>
+      <dt>实测/计算</dt><dd>Value=500k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 500 kΩ / 3.3 kΩ = 151.52</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF3301T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 500 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R31 原理图写 10k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R31；网络 GND / FB</dd>
+      <dt>实测/计算</dt><dd>Value=10k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 10 kΩ / 3.3 kΩ = 3.03</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF3301T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 10 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R33 原理图写 15k，实际 MPN 0603WAF3301T5E 是 3.3 kΩ</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R33；网络 N$3961_5 / N$3961_3</dd>
+      <dt>实测/计算</dt><dd>Value=15k；Device=0603WAF3301T5E（电阻类型:厚膜电阻;阻值:3.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 15 kΩ / 3.3 kΩ = 4.55</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF3301T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 3.3 kΩ，要么把 Device 换成 15 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R12 原理图写 1k，实际 MPN 0603WAF4700T5E 是 470 Ω</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R12；网络 N$3961_7 / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=1k；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 1 kΩ / 470 Ω = 2.13</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF4700T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 1 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>C57 原理图写 100nF，实际 MPN 0603F105M250NT 是 1 µF</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C57；网络 RESET / GND</dd>
+      <dt>实测/计算</dt><dd>Value=100nF；Device=0603F105M250NT（容值:1uF;精度:±20%;额定电压:25V;温度系数:Y5V;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 100 nF / 1 µF = 0.10</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603F105M250NT · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 1 µF，要么把 Device 换成 100 nF 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R38 原理图写 1kΩ，实际 MPN 0603WAF4700T5E 是 470 Ω</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R38；网络 N$3961_9 / RGB-B</dd>
+      <dt>实测/计算</dt><dd>Value=1kΩ；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 1 kΩ / 470 Ω = 2.13</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF4700T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 1 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R30 原理图写 1kΩ，实际 MPN 0603WAF4700T5E 是 470 Ω</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R30；网络 N$3961_10 / RGB-G</dd>
+      <dt>实测/计算</dt><dd>Value=1kΩ；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 1 kΩ / 470 Ω = 2.13</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF4700T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 1 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R39 原理图写 1kΩ，实际 MPN 0603WAF4700T5E 是 470 Ω</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R39；网络 N$3961_11 / RGB-R</dd>
+      <dt>实测/计算</dt><dd>Value=1kΩ；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 1 kΩ / 470 Ω = 2.13</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF4700T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 1 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">BOM-001</span><h3>R45 原理图写 10kΩ，实际 MPN 0603WAF4700T5E 是 470 Ω</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R45；网络 PB15 / GND</dd>
+      <dt>实测/计算</dt><dd>Value=10kΩ；Device=0603WAF4700T5E（电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;）</dd>
+      <dt>限值</dt><dd>BOM 采购的是 Device 对应 MPN，Value 只是注释；两者必须一致</dd>
+      <dt>计算</dt><dd><code>declared / actual = 10 kΩ / 470 Ω = 21.28</code></dd>
+      <dt>老法师判断</dt><dd>改 Value 不改 Device，BOM 仍然买旧料；调试时“按原理图算”和“按实物焊”是两套参数，批量必炸。</dd>
+      <dt>现场后果</dt><dd>分压比/滤波/去耦全错；轻则功能异常，重则过压/过流。</dd>
+      <dt>依据</dt><dd>器件库 0603WAF4700T5E · device description</dd>
+      <dt>修法</dt><dd>确认实际要用的料：要么把 Value 改成 470 Ω，要么把 Device 换成 10 kΩ 对应的 MPN，并同步 BOM</dd>
+      <dt>验证</dt><dd>导出 BOM，逐行核对 Designator / Value / Manufacturer Part 三列；再按实物复算关键参数。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">PCB-101</span><h3>+5V / PC9 并行间距 20.8 mil &lt; 3W（70.9 mil）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 +5V / PC9 @ (1835, -1105)</dd>
+      <dt>实测/计算</dt><dd>层 2，重叠 3.3 mm，线宽 23.6 mil</dd>
+      <dt>限值</dt><dd>一般网络建议 3W：中心距 ≥ 70.9 mil</dd>
+      <dt>计算</dt><dd><code>间距比 = 中心距 / 线宽 = 20.8 / 23.6 = 0.88W</code></dd>
+      <dt>老法师判断</dt><dd>3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。</dd>
+      <dt>现场后果</dt><dd>串扰、时钟抖动、模拟小信号被数字噪声污染。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则（3W/10W） · 走线间距</dd>
+      <dt>修法</dt><dd>拉开到 ≥ 71 mil，或缩短并行长度/加地线隔离</dd>
+      <dt>验证</dt><dd>SI 仿真或近场探头；关键网络实测眼图/抖动。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">PWR-002</span><h3>+12V 缺少输入保险丝</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 +12V</dd>
+      <dt>实测/计算</dt><dd>输入轨最大 1.5 A</dd>
+      <dt>限值</dt><dd>要求输入保护（constraints.requirements.fuse=true）</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>保险丝是最后一道防线：选大了不起作用，选小了正常启动就断。</dd>
+      <dt>现场后果</dt><dd>后级短路时烧板/起火，无法通过安规。</dd>
+      <dt>依据</dt><dd>项目约束 · requirements.fuse</dd>
+      <dt>修法</dt><dd>加自恢复/一次性保险丝，额定 ≥ 2.3 A</dd>
+      <dt>验证</dt><dd>按启动浪涌与稳态电流选型，做短路测试。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">PWR-002</span><h3>+12V 缺少输入保险丝</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] 网络 +12V</dd>
+      <dt>实测/计算</dt><dd>输入轨最大 1.5 A</dd>
+      <dt>限值</dt><dd>要求输入保护（constraints.requirements.fuse=true）</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>保险丝是最后一道防线：选大了不起作用，选小了正常启动就断。</dd>
+      <dt>现场后果</dt><dd>后级短路时烧板/起火，无法通过安规。</dd>
+      <dt>依据</dt><dd>项目约束 · requirements.fuse</dd>
+      <dt>修法</dt><dd>加自恢复/一次性保险丝，额定 ≥ 2.3 A</dd>
+      <dt>验证</dt><dd>按启动浪涌与稳态电流选型，做短路测试。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-major">
+    <header><span class="badge">需整改</span><span class="rule">PWR-004</span><h3>U13 输出电容 10 µF &lt; 需求 47 µF（+5V）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] U13, C65, C66, C67, C29, C80；网络 +5V</dd>
+      <dt>实测/计算</dt><dd>5 只电容，按实际器件值合计 10 µF；另有 1 只未标值</dd>
+      <dt>限值</dt><dd>手册建议 ≥ 47 µF</dd>
+      <dt>计算</dt><dd><code>C_out = Σ C_actual(+5V) = 10 µF</code></dd>
+      <dt>老法师判断</dt><dd>输出电容是环路的一部分；Value 写 47µF、实物是 100pF，环路和纹波会一起崩。</dd>
+      <dt>现场后果</dt><dd>输出纹波大、负载跳变跌落、环路振荡；严重时上电过冲。</dd>
+      <dt>依据</dt><dd>TPS54560 5-A 60-V Step-Down Converter Datasheet · Absolute Maximum Ratings; Electrical Characteristics</dd>
+      <dt>修法</dt><dd>按实际器件值补足到 ≥ 47 µF（注意 DC-bias 与 ESR）</dd>
+      <dt>验证</dt><dd>满载/半载/跳变测纹波与环路；按实际偏压曲线复核有效容值。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">DER-003</span><h3>C59 电容耐压降额不足</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C59；网络 GND / +12V</dd>
+      <dt>实测/计算</dt><dd>最坏 13.20 V / 额定 16 V</dd>
+      <dt>限值</dt><dd>陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）</dd>
+      <dt>计算</dt><dd><code>13.20 / 16 = 83%；DC-bias 后有效容值约 792 nF（−64%）</code></dd>
+      <dt>老法师判断</dt><dd>耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。</dd>
+      <dt>现场后果</dt><dd>有效容值不足，纹波超标、环路不稳、复位误动作。</dd>
+      <dt>依据</dt><dd>rated voltage / DC bias curve</dd>
+      <dt>修法</dt><dd>改用 ≥ 17 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R</dd>
+      <dt>验证</dt><dd>按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">DER-003</span><h3>C60 电容耐压降额不足</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C60；网络 GND / +12V</dd>
+      <dt>实测/计算</dt><dd>最坏 13.20 V / 额定 16 V</dd>
+      <dt>限值</dt><dd>陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）</dd>
+      <dt>计算</dt><dd><code>13.20 / 16 = 83%；DC-bias 后有效容值约 792 nF（−64%）</code></dd>
+      <dt>老法师判断</dt><dd>耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。</dd>
+      <dt>现场后果</dt><dd>有效容值不足，纹波超标、环路不稳、复位误动作。</dd>
+      <dt>依据</dt><dd>rated voltage / DC bias curve</dd>
+      <dt>修法</dt><dd>改用 ≥ 17 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R</dd>
+      <dt>验证</dt><dd>按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">DER-003</span><h3>C61 电容耐压降额不足</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C61；网络 GND / +12V</dd>
+      <dt>实测/计算</dt><dd>最坏 13.20 V / 额定 16 V</dd>
+      <dt>限值</dt><dd>陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）</dd>
+      <dt>计算</dt><dd><code>13.20 / 16 = 83%；DC-bias 后有效容值约 792 nF（−64%）</code></dd>
+      <dt>老法师判断</dt><dd>耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。</dd>
+      <dt>现场后果</dt><dd>有效容值不足，纹波超标、环路不稳、复位误动作。</dd>
+      <dt>依据</dt><dd>rated voltage / DC bias curve</dd>
+      <dt>修法</dt><dd>改用 ≥ 17 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R</dd>
+      <dt>验证</dt><dd>按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">DER-003</span><h3>C62 电容耐压降额不足</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C62；网络 GND / +12V</dd>
+      <dt>实测/计算</dt><dd>最坏 13.20 V / 额定 16 V</dd>
+      <dt>限值</dt><dd>陶瓷电容建议 ≤ 80% 额定电压（C0G 可 100%，X5R/X7R 常用 50%）</dd>
+      <dt>计算</dt><dd><code>13.20 / 16 = 83%；DC-bias 后有效容值约 792 nF（−64%）</code></dd>
+      <dt>老法师判断</dt><dd>耐压不是“标称多少就能用多少”。陶瓷电容在直流偏压下容值会塌，电解电容在高温下寿命按 10°C 减半。</dd>
+      <dt>现场后果</dt><dd>有效容值不足，纹波超标、环路不稳、复位误动作。</dd>
+      <dt>依据</dt><dd>rated voltage / DC bias curve</dd>
+      <dt>修法</dt><dd>改用 ≥ 17 V 耐压、同一介质/封装的电容；高压网络优先 C0G/X7R</dd>
+      <dt>验证</dt><dd>按厂家 DC-bias 曲线复核有效容值； worst-case 纹波与环路实测。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">DIG-003</span><h3>CAN 支线 0.2 m 超过 500 kbps 建议 0.15 m</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 CAN_H / CAN_L</dd>
+      <dt>实测/计算</dt><dd>0.2 m</dd>
+      <dt>限值</dt><dd>≤ 0.15 m</dd>
+      <dt>计算</dt><dd><code>支线长度按比特率经验表</code></dd>
+      <dt>老法师判断</dt><dd>支线是 CAN 反射的来源；能短则短，节点多时用菊花链而不是星形。</dd>
+      <dt>现场后果</dt><dd>高速下误码、偶发总线关闭。</dd>
+      <dt>依据</dt><dd>CAN 布线经验 · stub length vs bitrate</dd>
+      <dt>修法</dt><dd>缩短支线/改菊花链，必要时降速</dd>
+      <dt>验证</dt><dd>示波器看差分眼图与振铃。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">DIG-003</span><h3>CAN 支线 0.2 m 超过 500 kbps 建议 0.15 m</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] 网络 CAN1_H / CAN1_L</dd>
+      <dt>实测/计算</dt><dd>0.2 m</dd>
+      <dt>限值</dt><dd>≤ 0.15 m</dd>
+      <dt>计算</dt><dd><code>支线长度按比特率经验表</code></dd>
+      <dt>老法师判断</dt><dd>支线是 CAN 反射的来源；能短则短，节点多时用菊花链而不是星形。</dd>
+      <dt>现场后果</dt><dd>高速下误码、偶发总线关闭。</dd>
+      <dt>依据</dt><dd>CAN 布线经验 · stub length vs bitrate</dd>
+      <dt>修法</dt><dd>缩短支线/改菊花链，必要时降速</dd>
+      <dt>验证</dt><dd>示波器看差分眼图与振铃。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-004</span><h3>C61 距 U13 电源脚 5.2 mm，偏远</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C61, U13；网络 +12V @ (506, -622)</dd>
+      <dt>实测/计算</dt><dd>5.2 mm（最近电容 C61）</dd>
+      <dt>限值</dt><dd>高频去耦 ≤ 5 mm；MCU 主去耦建议 ≤ 3 mm</dd>
+      <dt>计算</dt><dd><code>焊盘边缘距离（mm）</code></dd>
+      <dt>老法师判断</dt><dd>电容离得远，引线电感就把高频旁路变成“摆设”；10MHz 以上，1cm 的走线就是 10nH。</dd>
+      <dt>现场后果</dt><dd>高频噪声不过电容，EMC 辐射/抗扰度变差。</dd>
+      <dt>依据</dt><dd>去耦布局经验 / 器件手册 · bypass capacitor placement</dd>
+      <dt>修法</dt><dd>把 100nF 移到电源脚 2~5mm 内，地端单独过孔</dd>
+      <dt>验证</dt><dd>近场探头/频谱看电源噪声；回流路径用仿真或目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-101</span><h3>RGB-R / 3V3 并行间距 14.0 mil &lt; 3W（30.0 mil）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 RGB-R / 3V3 @ (911, -1579)</dd>
+      <dt>实测/计算</dt><dd>层 2，重叠 3.0 mm，线宽 10.0 mil</dd>
+      <dt>限值</dt><dd>一般网络建议 3W：中心距 ≥ 30.0 mil</dd>
+      <dt>计算</dt><dd><code>间距比 = 中心距 / 线宽 = 14.0 / 10.0 = 1.40W</code></dd>
+      <dt>老法师判断</dt><dd>3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。</dd>
+      <dt>现场后果</dt><dd>串扰、时钟抖动、模拟小信号被数字噪声污染。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则（3W/10W） · 走线间距</dd>
+      <dt>修法</dt><dd>拉开到 ≥ 30 mil，或缩短并行长度/加地线隔离</dd>
+      <dt>验证</dt><dd>SI 仿真或近场探头；关键网络实测眼图/抖动。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-101</span><h3>PD13 / PD12 并行间距 14.0 mil &lt; 3W（30.0 mil）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 PD13 / PD12 @ (1494, -1199)</dd>
+      <dt>实测/计算</dt><dd>层 1，重叠 2.7 mm，线宽 10.0 mil</dd>
+      <dt>限值</dt><dd>一般网络建议 3W：中心距 ≥ 30.0 mil</dd>
+      <dt>计算</dt><dd><code>间距比 = 中心距 / 线宽 = 14.0 / 10.0 = 1.40W</code></dd>
+      <dt>老法师判断</dt><dd>3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。</dd>
+      <dt>现场后果</dt><dd>串扰、时钟抖动、模拟小信号被数字噪声污染。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则（3W/10W） · 走线间距</dd>
+      <dt>修法</dt><dd>拉开到 ≥ 30 mil，或缩短并行长度/加地线隔离</dd>
+      <dt>验证</dt><dd>SI 仿真或近场探头；关键网络实测眼图/抖动。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-101</span><h3>UART6_TX / PD14 并行间距 14.1 mil &lt; 3W（30.0 mil）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 UART6_TX / PD14 @ (1545, -1195)</dd>
+      <dt>实测/计算</dt><dd>层 1，重叠 2.9 mm，线宽 10.0 mil</dd>
+      <dt>限值</dt><dd>一般网络建议 3W：中心距 ≥ 30.0 mil</dd>
+      <dt>计算</dt><dd><code>间距比 = 中心距 / 线宽 = 14.1 / 10.0 = 1.41W</code></dd>
+      <dt>老法师判断</dt><dd>3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。</dd>
+      <dt>现场后果</dt><dd>串扰、时钟抖动、模拟小信号被数字噪声污染。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则（3W/10W） · 走线间距</dd>
+      <dt>修法</dt><dd>拉开到 ≥ 30 mil，或缩短并行长度/加地线隔离</dd>
+      <dt>验证</dt><dd>SI 仿真或近场探头；关键网络实测眼图/抖动。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-101</span><h3>CAN1_RX / UART1_RX 并行间距 15.0 mil &lt; 10W（100.0 mil）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 CAN1_RX / UART1_RX @ (1632, -1025)</dd>
+      <dt>实测/计算</dt><dd>层 1，重叠 3.4 mm，线宽 10.0 mil</dd>
+      <dt>限值</dt><dd>敏感/高速网络建议 10W：中心距 ≥ 100.0 mil</dd>
+      <dt>计算</dt><dd><code>间距比 = 中心距 / 线宽 = 15.0 / 10.0 = 1.50W</code></dd>
+      <dt>老法师判断</dt><dd>3W 不是“数字好看”，是并行长度上的容性/感性耦合；重叠越长，越要拉开。</dd>
+      <dt>现场后果</dt><dd>串扰、时钟抖动、模拟小信号被数字噪声污染。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则（3W/10W） · 走线间距</dd>
+      <dt>修法</dt><dd>拉开到 ≥ 100 mil，或缩短并行长度/加地线隔离</dd>
+      <dt>验证</dt><dd>SI 仿真或近场探头；关键网络实测眼图/抖动。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-103</span><h3>3V3 走线夹角 45°（锐角）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 3V3 @ (720, -1310)</dd>
+      <dt>实测/计算</dt><dd>L1，两段夹角 45°</dd>
+      <dt>限值</dt><dd>建议 ≥135°（45° 折线）；避免锐角/直角</dd>
+      <dt>计算</dt><dd><code>夹角 = arccos(v1·v2/(|v1||v2|))</code></dd>
+      <dt>老法师判断</dt><dd>锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。</dd>
+      <dt>现场后果</dt><dd>阻抗不连续、EMI 辐射、蚀刻不良。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 走线角度</dd>
+      <dt>修法</dt><dd>改为 45°/圆弧，或缩短该折点</dd>
+      <dt>验证</dt><dd>目视/DRC；高速网络看 TDR 阻抗。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-103</span><h3>GND 走线夹角 45°（锐角）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 GND @ (1757, -1004)</dd>
+      <dt>实测/计算</dt><dd>L1，两段夹角 45°</dd>
+      <dt>限值</dt><dd>建议 ≥135°（45° 折线）；避免锐角/直角</dd>
+      <dt>计算</dt><dd><code>夹角 = arccos(v1·v2/(|v1||v2|))</code></dd>
+      <dt>老法师判断</dt><dd>锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。</dd>
+      <dt>现场后果</dt><dd>阻抗不连续、EMI 辐射、蚀刻不良。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 走线角度</dd>
+      <dt>修法</dt><dd>改为 45°/圆弧，或缩短该折点</dd>
+      <dt>验证</dt><dd>目视/DRC；高速网络看 TDR 阻抗。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-103</span><h3>3V3 走线夹角 45°（锐角）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 3V3 @ (780, -995)</dd>
+      <dt>实测/计算</dt><dd>L1，两段夹角 45°</dd>
+      <dt>限值</dt><dd>建议 ≥135°（45° 折线）；避免锐角/直角</dd>
+      <dt>计算</dt><dd><code>夹角 = arccos(v1·v2/(|v1||v2|))</code></dd>
+      <dt>老法师判断</dt><dd>锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。</dd>
+      <dt>现场后果</dt><dd>阻抗不连续、EMI 辐射、蚀刻不良。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 走线角度</dd>
+      <dt>修法</dt><dd>改为 45°/圆弧，或缩短该折点</dd>
+      <dt>验证</dt><dd>目视/DRC；高速网络看 TDR 阻抗。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-103</span><h3>$1N971 走线夹角 45°（锐角）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 $1N971 @ (1015, -500)</dd>
+      <dt>实测/计算</dt><dd>L1，两段夹角 45°</dd>
+      <dt>限值</dt><dd>建议 ≥135°（45° 折线）；避免锐角/直角</dd>
+      <dt>计算</dt><dd><code>夹角 = arccos(v1·v2/(|v1||v2|))</code></dd>
+      <dt>老法师判断</dt><dd>锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。</dd>
+      <dt>现场后果</dt><dd>阻抗不连续、EMI 辐射、蚀刻不良。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 走线角度</dd>
+      <dt>修法</dt><dd>改为 45°/圆弧，或缩短该折点</dd>
+      <dt>验证</dt><dd>目视/DRC；高速网络看 TDR 阻抗。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-103</span><h3>3V3 走线夹角 45°（锐角）</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 3V3 @ (894, -776)</dd>
+      <dt>实测/计算</dt><dd>L1，两段夹角 45°</dd>
+      <dt>限值</dt><dd>建议 ≥135°（45° 折线）；避免锐角/直角</dd>
+      <dt>计算</dt><dd><code>夹角 = arccos(v1·v2/(|v1||v2|))</code></dd>
+      <dt>老法师判断</dt><dd>锐角在蚀刻时容易残留/过蚀，也是阻抗突变点；高频下还会尖端放电。</dd>
+      <dt>现场后果</dt><dd>阻抗不连续、EMI 辐射、蚀刻不良。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 走线角度</dd>
+      <dt>修法</dt><dd>改为 45°/圆弧，或缩短该折点</dd>
+      <dt>验证</dt><dd>目视/DRC；高速网络看 TDR 阻抗。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-104</span><h3>$1N977 存在悬空走线 1.7 mm</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 $1N977 @ (1550, -115)</dd>
+      <dt>实测/计算</dt><dd>L1 端点 (1550, -115) 不接焊盘/过孔/其他走线</dd>
+      <dt>限值</dt><dd>不允许一端悬空的走线</dd>
+      <dt>计算</dt><dd><code>端点连接性检查</code></dd>
+      <dt>老法师判断</dt><dd>悬空线是天线；还会在蚀刻后留下毛刺/短路风险。</dd>
+      <dt>现场后果</dt><dd>EMI 辐射、偶发短路、DRC 报错。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 悬空走线</dd>
+      <dt>修法</dt><dd>删除悬空段，或补过孔/焊盘/连接</dd>
+      <dt>验证</dt><dd>客户端 DRC + 目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-104</span><h3>$1N10538 存在悬空走线 1.8 mm</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 $1N10538 @ (1299, -553)</dd>
+      <dt>实测/计算</dt><dd>L1 端点 (1299, -553) 不接焊盘/过孔/其他走线</dd>
+      <dt>限值</dt><dd>不允许一端悬空的走线</dd>
+      <dt>计算</dt><dd><code>端点连接性检查</code></dd>
+      <dt>老法师判断</dt><dd>悬空线是天线；还会在蚀刻后留下毛刺/短路风险。</dd>
+      <dt>现场后果</dt><dd>EMI 辐射、偶发短路、DRC 报错。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 悬空走线</dd>
+      <dt>修法</dt><dd>删除悬空段，或补过孔/焊盘/连接</dd>
+      <dt>验证</dt><dd>客户端 DRC + 目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-104</span><h3>$1N10538 存在悬空走线 1.8 mm</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 $1N10538 @ (1299, -624)</dd>
+      <dt>实测/计算</dt><dd>L1 端点 (1299, -624) 不接焊盘/过孔/其他走线</dd>
+      <dt>限值</dt><dd>不允许一端悬空的走线</dd>
+      <dt>计算</dt><dd><code>端点连接性检查</code></dd>
+      <dt>老法师判断</dt><dd>悬空线是天线；还会在蚀刻后留下毛刺/短路风险。</dd>
+      <dt>现场后果</dt><dd>EMI 辐射、偶发短路、DRC 报错。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 悬空走线</dd>
+      <dt>修法</dt><dd>删除悬空段，或补过孔/焊盘/连接</dd>
+      <dt>验证</dt><dd>客户端 DRC + 目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-104</span><h3>UART3_RX 存在悬空走线 1.8 mm</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 UART3_RX @ (1900, -1820)</dd>
+      <dt>实测/计算</dt><dd>L1 端点 (1900, -1820) 不接焊盘/过孔/其他走线</dd>
+      <dt>限值</dt><dd>不允许一端悬空的走线</dd>
+      <dt>计算</dt><dd><code>端点连接性检查</code></dd>
+      <dt>老法师判断</dt><dd>悬空线是天线；还会在蚀刻后留下毛刺/短路风险。</dd>
+      <dt>现场后果</dt><dd>EMI 辐射、偶发短路、DRC 报错。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 悬空走线</dd>
+      <dt>修法</dt><dd>删除悬空段，或补过孔/焊盘/连接</dd>
+      <dt>验证</dt><dd>客户端 DRC + 目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-104</span><h3>UART3_TX 存在悬空走线 2.4 mm</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] 网络 UART3_TX @ (1800, -1820)</dd>
+      <dt>实测/计算</dt><dd>L1 端点 (1800, -1820) 不接焊盘/过孔/其他走线</dd>
+      <dt>限值</dt><dd>不允许一端悬空的走线</dd>
+      <dt>计算</dt><dd><code>端点连接性检查</code></dd>
+      <dt>老法师判断</dt><dd>悬空线是天线；还会在蚀刻后留下毛刺/短路风险。</dd>
+      <dt>现场后果</dt><dd>EMI 辐射、偶发短路、DRC 报错。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 悬空走线</dd>
+      <dt>修法</dt><dd>删除悬空段，或补过孔/焊盘/连接</dd>
+      <dt>验证</dt><dd>客户端 DRC + 目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-104</span><h3>CAN1_L 存在悬空走线 1.5 mm</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] 网络 CAN1_L @ (925, -205)</dd>
+      <dt>实测/计算</dt><dd>L2 端点 (925, -205) 不接焊盘/过孔/其他走线</dd>
+      <dt>限值</dt><dd>不允许一端悬空的走线</dd>
+      <dt>计算</dt><dd><code>端点连接性检查</code></dd>
+      <dt>老法师判断</dt><dd>悬空线是天线；还会在蚀刻后留下毛刺/短路风险。</dd>
+      <dt>现场后果</dt><dd>EMI 辐射、偶发短路、DRC 报错。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 悬空走线</dd>
+      <dt>修法</dt><dd>删除悬空段，或补过孔/焊盘/连接</dd>
+      <dt>验证</dt><dd>客户端 DRC + 目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-104</span><h3>CAN1_H 存在悬空走线 1.5 mm</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] 网络 CAN1_H @ (827, -205)</dd>
+      <dt>实测/计算</dt><dd>L2 端点 (827, -205) 不接焊盘/过孔/其他走线</dd>
+      <dt>限值</dt><dd>不允许一端悬空的走线</dd>
+      <dt>计算</dt><dd><code>端点连接性检查</code></dd>
+      <dt>老法师判断</dt><dd>悬空线是天线；还会在蚀刻后留下毛刺/短路风险。</dd>
+      <dt>现场后果</dt><dd>EMI 辐射、偶发短路、DRC 报错。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 悬空走线</dd>
+      <dt>修法</dt><dd>删除悬空段，或补过孔/焊盘/连接</dd>
+      <dt>验证</dt><dd>客户端 DRC + 目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-minor">
+    <header><span class="badge">建议优化</span><span class="rule">PCB-104</span><h3>CAN1_H 存在悬空走线 3.8 mm</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] 网络 CAN1_H @ (433, -1706)</dd>
+      <dt>实测/计算</dt><dd>L1 端点 (433, -1706) 不接焊盘/过孔/其他走线</dd>
+      <dt>限值</dt><dd>不允许一端悬空的走线</dd>
+      <dt>计算</dt><dd><code>端点连接性检查</code></dd>
+      <dt>老法师判断</dt><dd>悬空线是天线；还会在蚀刻后留下毛刺/短路风险。</dd>
+      <dt>现场后果</dt><dd>EMI 辐射、偶发短路、DRC 报错。</dd>
+      <dt>依据</dt><dd>PCB Layout 经验规则 · 悬空走线</dd>
+      <dt>修法</dt><dd>删除悬空段，或补过孔/焊盘/连接</dd>
+      <dt>验证</dt><dd>客户端 DRC + 目视。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R40 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R40；网络 N$3961_6 / +5V</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C28 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C28；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=10uF；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C29 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C29；网络 GND / +5V</dd>
+      <dt>实测/计算</dt><dd>Value=10uF；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C30 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C30；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R41 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R41；网络 N$3961_8 / GND</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C68 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C68；网络 $1N4933 / GND</dd>
+      <dt>实测/计算</dt><dd>Value=22UF；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C69 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C69；网络 $1N4937 / GND</dd>
+      <dt>实测/计算</dt><dd>Value=22UF；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C70 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C70；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C71 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C71；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C72 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C72；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C73 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C73；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C74 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C74；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C75 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C75；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C76 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C76；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C77 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C77；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C78 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C78；网络 GND / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=10UF；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R25 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R25；网络 RESET / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R42 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R42；网络 $1N8191 / GND</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R53 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R53；网络 LED1 / $1N10538</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R49 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R49；网络 CAN1_TX / $2N395</dd>
+      <dt>实测/计算</dt><dd>Value=22；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R50 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R50；网络 CAN1_RX / $2N396</dd>
+      <dt>实测/计算</dt><dd>Value=22；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C80 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C80；网络 +5V / GND</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R51 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R51；网络 CAN_L / CAN_H</dd>
+      <dt>实测/计算</dt><dd>Value=120；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R22 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R22；网络 KEY1 / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=10k；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C1 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C1；网络 GND / KEY1</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R44 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R44；网络 KEY2 / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=10k；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C2 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C2；网络 GND / KEY2</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R52 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] R52；网络 KEY0 / 3V3</dd>
+      <dt>实测/计算</dt><dd>Value=10k；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C81 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board1] C81；网络 GND / KEY0</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C1 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] C1；网络 +12V / GND</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C2 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] C2；网络 +12V / GND</dd>
+      <dt>实测/计算</dt><dd>Value=10UF；Device=CAP_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>C23 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] C23；网络 +12V / GND</dd>
+      <dt>实测/计算</dt><dd>Value=空；Device=JVJ50V470M12x13；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+  <article class="finding sev-needs_data">
+    <header><span class="badge">资料不足</span><span class="rule">BOM-002</span><h3>R51 没有可采购的值/MPN</h3></header>
+    <dl>
+      <dt>位置</dt><dd>[Board2] R51；网络 CAN1_L / CAN1_H</dd>
+      <dt>实测/计算</dt><dd>Value=120；Device=Res_0603；描述=空</dd>
+      <dt>限值</dt><dd>BOM 必须有 Value 或 Manufacturer Part，装配图/采购才能落地</dd>
+      <dt>计算</dt><dd><code>—</code></dd>
+      <dt>老法师判断</dt><dd>“空值”在打样时会被随便补一个料；调试时你按什么算？这是批量一致性最隐蔽的来源。</dd>
+      <dt>现场后果</dt><dd>采购随意替代、阻容值/耐压不符，批次性能漂移。</dd>
+      <dt>依据</dt><dd>BOM 完整性检查 · Value / MPN</dd>
+      <dt>修法</dt><dd>补 Value（阻值/容值/耐压/介质）并绑定具体 MPN/LCSC 编号</dd>
+      <dt>验证</dt><dd>导出 BOM，确认每一行都有 Value 与 Manufacturer Part。</dd>
+    </dl>
+  </article>
+
+<h2>资料缺口</h2>
+<p class="meta">这些不是“没问题”，是“还不能下结论”。补齐数据手册/工况后再复评。</p>
+
+<details><summary>[Board1] Q2 缺少负载电流（1）</summary>
+<ul><li>MOSFET 结温与安全工作区：在 constraints.loads 中声明</li></ul></details>
+<details><summary>[Board1] U15 输出电容有 9 只未标值（1）</summary>
+<ul><li>输出电容不足：3V3 已知 20 µF / 需求 22 µF</li></ul></details>
+<details><summary>[Board1] 本板没有 CAN 网络 CAN1_H/CAN1_L（1）</summary>
+<ul><li>CAN 终端与支线：接口定义属于其他板卡</li></ul></details>
+<details><summary>[Board2] 本板没有 I2C 网络 SCL/SDA（1）</summary>
+<ul><li>I2C 上拉电阻窗口：接口定义属于其他板卡</li></ul></details>
+<details><summary>[Board2] 本板没有 CAN 网络 CAN_H/CAN_L（1）</summary>
+<ul><li>CAN 终端与支线：接口定义属于其他板卡</li></ul></details>
+
+
+
+<h2>范围与局限</h2>
+<ul>
+<li>本报告不替代客户端 ERC/DRC；数值规则与客户端规则是两道独立的门。</li>
+<li>热计算使用手册 RθJA 与 IPC-2221 经验公式，未做 CFD；关键热设计仍需实测壳温。</li>
+<li>电气间隙为焊盘边缘近似，未按最终阻焊/开槽/涂覆建模；安规认证前需按 Gerber 复核。</li>
+<li>语义审查条目标注“需工程师复核”，不构成数据手册结论。</li>
+</ul>
+<footer>生成：老法师 · master-hw-review v0.9.0 · 2026-12-04 15:13:45</footer>
+</div></body></html>
